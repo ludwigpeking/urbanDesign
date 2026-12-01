@@ -1,0 +1,1118 @@
+{
+ "survey_date": "2026-11-29",
+ "notes": {
+  "coordinates": "latitude / longitude are WGS84 centroids of the OpenStreetMap footprint (local extract data/osm_raw/beijing_cbd.json, Overpass timestamp 2026-11-29) unless the record says otherwise. They are tower-centre positions good to roughly 5-10 m; OpenStreetMap in Beijing can carry a small imagery offset.",
+  "footprint_dimensions": "Where a plan size is labelled 'OSM footprint', it is the minimum bounding rectangle of the OpenStreetMap outline measured for this survey (east-west x north-south unless stated). OSM outlines often include the podium edge or canopies, so treat them as +/- 3-5 m. Sizes labelled 'published' come from engineering or architect sources listed in 'sources'.",
+  "street_grid": "The Guomao street grid is aligned with true north within about 1 degree; every building is grid-aligned unless 'plan_dimensions' gives a rotation.",
+  "unconfirmed_field": "Every value that was estimated, taken from a single weak source, or on which sources disagree is named in 'unconfirmed'. Facade descriptions are the surveyor's summary of well-known appearance, not quoted from a source.",
+  "outside_scope": "Genesis Beijing (启皓北京, Liangmaqiao) lies about 4 km north of Guomao and is not part of the CBD; it is not listed. Chaoyang Hopson One (合生汇) is about 1.8 km south of Guomao at the edge of the study window and is listed only as a marker record."
+ },
+ "core_zone_plots": [
+  {
+   "plot": "Z1a",
+   "project": "office building, 14 floors above ground, 6 below",
+   "status": "construction started July 2026",
+   "height_meters": null
+  },
+  {
+   "plot": "Z1b",
+   "project": "众秀大厦 Zhongxiu Tower (Tsinghua University Guanghua Road campus)",
+   "status": "completed 2018",
+   "height_meters": 231
+  },
+  {
+   "plot": "Z2a",
+   "project": "阳光金融中心 Sunshine Insurance Headquarters",
+   "status": "completed 2021",
+   "height_meters": 205
+  },
+  {
+   "plot": "Z2b",
+   "project": "三星大厦 Samsung China Headquarters",
+   "status": "completed 2018",
+   "height_meters": 260
+  },
+  {
+   "plot": "Z3",
+   "project": "金通港中心 (GLP / CICC / Hongkong Land)",
+   "status": "under construction or recently completed (reported 2024-2025)",
+   "height_meters": 140
+  },
+  {
+   "plot": "Z4",
+   "project": "中国民生银行总行 China Minsheng Bank headquarters",
+   "status": "under construction or recently completed (reported 2024)",
+   "height_meters": 140
+  },
+  {
+   "plot": "Z5",
+   "project": "大家保险大厦 Dajia Insurance",
+   "status": "under construction, delivery planned Q3 2026",
+   "height_meters": 160
+  },
+  {
+   "plot": "Z6",
+   "project": "远洋国际大厦 Sino-Ocean",
+   "status": "under construction, completion planned December 2025",
+   "height_meters": 160
+  },
+  {
+   "plot": "Z9",
+   "project": "大家人寿大厦 Dajia Life",
+   "status": "under construction",
+   "height_meters": 160
+  },
+  {
+   "plot": "Z10",
+   "project": "commercial / finance land, listed for sale May 2026",
+   "status": "not started; height limit 125 m",
+   "height_meters": null
+  },
+  {
+   "plot": "Z12",
+   "project": "泰康集团大厦 Taikang Headquarters",
+   "status": "completed 2021",
+   "height_meters": 223.4
+  },
+  {
+   "plot": "Z13",
+   "project": "中国人寿金融中心 China Life Financial Center",
+   "status": "completed 2019",
+   "height_meters": 188
+  },
+  {
+   "plot": "Z14",
+   "project": "正大中心 CP Center + 世界华商中心 (twin towers)",
+   "status": "completed 2018",
+   "height_meters": 238
+  },
+  {
+   "plot": "Z15",
+   "project": "中信大厦 CITIC Tower / China Zun",
+   "status": "completed 2018",
+   "height_meters": 527.7
+  },
+  {
+   "plot": "Z8, Z11 and others",
+   "project": "not identified in this survey",
+   "status": "unknown",
+   "height_meters": null
+  }
+ ],
+ "buildings": [
+  {
+   "key": "citic_tower",
+   "name_english": "CITIC Tower (China Zun), plot Z15",
+   "name_chinese": "中信大厦（中国尊）",
+   "latitude": 39.9115,
+   "longitude": 116.46024,
+   "architectural_height_meters": 527.7,
+   "roof_height_meters": 522,
+   "floors_above_ground": 108,
+   "floors_below_ground": 7,
+   "gross_floor_area_square_meters": 437000,
+   "completion_year": 2018,
+   "architect": "Kohn Pedersen Fox (design); TFP Farrells (land-bid concept); BIAD (architect of record); Arup (structure)",
+   "use_mix": "office (CITIC Group and CITIC Bank headquarters), observation / business club at the top, retail and parking below ground",
+   "plan_shape": "square with rounded corners at every level; the square shrinks to a waist and flares again at the top (zun vessel profile)",
+   "plan_dimensions": "Published profile (outer envelope, side length of the rounded square): 78 m x 78 m at ground level (height 0 m); narrows continuously to the minimum 54 m x 54 m at structural elevation 385 m (the 'waist', about 73 percent of the height); widens again to about 69 m x 69 m at the top (528 m). The Arup structural paper rounds the top to 70 m; a few Chinese press texts print 59 m, which is a typo. The curve is smooth with zero slope at the waist, so model it as two tangent-continuous curved segments (0-385 m and 385-528 m), not as straight tapers. Eight transfer-truss belts divide the shaft into nine zones (visible as horizontal bands). Central core roughly 39 m square at the base (estimate). No podium: the tower stands alone on an 11,478 m2 site with low entrance canopies; OSM footprint 76.7 m x 80.4 m. Plan aligned with the street grid (rotation 0.2 degrees). Basement about 38-40 m deep. Aspect ratio about 7:1.",
+   "facade": "Unitised glass curtain wall with close vertical fins that emphasise the curved silhouette; cool silver-blue glass, the rounded corners fully glazed, and at the base the skin lifts into flared glass entrance canopies.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/China_Zun",
+    "https://zh.wikipedia.org/wiki/中国尊",
+    "https://koreascience.kr/article/JAKO201627038926390.page",
+    "https://www.archcollege.com/43119.html",
+    "https://www.sohu.com/a/971018494_121119353",
+    "https://www.sohu.com/a/493825955_121123912",
+    "https://www.openstreetmap.org/way/599547918"
+   ],
+   "unconfirmed": [
+    "roof_height_meters (English Wikipedia: top floor 522 m; Chinese Wikipedia: roof 515 m)",
+    "floors_above_ground (108 in Chinese sources, 109 in CTBUH / English Wikipedia)",
+    "floors_below_ground (7 in Chinese sources, 8 in English Wikipedia)",
+    "plan_dimensions: core size, corner radius, exact top width (69 vs 70 m)",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_world_trade_center_tower_3a",
+   "name_english": "China World Trade Center Tower 3A (China World Tower / Tower III)",
+   "name_chinese": "国贸三期A（国贸大厦A座）",
+   "latitude": 39.91098,
+   "longitude": 116.45237,
+   "architectural_height_meters": 330,
+   "roof_height_meters": 311.8,
+   "floors_above_ground": 74,
+   "floors_below_ground": 5,
+   "gross_floor_area_square_meters": 280000,
+   "completion_year": 2010,
+   "architect": "Skidmore, Owings & Merrill (SOM) with Wong Tung & Partners; Arup (structure)",
+   "use_mix": "office (lower and middle zones), China World Summit Wing hotel (upper zone, lobby at level 64), restaurants / observation at levels 79-81, retail podium (China World Mall)",
+   "plan_shape": "square with slightly chamfered corners, tapering gently towards the top",
+   "plan_dimensions": "Published: ground-floor plan 52.2 m x 52.2 m (one passage of the same source gives 54.35 m x 54.35 m, probably to the cladding line); central core is a chamfered square 28.4 m x 28.4 m at ground level; tube-in-tube structure. The plan tapers gradually with height, the column grid shifting by half a bay between office zone 1 and zone 2; the top plan size is not published - estimate about 44-46 m square at the hotel levels. Eight-storey-high V-shaped perimeter columns open the lobby at the base. Top occupied floor at 311.8 m; a glass crown / lantern of vertical fins rises about 18 m above it to 330 m. OSM footprint 58.4 m x 52.8 m (includes entrance features). Retail and ballroom podium of about 4-5 storeys extends north and east of the tower. Grid-aligned.",
+   "facade": "Glass curtain wall with dense projecting vertical glass / steel fins giving a fine pleated texture; pale grey-silver, the fins lit from within at night, crown glows as a lantern.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/China_World_Trade_Center_Tower_III",
+    "https://www.sohu.com/a/493825955_121123912",
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://doaj.org/article/78b0b7ad82ed4ee1ad1164292af22028",
+    "https://www.arup.com/projects/china-world-trade-center-phase-three",
+    "https://www.openstreetmap.org/way/116944490"
+   ],
+   "unconfirmed": [
+    "plan_dimensions: top plan size, crown height split, podium height and extent",
+    "roof_height_meters (this is the top floor level)",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_world_trade_center_tower_3b",
+   "name_english": "China World Trade Center Tower 3B (China World Tower B)",
+   "name_chinese": "国贸三期B（国贸大厦B座）",
+   "latitude": 39.91152,
+   "longitude": 116.45457,
+   "architectural_height_meters": 295.6,
+   "roof_height_meters": null,
+   "floors_above_ground": 59,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": 225806,
+   "completion_year": 2017,
+   "architect": "Skidmore, Owings & Merrill (SOM) with Wong Tung & Partners; Arup (structure)",
+   "use_mix": "office with a boutique hotel (Hotel Jen) and retail in the adjoining podium",
+   "plan_shape": "square with softened corners, shaft articulated in stacked 'bamboo' segments",
+   "plan_dimensions": "OSM footprint 61.5 m (north-south) x 56.3 m (east-west); published plan size not found. Square core. The shaft is divided into stacked segments of several storeys ('bamboo joints'); within each segment the curtain wall leans about 3 degrees off vertical so each band self-shades, giving a serrated silhouette with no overall taper. Stands about 190 m east of Tower 3A, with the hotel / retail podium (about 6-8 storeys) between and north of the two towers. Grid-aligned.",
+   "facade": "High-performance glass in self-shading sloped bands separated by horizontal reveals every few floors; cool blue-grey glass, more horizontal in reading than Tower 3A.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/china-world-trade-center-phase-3b/14251",
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "http://www.sasac.gov.cn/n2588025/n2588124/c3807942/content.html",
+    "https://www.archdaily.com/232677/soms-newest-building-at-beijings-china-world-trade-center-cwtc-complex",
+    "https://www.openstreetmap.org/way/916885302"
+   ],
+   "unconfirmed": [
+    "plan_dimensions (OSM footprint only; segment heights and podium estimated)",
+    "floors_above_ground (59 CTBUH / contractor; SOM 58; Wong Tung 60; Chinese Wikipedia 63)",
+    "gross_floor_area_square_meters (CTBUH 225,806; Arup about 230,000 for the phase)",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_world_tower_1",
+   "name_english": "China World Tower 1 (China World Office 1)",
+   "name_chinese": "国贸写字楼1座（国贸大厦1座）",
+   "latitude": 39.90811,
+   "longitude": 116.45215,
+   "architectural_height_meters": 155,
+   "roof_height_meters": null,
+   "floors_above_ground": 38,
+   "floors_below_ground": 2,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 1990,
+   "architect": "Nikken Sekkei (with Sobel / Roth for the first-phase master plan)",
+   "use_mix": "office",
+   "plan_shape": "square with two diagonally opposite rounded corners (north-west and south-east)",
+   "plan_dimensions": "OSM footprint 47.2 m x 45.2 m; the north-west and south-east corners are rounded with a radius of about 12 m, the other two corners are square. Straight extrusion, no taper, flat roof with a recessed plant level. Stands at the south-west of the first-phase complex, directly south-west of the China World Hotel; linked by a 2-4 storey podium / mall. Grid-aligned.",
+   "facade": "Dark bronze-brown tinted glass curtain wall with thin horizontal spandrel lines; reads as a smooth dark prism.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/233523270"
+   ],
+   "unconfirmed": [
+    "floors_above_ground (38 in OSM, 39 in Wikipedia list)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year (opened 30 August 1990; some lists say 1989)",
+    "plan_dimensions (OSM footprint only)",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_world_tower_2",
+   "name_english": "China World Tower 2 (China World Office 2)",
+   "name_chinese": "国贸大厦2座（国贸写字楼2座）",
+   "latitude": 39.90952,
+   "longitude": 116.45425,
+   "architectural_height_meters": 155,
+   "roof_height_meters": null,
+   "floors_above_ground": 38,
+   "floors_below_ground": 2,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 1999,
+   "architect": "Wong & Ouyang (HK)",
+   "use_mix": "office",
+   "plan_shape": "square with two diagonally opposite rounded corners (north-west and south-east), twin of Tower 1",
+   "plan_dimensions": "OSM footprint about 49 m (east-west) x 51 m (north-south) (minimum rectangle 52.3 m x 47.1 m), same rounded-corner square as Tower 1 with corner radius about 12 m. Straight extrusion, flat roof. Stands at the north-east of the first-phase complex next to the East 3rd Ring Road, about 240 m north-east of Tower 1. Grid-aligned.",
+   "facade": "Dark bronze-brown tinted glass curtain wall matching Tower 1.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/33459526"
+   ],
+   "unconfirmed": [
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_dimensions (OSM footprint only)",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_world_hotel",
+   "name_english": "China World Hotel (Shangri-La)",
+   "name_chinese": "中国大饭店",
+   "latitude": 39.9088,
+   "longitude": 116.45296,
+   "architectural_height_meters": 80,
+   "roof_height_meters": null,
+   "floors_above_ground": 21,
+   "floors_below_ground": 2,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 1990,
+   "architect": "Nikken Sekkei (first phase of the China World Trade Center)",
+   "use_mix": "hotel (about 700 rooms) over a banquet and retail podium",
+   "plan_shape": "arc slab, hollow side to the south (towards Jianguomenwai Avenue), on a podium that fills the mapped outline",
+   "plan_dimensions": "OSM footprint (slab plus podium) 155 m east-west x 79 m north-south, with a 28 m wide entrance bay projecting 14 m on the south side. Hotel slab itself about 150 m long x 22-25 m deep (estimate), rising from a 3-storey podium of about 15 m. Sits between Tower 1 (south-west) and Tower 2 (north-east), facing south. Grid-aligned.",
+   "facade": "Bronze-brown tinted glass curtain wall matching the two original towers, horizontal banding, flat roof.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://www.openstreetmap.org/way/33459419",
+    "https://www.cwtc.com/about.html (owner's master plan drawing)"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (estimate)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape (curvature)",
+    "plan_dimensions (slab depth and podium height estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "cctv_headquarters",
+   "name_english": "CCTV Headquarters",
+   "name_chinese": "中央电视台总部大楼",
+   "latitude": 39.91381,
+   "longitude": 116.45797,
+   "architectural_height_meters": 234,
+   "roof_height_meters": 234,
+   "floors_above_ground": 54,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 473000,
+   "completion_year": 2012,
+   "architect": "OMA (Rem Koolhaas, Ole Scheeren) with ECADI; Arup (structure)",
+   "use_mix": "television production, broadcasting, news studios, administration offices; Tower 1 editing and offices, Tower 2 news broadcasting, Base production studios, Overhang management and public loop",
+   "plan_shape": "square loop: two leaning rectangular towers on diagonally opposite corners, joined at the ground by an L-shaped base and at the top by an L-shaped cantilevered overhang on the other diagonal",
+   "plan_dimensions": "ENVELOPE. Published: the whole loop is cut from a regular four-sided pyramid with a 160 m x 160 m base and an apex 760 m above the centre, which is why every outer face leans inward at 6 degrees (arctan(80/760) = 6.0). Outer square side at height z is therefore 160 x (1 - z/760): 160 m at ground, 150.5 m at 45 m, 125.9 m at 162.2 m, 110.7 m at 234 m, always centred on the same point. OSM outer outline 158 m east-west x 168 m north-south with a courtyard void about 46 m x 51 m. TOWERS. Constant rectangular plans that slide towards the centre of the square as they rise, i.e. each tower leans 6 degrees in both plan axes (about 8.5 degrees along the diagonal) towards the other tower; horizontal shift 17.0 m per axis at 162.2 m and 24.6 m per axis at 234 m. Tower 1: 43 m x 58 m (other sources 40 m x 60 m), 51 storeys, 234 m, at the north-west corner, long side north-south. Tower 2: 43 m x 50 m (other sources 40 m x 52 m), 44 storeys, at the south-east corner, long side east-west; its height is given as 210 m in some sources and 194 m by Arup / IStructE. BASE. L-shaped, 9 storeys, about 45 m high (OSM 46.45 m), wrapping the north-east corner and joining the feet of the two towers; arm depth about 53-57 m in OSM. OVERHANG. L-shaped, wrapping the south-west corner; underside at 162.2 m (level 37 of Tower 1, level 30 of Tower 2), 14 storeys deep (about 56 m; Arup describes 9 to 13 storeys depending on the section), arm width 39.1 m; cantilevers 67.165 m southwards from Tower 1 and 75.165 m westwards from Tower 2, the two arms meeting at the free south-west corner. Check: 125.9 - 58 = 67.9 and 125.9 - 50 = 75.9, consistent with the pyramid model. The roof is a single plane that is not horizontal: highest at Tower 1 (234 m) and lower at Tower 2. BASEMENT. 3 levels (CTBUH; other sources 4), excavation 27.4 m. Aligned with the street grid.",
+   "facade": "Dark grey fritted glass over an exposed irregular steel diagrid: the diagonal braces are expressed on the surface and are denser where structural stress is higher, so the pattern is deliberately uneven.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/CCTV_Headquarters",
+    "https://www.skyscrapercenter.com/building/cctv-headquarters/1068",
+    "https://bbs.co188.com/thread-9078807-1-1.html",
+    "https://en.wikiarquitectura.com/building/CCTV-Headquarters/",
+    "https://www.enr.com/articles/13282-looping-leaning-tube-in-beijing-is-an-antidote-to-the-skyscraper",
+    "https://www.slideshare.net/slideshow/d6-e6-ab4-d-19-bb-316-e-4017-a36-ecedce0-d6/3530220",
+    "https://www.istructe.org/structural-awards/projects/2013/china-central-television-new-headquarters/",
+    "https://www.arup.com/news-and-events/handover-ceremony-for-cctv-hq",
+    "https://www.sohu.com/a/971018494_121119353",
+    "https://www.openstreetmap.org/relation/7820447"
+   ],
+   "unconfirmed": [
+    "plan_dimensions: which corner carries Tower 1 (north-west) and which Tower 2 (south-east) is inferred from 'overhang extends 75 m to the west and 67 m to the south' plus the OSM building parts, not stated outright in a source",
+    "plan_dimensions: orientation of the long side of each tower (inferred from the cantilever arithmetic)",
+    "plan_dimensions: Tower 2 height (210 m vs 194 m) and the exact slope of the roof plane",
+    "plan_dimensions: tower plan sizes (43 x 58 / 43 x 50 vs 40 x 60 / 40 x 52)",
+    "plan_dimensions: base arm depth",
+    "floors_above_ground (51 Arup / Wikipedia, 54 CTBUH)",
+    "floors_below_ground (3 CTBUH, 4 other)",
+    "gross_floor_area_square_meters (473,000 design figure; Wikipedia infobox 389,079; CTBUH tower GFA 316,000)",
+    "latitude / longitude (centre of the OSM loop outline; Wikipedia gives 39.91347, 116.45805)"
+   ]
+  },
+  {
+   "key": "tvcc_mandarin_oriental",
+   "name_english": "Television Cultural Center (TVCC), former Mandarin Oriental hotel tower",
+   "name_chinese": "北京电视文化中心（央视电视文化中心 TVCC）",
+   "latitude": 39.91556,
+   "longitude": 116.45778,
+   "architectural_height_meters": 159,
+   "roof_height_meters": 159,
+   "floors_above_ground": 31,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 197925,
+   "completion_year": 2012,
+   "architect": "OMA (Rem Koolhaas, Ole Scheeren) with ECADI; Arup (structure)",
+   "use_mix": "hotel in the tower (rooms on both long sides of a 100 m high atrium that starts at level 5), 1,500-seat theatre, ballroom, studios and exhibition in the podium",
+   "plan_shape": "irregular faceted wedge: a roughly rectangular tower whose long faces fold and step, rising from a wide angular podium",
+   "plan_dimensions": "Published plan dimensions were not found. OSM maps only the plot / podium outline as a quadrilateral about 175 m east-west x 47-81 m north-south, directly north of the CCTV loop. Estimate for massing: tower about 100 m (east-west) x 45 m (north-south) at the east end of the plot, tapering in stepped facets to a narrower top at 159 m; podium 4-5 storeys (about 25-30 m) extending west as the theatre volume. Internal atrium about 100 m high. Roughly grid-aligned (the plot edge is rotated about 10 degrees along the north boundary).",
+   "facade": "Folded skin of zinc-titanium alloy panels and glass, striated horizontally; after the 2009 fire the exterior was rebuilt to the original design.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Television_Cultural_Center",
+    "https://www.skyscrapercenter.com/building/tvcc/3418",
+    "https://buro-os.com/projects/tvcc",
+    "https://www.openstreetmap.org/way/116944495"
+   ],
+   "unconfirmed": [
+    "latitude / longitude (Wikipedia point, not a measured tower centre)",
+    "plan_shape",
+    "plan_dimensions (all estimated)",
+    "floors_above_ground (31 CTBUH, 34 Wikipedia)",
+    "floors_below_ground",
+    "completion_year (structure 2009, burnt February 2009, restored about 2012; CTBUH lists 2016)",
+    "facade"
+   ]
+  },
+  {
+   "key": "beijing_yintai_centre_park_tower",
+   "name_english": "Beijing Yintai Centre Tower 2 (Park Tower / Park Hyatt)",
+   "name_chinese": "北京银泰中心主楼（柏悦酒店 / 柏悦府）",
+   "latitude": 39.90618,
+   "longitude": 116.45304,
+   "architectural_height_meters": 249.9,
+   "roof_height_meters": null,
+   "floors_above_ground": 63,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": 350000,
+   "completion_year": 2008,
+   "architect": "John Portman & Associates; LeMessurier (structure)",
+   "use_mix": "Park Hyatt hotel (upper floors), serviced residences and penthouses, retail podium",
+   "plan_shape": "square, straight shaft, topped by a square 'Chinese lantern' cube",
+   "plan_dimensions": "OSM footprint 39.3 m x 37.1 m (published size not found; the two flanking towers are 42 m square, so a 40-42 m square is the likely true size). Straight extrusion to the top; the last five or so storeys form the glazed lantern of the same plan size, lit at night. The central tower sits on the north (Jianguomenwai Avenue) side; a linking podium about 146 m east-west x 39 m north-south and 4-5 storeys high (about 24 m) runs under it, and the two office towers stand 80 m to the south-west and south-east, forming a symmetrical triangle. Grid-aligned.",
+   "facade": "Regular square grid of grey-silver aluminium / stone-coloured frames with glass infill (a strict orthogonal lattice on all faces); the lantern top is a lighter, more transparent version of the same grid.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Yintai_Centre",
+    "https://en.wikipedia.org/wiki/Beijing_Yintai_Centre_Tower_2",
+    "https://www.openstreetmap.org/way/916885301",
+    "https://www.openstreetmap.org/way/226280805"
+   ],
+   "unconfirmed": [
+    "floors_below_ground",
+    "gross_floor_area_square_meters (whole complex, from memory)",
+    "completion_year (2007 or 2008)",
+    "plan_dimensions (OSM footprint; lantern and podium heights estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "beijing_yintai_centre_office_towers",
+   "name_english": "Beijing Yintai Centre Tower 1 and Tower 3 (Yintai Office Tower and PICC Office Tower)",
+   "name_chinese": "北京银泰中心写字楼（银泰写字楼、人保写字楼）",
+   "latitude": 39.90569,
+   "longitude": 116.45308,
+   "architectural_height_meters": 186,
+   "roof_height_meters": null,
+   "floors_above_ground": 42,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2008,
+   "architect": "John Portman & Associates",
+   "use_mix": "office (two identical towers)",
+   "plan_shape": "square, straight shaft, flat top (two identical towers)",
+   "plan_dimensions": "Two identical towers, each OSM footprint 42.0 m x 41.6 m, straight extrusion to 186 m. Tower centres: west tower 39.90569, 116.45213; east tower 39.90569, 116.45402 (161 m apart, east-west); the latitude / longitude of this record is the midpoint between them. Both stand about 55 m south of the central Park Tower axis. Grid-aligned.",
+   "facade": "Same orthogonal square grid of grey-silver frames and glass as the central tower.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Yintai_Centre",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/226280808",
+    "https://www.openstreetmap.org/way/226280809"
+   ],
+   "unconfirmed": [
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_dimensions (OSM footprint only)",
+    "facade"
+   ]
+  },
+  {
+   "key": "fortune_financial_center",
+   "name_english": "Fortune Financial Center (Fortune Plaza Phase 3)",
+   "name_chinese": "财富金融中心（北京财富中心三期）",
+   "latitude": 39.91644,
+   "longitude": 116.4543,
+   "architectural_height_meters": 267,
+   "roof_height_meters": null,
+   "floors_above_ground": 60,
+   "floors_below_ground": 5,
+   "gross_floor_area_square_meters": 180000,
+   "completion_year": 2014,
+   "architect": "P&T Architects & Engineers",
+   "use_mix": "office",
+   "plan_shape": "elongated rectangle with softly rounded corners and slightly bowed long sides; the corners taper inward near the top",
+   "plan_dimensions": "OSM footprint about 41 m east-west x 64 m north-south (the short north and south ends each bow outward by about 3-4 m at the centre). Long axis north-south, parallel to the East 3rd Ring Road. Straight shaft for most of the height; over roughly the top 40 m the four rounded corners are cut back so the crown narrows and reads as a rounded tip. No significant podium (low entrance pavilion only). Grid-aligned.",
+   "facade": "Smooth all-glass curtain wall in silver-blue reflective glass with fine vertical mullions and continuous rounded glass corners.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fortune_Plaza",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/338085198"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (265 m in the Wikipedia list and OSM, 267 m in the Fortune Plaza article)",
+    "floors_above_ground (63 Wikipedia list, 55 OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters (from memory)",
+    "plan_dimensions (OSM footprint; crown geometry estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "fortune_heights",
+   "name_english": "Fortune Heights (Fortune Plaza Phase 2 residential tower)",
+   "name_chinese": "财富中心御金台",
+   "latitude": 39.91645,
+   "longitude": 116.4522,
+   "architectural_height_meters": 199.9,
+   "roof_height_meters": null,
+   "floors_above_ground": 60,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2008,
+   "architect": "Wong Tung International",
+   "use_mix": "residential apartments",
+   "plan_shape": "compact square / cruciform with rounded and notched corners",
+   "plan_dimensions": "Likely OSM footprint (unnamed outline west of Fortune Financial Center) about 53 m x 53 m with a multi-notched perimeter. Straight shaft. The other Fortune Plaza buildings are Office Tower A (150 m, 34 floors, 2006, Aedas, OSM footprint about 72 m x 50 m at 39.91469, 116.45423), an apartment wing and the Grand Millennium hotel.",
+   "facade": "Grey-blue glass with light metal vertical piers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fortune_Plaza",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/338084354"
+   ],
+   "unconfirmed": [
+    "latitude / longitude (the OSM outline is unnamed; identification is a guess)",
+    "plan_shape",
+    "plan_dimensions",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "facade"
+   ]
+  },
+  {
+   "key": "jing_guang_centre",
+   "name_english": "Jing Guang Centre",
+   "name_chinese": "京广中心",
+   "latitude": 39.91889,
+   "longitude": 116.45439,
+   "architectural_height_meters": 208,
+   "roof_height_meters": null,
+   "floors_above_ground": 52,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 145000,
+   "completion_year": 1990,
+   "architect": "Nihon Sekkei",
+   "use_mix": "hotel (lower third), office (middle), apartments (top), with a lower office annex to the north",
+   "plan_shape": "quarter circle (90-degree fan): two straight faces meeting at the north-west corner, curved face towards the south-east",
+   "plan_dimensions": "OSM footprint: a quarter-circle sector of radius about 53 m. The two straight sides run along the north face and the west face (each about 53 m), the arc faces south-east towards the Hujialou intersection (East 3rd Ring Road x Chaoyang Road), and the north-west apex is chamfered by about 20 m. Straight extrusion to the roof with a small recessed crown. Bounding size 53.5 m x 53.4 m. Low annex building on the north side. Grid-aligned.",
+   "facade": "Silver-blue reflective glass curtain wall on the curved face with horizontal banding; the straight faces have white / pale aluminium panels with strip windows.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jing_Guang_Centre",
+    "https://www.sohu.com/a/971018494_121119353",
+    "https://www.openstreetmap.org/way/156297781"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (208 Wikipedia, 208.7 OSM, 209 press)",
+    "floors_above_ground (52 or 53)",
+    "gross_floor_area_square_meters (from memory; a press text prints 23,941 m2, which is clearly not the building GFA)",
+    "architect",
+    "completion_year (1989 or 1990)",
+    "use_mix (order of the three zones)",
+    "facade"
+   ]
+  },
+  {
+   "key": "beijing_tv_centre",
+   "name_english": "Beijing TV Centre",
+   "name_chinese": "北京电视中心",
+   "latitude": 39.90535,
+   "longitude": 116.4622,
+   "architectural_height_meters": 239,
+   "roof_height_meters": 200,
+   "floors_above_ground": 41,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 197900,
+   "completion_year": 2006,
+   "architect": "Nikken Sekkei with BIAD",
+   "use_mix": "television production, studios and offices (Beijing Radio and Television Station); lower studio and multifunction buildings beside the tower",
+   "plan_shape": "rectangular tower built as a mega-frame around a full-height internal atrium, with a tall antenna mast",
+   "plan_dimensions": "OSM footprint (unnamed outline at the Wikipedia coordinates) about 61 m east-west x 68 m north-south. Two slab-like office wings on either side of a tall glazed atrium, tied together by a steel mega-frame with large diagonal braces visible on the facade; straight shaft to a roof at roughly 200 m, then a slender antenna to 239 m. Lower studio blocks (1-8 storeys) extend south and east of the tower. Located about 370 m south-south-east of the Guomao interchange, on the east side of the East 3rd Ring Road. Grid-aligned.",
+   "facade": "Clear and blue-green glass with an exposed silver-white steel mega-frame and diagonal bracing; atrium front fully glazed.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_TV_Centre",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/220881238"
+   ],
+   "unconfirmed": [
+    "roof_height_meters (estimate; 239 m is the antenna tip)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters (from memory)",
+    "plan_shape",
+    "plan_dimensions (OSM outline is unnamed; identified by position)",
+    "facade"
+   ]
+  },
+  {
+   "key": "peoples_daily_new_headquarters",
+   "name_english": "People's Daily New Headquarters",
+   "name_chinese": "人民日报社新楼（报刊综合业务楼 / 新媒体大厦）",
+   "latitude": 39.91816,
+   "longitude": 116.4646,
+   "architectural_height_meters": 179.7,
+   "roof_height_meters": null,
+   "floors_above_ground": 33,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 88856,
+   "completion_year": 2015,
+   "architect": "Zhou Qi, Architects & Engineers Co. of Southeast University",
+   "use_mix": "newspaper and new-media offices",
+   "plan_shape": "triangle with rounded corners and concave sides (a three-pointed star derived from the character 人); the body is an ellipsoid cut by three hyperboloid surfaces, so it bulges in the middle and narrows to a rounded top",
+   "plan_dimensions": "OSM footprint bounding box 100 m east-west x 73 m north-south (minimum rectangle 100 m x 72 m, rotated about 7 degrees): three rounded lobes at roughly the west, east and north / south-east points with concave faces between. The three lobes rise as curved legs that merge; the widest section is at about one third of the height and the form closes to a narrow rounded cap at 180 m. The three faces between the legs are hollowed at the base to make tall entrance arches. Long axis roughly east-west.",
+   "facade": "Glazed terracotta baguettes (golden-brown ceramic rods) over glass on the curved surfaces, with vertical ribbed strips; warm gold colour.",
+   "sources": [
+    "https://www.archdaily.com/781436/peoples-daily-hq-architects-and-engineers-associates-of-southeast-university",
+    "https://www.e-architect.com/beijing/peoples-daily-hq-office-beijing",
+    "https://www.openstreetmap.org/way/786151472"
+   ],
+   "unconfirmed": [
+    "plan_dimensions (OSM footprint; vertical profile estimated)",
+    "gross_floor_area_square_meters (88,856 in one source, 150,000 in China Daily)",
+    "facade"
+   ]
+  },
+  {
+   "key": "samsung_china_headquarters",
+   "name_english": "Samsung China Headquarters, plot Z2b",
+   "name_chinese": "三星大厦（三星中国总部）",
+   "latitude": 39.91084,
+   "longitude": 116.45846,
+   "architectural_height_meters": 260,
+   "roof_height_meters": null,
+   "floors_above_ground": 57,
+   "floors_below_ground": 6,
+   "gross_floor_area_square_meters": 168936,
+   "completion_year": 2018,
+   "architect": "SMDP (design) with Samoo Architects & Engineers; BIAD (local)",
+   "use_mix": "office with retail at the base",
+   "plan_shape": "rectangle with chamfered corners; the shaft is cut by diagonal folds so each face reads as tall facets",
+   "plan_dimensions": "OSM footprint 89 m east-west x 66 m north-south, which follows the plot / podium edge. Tower shaft estimate about 55-60 m x 50 m. No pronounced taper; the corners are sliced by long diagonal facets that run through several zones, and the top is cut at an angle to form a sloped crown. Stands on the south side of the core zone's north-west block, directly south of Zhongxiu Tower (Z1b) and east of Sunshine Insurance (Z2a). Grid-aligned.",
+   "facade": "Silver-blue glass curtain wall with vertical fins; diagonal fold lines across the faces.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/samsung-china-headquarters/16367",
+    "https://www.arcadis.com/zh-cn/projects/asia/china/samsung-china-hq",
+    "https://www.openstreetmap.org/way/764434414"
+   ],
+   "unconfirmed": [
+    "plan_shape",
+    "plan_dimensions (OSM outline is the plot edge; tower size estimated)",
+    "completion_year (2018 CTBUH, 2019 Arcadis)",
+    "facade"
+   ]
+  },
+  {
+   "key": "cp_center_zhengda",
+   "name_english": "CP Center / Zhengda Center and World Chinese Entrepreneurs Center (twin towers), plot Z14",
+   "name_chinese": "正大中心 + 世界华商中心（Z14地块双塔）",
+   "latitude": 39.91122,
+   "longitude": 116.46188,
+   "architectural_height_meters": 238,
+   "roof_height_meters": null,
+   "floors_above_ground": 48,
+   "floors_below_ground": 5,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2018,
+   "architect": "Gensler (design) with a local design institute",
+   "use_mix": "office (CP Group headquarters in the south tower), retail and club at the base and top",
+   "plan_shape": "two near-identical squares with rounded corners, one north and one south, joined by a low podium",
+   "plan_dimensions": "Two towers on a north-south axis. South tower (正大集团总部): OSM footprint 50.3 m x 50.2 m, centre 39.91084, 116.46188. North tower (世界华商中心): OSM footprint 47.7 m x 46.9 m, centre 39.91159, 116.46189. Centre-to-centre distance about 83 m, gap between towers about 33 m. Both are straight shafts with softly rounded corners and a gently tapered, lantern-like top over the last few storeys. The latitude / longitude of this record is the midpoint between the two towers. Directly east of CITIC Tower (about 140 m centre to centre). Grid-aligned.",
+   "facade": "Glass curtain wall with dense vertical fins that curve around the rounded corners, pale silver / champagne tone; the pattern is said to refer to a Chinese lantern.",
+   "sources": [
+    "https://skyscrapercenter.com/building/z14-plot-tower-1/18475",
+    "https://skyscraperpage.com/b104064",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/662019986",
+    "https://www.openstreetmap.org/way/599547915"
+   ],
+   "unconfirmed": [
+    "floors_above_ground (48 in Wikipedia / SkyscraperPage, 45 in OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_shape (corner rounding)",
+    "plan_dimensions (OSM footprint; crown estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "sunshine_insurance_headquarters",
+   "name_english": "Sunshine Insurance Headquarters (Sunshine Financial Center), plot Z2a",
+   "name_chinese": "阳光金融中心（阳光保险总部）",
+   "latitude": 39.91081,
+   "longitude": 116.45732,
+   "architectural_height_meters": 205,
+   "roof_height_meters": 193.8,
+   "floors_above_ground": 43,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2021,
+   "architect": "Woods Bagot",
+   "use_mix": "office (insurer headquarters) with public lobby and retail at the base",
+   "plan_shape": "rectangle with rounded corners; the shaft is divided into stacked blocks with sky gardens",
+   "plan_dimensions": "OSM outline (unnamed, taken to be this plot) 83 m east-west x 56 m north-south, following the plot edge. Tower shaft estimate about 60 m x 45 m. Straight extrusion with recessed sky-garden floors every several storeys. Stands at the western edge of the core zone, between the East 3rd Ring Road and Samsung China Headquarters. Grid-aligned.",
+   "facade": "Glass curtain wall with vertical ceramic / metal fins, light silver-white tone.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/sunshine-insurance-headquarters/26845",
+    "https://www.woodsbagot.com/projects/sunshine-insurance-beijing-headquarters",
+    "https://skyscraperpage.com/b107730",
+    "https://www.openstreetmap.org/way/764434415"
+   ],
+   "unconfirmed": [
+    "latitude / longitude (unnamed OSM outline, identified by position)",
+    "roof_height_meters (193.8 m appears in a second CTBUH record for the same tower)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "taikang_headquarters",
+   "name_english": "Taikang Headquarters Building, plot Z12",
+   "name_chinese": "泰康集团大厦",
+   "latitude": 39.90993,
+   "longitude": 116.46169,
+   "architectural_height_meters": 223.4,
+   "roof_height_meters": null,
+   "floors_above_ground": 45,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2021,
+   "architect": null,
+   "use_mix": "office (insurer headquarters)",
+   "plan_shape": "rectangle",
+   "plan_dimensions": "OSM footprint 52 m east-west x 61 m north-south (plot-edge outline). Straight shaft. Stands directly south of the Z14 twin towers and west of China Life Financial Center. Grid-aligned.",
+   "facade": "Glass curtain wall with vertical fins.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://zh.wikipedia.org/wiki/北京商务中心区",
+    "https://www.openstreetmap.org/way/764434360"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (from the Wikipedia list entry 'Taikang Headquarters Building'; not cross-checked)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_life_financial_center",
+   "name_english": "China Life Financial Center, plot Z13",
+   "name_chinese": "中国人寿金融中心",
+   "latitude": 39.90981,
+   "longitude": 116.46287,
+   "architectural_height_meters": 189.88,
+   "roof_height_meters": null,
+   "floors_above_ground": 39,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": 120000,
+   "completion_year": 2019,
+   "architect": null,
+   "use_mix": "office",
+   "plan_shape": "narrow rectangle, long axis north-south",
+   "plan_dimensions": "OSM footprint 36 m east-west x 67 m north-south. Plot area 7,840 m2. Straight shaft. At the east edge of the core zone. Grid-aligned.",
+   "facade": "Glass curtain wall with vertical articulation.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://news.sina.com.cn/o/2011-01-21/110821852756.shtml",
+    "https://www.openstreetmap.org/way/764434361"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (188 Wikipedia, 190 OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters (planned figure from the land sale)",
+    "architect",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "zhongxiu_tower",
+   "name_english": "Zhongxiu Tower (Tsinghua University Guanghua Road campus), plot Z1b",
+   "name_chinese": "众秀大厦",
+   "latitude": 39.91159,
+   "longitude": 116.45843,
+   "architectural_height_meters": 230.9,
+   "roof_height_meters": 227.65,
+   "floors_above_ground": 48,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2018,
+   "architect": null,
+   "use_mix": "office and education (Tsinghua University Academy of Arts & Design and PBC School of Finance space)",
+   "plan_shape": "near-square rectangle",
+   "plan_dimensions": "OSM footprint 64 m east-west x 69 m north-south (plot-edge outline). Straight shaft. At the north-west corner of the core zone on Guanghua Road, directly north of Samsung China Headquarters and west of CITIC Tower. Grid-aligned.",
+   "facade": "Glass curtain wall with strong vertical piers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://skyscraperpage.com/b109456",
+    "https://www.openstreetmap.org/way/764434416"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (231 Wikipedia, 227.65 OSM)",
+    "roof_height_meters",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "beijing_kerry_centre",
+   "name_english": "Beijing Kerry Centre (two office towers, hotel and mall)",
+   "name_chinese": "北京嘉里中心",
+   "latitude": 39.91275,
+   "longitude": 116.45424,
+   "architectural_height_meters": 123.5,
+   "roof_height_meters": null,
+   "floors_above_ground": 31,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 230000,
+   "completion_year": 1998,
+   "architect": null,
+   "use_mix": "two office towers, Kerry Hotel, serviced apartments, shopping mall",
+   "plan_shape": "two identical rectangular office slabs with chamfered corners, side by side, on a shared podium; hotel and mall block to the west",
+   "plan_dimensions": "North office tower: OSM footprint 52 m east-west x 34 m north-south, centre 39.91292, 116.45424. South office tower: 53 m x 34 m, centre 39.91252, 116.45422. The towers are 45 m apart centre to centre (gap about 10 m), straight shafts with a stepped top. Hotel / mall block to the west: OSM footprint 155 m east-west x 80 m north-south, about 20 storeys for the hotel slab over a 4-storey podium. The latitude / longitude of this record is the midpoint of the two office towers. Grid-aligned.",
+   "facade": "Grey granite piers with silver-grey glass in a regular punched and strip pattern.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/beijing-kerry-centre-office-building/18980",
+    "https://www.openstreetmap.org/way/241504665",
+    "https://www.openstreetmap.org/way/241504700",
+    "https://www.openstreetmap.org/way/156297782"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (from memory)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_dimensions (heights of hotel and podium estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "world_financial_center",
+   "name_english": "Beijing World Financial Center (East and West towers)",
+   "name_chinese": "环球金融中心",
+   "latitude": 39.91737,
+   "longitude": 116.45327,
+   "architectural_height_meters": 100,
+   "roof_height_meters": null,
+   "floors_above_ground": 22,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": 200000,
+   "completion_year": 2009,
+   "architect": "Pelli Clarke Pelli Architects",
+   "use_mix": "office (two towers) with a glazed link / lobby",
+   "plan_shape": "two rectangular blocks side by side (east and west), joined by a low glazed atrium; convex curved long facades",
+   "plan_dimensions": "OSM maps the pair as one outline 149 m east-west x 74 m north-south. Each tower is about 65 m x 70 m in plan with a link of about 15-20 m between them; 22 storeys, 100 m, very large floor plates. Straight shafts with gently curved, 'crystal-cut' glass faces. Grid-aligned.",
+   "facade": "Faceted clear glass curtain wall with projecting glass fins, described by the architect as jewel boxes; cool silver-white.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/world-financial-centre-west-tower/51395",
+    "https://www.skyscrapercenter.com/building/world-financial-centre-east-tower/51394",
+    "https://www.openstreetmap.org/way/156297789"
+   ],
+   "unconfirmed": [
+    "floors_below_ground",
+    "gross_floor_area_square_meters (from memory)",
+    "completion_year",
+    "architect (from memory)",
+    "plan_shape",
+    "plan_dimensions (split of the OSM outline into two towers estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "jianwai_soho",
+   "name_english": "Jianwai SOHO",
+   "name_chinese": "建外SOHO",
+   "latitude": 39.9043,
+   "longitude": 116.4506,
+   "architectural_height_meters": 100,
+   "roof_height_meters": null,
+   "floors_above_ground": 31,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 700000,
+   "completion_year": 2007,
+   "architect": "Riken Yamamoto & Field Shop (with C+A and Mikan for parts)",
+   "use_mix": "SOHO apartments / small offices in the towers, two office blocks, shops in the bottom three levels and in low 'villa' buildings",
+   "plan_shape": "field of identical square towers on a checkerboard, all rotated about 25 degrees from the street grid, plus two rectangular office slabs",
+   "plan_dimensions": "Count: 18 square SOHO towers (numbered 1-18: 1-9 in the east zone, 10-18 in the west zone), 2 office slabs (A and B) and 4 low villas - usually quoted as '20 towers and 4 villas'; site 16.9 ha, about 700,000 m2 including basements. Typical tower: 27.3 m x 27.3 m square (OSM measures 27.6 m x 27.2 m), rotated 24-25 degrees from the street grid (the published figure is 25 degrees, chosen for sunlight; whether the turn is clockwise or anticlockwise was not confirmed - read it from the OSM outlines). Heights step from about 12 to 31 storeys; the tallest are about 100 m (OSM tags 31 levels, 100 m); two west-zone towers (17, 18) are 10 storeys. Centre-to-centre spacing between neighbouring towers about 60-70 m. Office slabs A and B: each about 61 m x 25 m, 31 storeys, grid-aligned, at the east edge beside the East 3rd Ring Road. Villas: 3-4 storeys. East-zone centre 39.90429, 116.45312; west-zone centre about 39.9043, 116.4480; the latitude / longitude of this record is the middle of the whole estate. Vehicles are below ground; the ground level is a pedestrian deck.",
+   "facade": "Pure white square structural grid (white painted concrete / aluminium frame) with full-height clear glass in every bay; all towers identical in treatment.",
+   "sources": [
+    "https://www.archdaily.com/1014058/jian-wai-soho-riken-yamamoto",
+    "https://classic.sohochina.com/en/news-media/41755",
+    "https://www.openstreetmap.org/way/233513059",
+    "https://www.openstreetmap.org/relation/13612805"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (OSM tag)",
+    "floors_below_ground",
+    "completion_year (phase 1 with 9 towers April 2004; later phases to about 2007)",
+    "plan_dimensions: the 27.3 m published tower size is from memory and matches the OSM measurement; individual tower heights not surveyed",
+    "facade"
+   ]
+  },
+  {
+   "key": "beijing_wanda_plaza",
+   "name_english": "Beijing CBD Wanda Plaza",
+   "name_chinese": "北京CBD万达广场",
+   "latitude": 39.90797,
+   "longitude": 116.4654,
+   "architectural_height_meters": 100,
+   "roof_height_meters": null,
+   "floors_above_ground": 28,
+   "floors_below_ground": 3,
+   "gross_floor_area_square_meters": 500000,
+   "completion_year": 2006,
+   "architect": null,
+   "use_mix": "offices, Sofitel hotel, serviced apartments, shopping mall and cinema",
+   "plan_shape": "two rows of slab and tower blocks (north row on Jianguo Road, south row behind) on retail podiums",
+   "plan_dimensions": "OSM maps the Jianguo Road frontage as two blocks: west block 134 m east-west x 56 m north-south (centre 39.90797, 116.46476) and east block 89 m x 57 m (centre 39.90796, 116.46642). Each block carries paired towers of about 25-30 storeys (about 100 m) over a 4-5 storey podium. OSM tags both blocks as 150 m / 50 levels, which looks too high. Grid-aligned.",
+   "facade": "Blue-grey glass curtain wall with grey metal panels and horizontal banding.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/北京商务中心区",
+    "https://www.openstreetmap.org/way/295949274",
+    "https://www.openstreetmap.org/way/764431903"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (estimate; OSM says 150 m)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "sk_tower",
+   "name_english": "SK Tower Beijing",
+   "name_chinese": "SK大厦",
+   "latitude": 39.90613,
+   "longitude": 116.4507,
+   "architectural_height_meters": 133,
+   "roof_height_meters": null,
+   "floors_above_ground": 35,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2006,
+   "architect": null,
+   "use_mix": "office",
+   "plan_shape": "half-lens: straight south face, convex curved north face",
+   "plan_dimensions": "OSM footprint 87 m east-west x 45 m north-south: the south side is a straight 88 m line and the north side is a shallow arc bulging 45 m towards Jianguomenwai Avenue. Straight extrusion. Grid-aligned.",
+   "facade": "Dark blue-black reflective glass curtain wall, smooth and sheer.",
+   "sources": [
+    "https://www.openstreetmap.org/way/33459296"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (OSM tag only)",
+    "floors_above_ground (OSM tag only)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "guanghua_soho",
+   "name_english": "Guanghua Road SOHO",
+   "name_chinese": "光华路SOHO",
+   "latitude": 39.9116,
+   "longitude": 116.44613,
+   "architectural_height_meters": 60,
+   "roof_height_meters": null,
+   "floors_above_ground": 15,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": 75000,
+   "completion_year": 2008,
+   "architect": null,
+   "use_mix": "small offices over a retail base",
+   "plan_shape": "long rectangular bar (four linked blocks)",
+   "plan_dimensions": "OSM footprint 111 m east-west x 40 m north-south. CTBUH lists 60 m. Straight extrusion. Grid-aligned. The separate Guanghua Road SOHO 2 (gmp Architekten, 2015, 103,000 m2) stands nearby and is not this building.",
+   "facade": "White panels with a regular pattern of circular / rounded windows.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/guanghualu-soho/20485",
+    "https://www.archdaily.com/774067/guanghualu-soho-2-gmp-architekten",
+    "https://www.openstreetmap.org/way/233513049"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (CTBUH snippet, building not positively identified)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_central_place",
+   "name_english": "China Central Place office towers (Huamao Center)",
+   "name_chinese": "华贸中心写字楼",
+   "latitude": 39.90799,
+   "longitude": 116.47475,
+   "architectural_height_meters": 167,
+   "roof_height_meters": null,
+   "floors_above_ground": 36,
+   "floors_below_ground": 4,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2007,
+   "architect": "Kohn Pedersen Fox",
+   "use_mix": "three office towers, with hotels (Ritz-Carlton, JW Marriott), apartments and the SKP department store nearby",
+   "plan_shape": "three parallel lens / parallelogram slabs set diagonally to the street grid",
+   "plan_dimensions": "Three towers in an east-west row on the north side of Jianguo Road, about 1.05-1.26 km east of the Guomao interchange. Each OSM footprint about 87 m x 35 m, rotated about 50 degrees from the street grid (long axis running south-west to north-east). Centres: Tower 1 39.90799, 116.47350; Tower 2 39.90799, 116.47476; Tower 3 39.90799, 116.47599. Heights: Tower 1 167 m / 36 floors (2006), Tower 2 151 m / 32 floors (2007), Tower 3 lower (about 120 m). Straight shafts with sliced, sloping tops.",
+   "facade": "Clear blue-green glass curtain wall with fine horizontal lines, sheer and crystalline.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/289331433",
+    "https://www.openstreetmap.org/way/289331434",
+    "https://www.openstreetmap.org/way/289331435"
+   ],
+   "unconfirmed": [
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect (from memory)",
+    "plan_shape",
+    "plan_dimensions (Tower 3 height estimated)",
+    "facade"
+   ]
+  },
+  {
+   "key": "beijing_ifc",
+   "name_english": "Beijing International Finance Center (Beijing IFC, West Tower A/B)",
+   "name_chinese": "北京国际财源中心（IFC）",
+   "latitude": 39.90626,
+   "longitude": 116.44673,
+   "architectural_height_meters": 152.95,
+   "roof_height_meters": null,
+   "floors_above_ground": 36,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2010,
+   "architect": null,
+   "use_mix": "office",
+   "plan_shape": "rectangle with stepped corners",
+   "plan_dimensions": "OSM footprint 73.5 m east-west x 51.6 m north-south. On the south side of Jianguomenwai Avenue, about 1.24 km west of the Guomao interchange (western part of the CBD). Grid-aligned.",
+   "facade": "Glass curtain wall with stone-clad piers.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.skyscrapercenter.com/beijing/beijing-ifc-west-tower-ab/8743",
+    "https://www.openstreetmap.org/way/371402277"
+   ],
+   "unconfirmed": [
+    "floors_above_ground (36 Wikipedia, 25 OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "chaoyang_hopson_one",
+   "name_english": "Chaoyang Hopson One",
+   "name_chinese": "朝阳合生汇",
+   "latitude": 39.89267,
+   "longitude": 116.47363,
+   "architectural_height_meters": null,
+   "roof_height_meters": null,
+   "floors_above_ground": null,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": null,
+   "architect": null,
+   "use_mix": "shopping mall with office towers",
+   "plan_shape": "long podium block",
+   "plan_dimensions": "OSM footprint of the mall 353 m east-west x 104 m north-south. About 1.8 km south-south-east of the Guomao interchange (near Dajiaoting), outside the CBD proper and at the very edge of the 1.8 km study window. Listed as a location marker only.",
+   "facade": "Not surveyed.",
+   "sources": [
+    "https://www.openstreetmap.org/way/1246255713"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ]
+  },
+  {
+   "key": "china_world_apartments",
+   "name_english": "China World Apartments (North and South Lodge)",
+   "name_chinese": "国贸公寓（南、北公寓）",
+   "latitude": null,
+   "longitude": null,
+   "architectural_height_meters": 100,
+   "roof_height_meters": null,
+   "floors_above_ground": 30,
+   "floors_below_ground": null,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 1990,
+   "architect": "Nikken Sekkei / Sobel-Emery Roth (sources disagree)",
+   "use_mix": "serviced apartments (about 412 units after the 2018-2020 renovation)",
+   "plan_shape": "two square towers turned 45 degrees to the street grid, joined at a corner",
+   "plan_dimensions": "OSM footprints 1,096 m2 each",
+   "facade": "brown glass and panels, as on the owner's master plan drawing",
+   "sources": [
+    "https://www.cwtc.com/about.html",
+    "SkyscraperPage (106 m, marked unconfirmed)",
+    "see 01_survey/height_check/guomao_phase_1_massing.md"
+   ],
+   "unconfirmed": [
+    "architectural_height_meters (no official figure; 30 storeys x 3.3 m)",
+    "facade"
+   ]
+  },
+  {
+   "key": "core_zone_towers_2026",
+   "name_english": "Core zone towers Z3, Z4, Z5, Z6",
+   "name_chinese": "核心区Z3金通港中心、Z4民生银行、Z5大家未来中心、Z6维晟中心",
+   "latitude": null,
+   "longitude": null,
+   "architectural_height_meters": 160,
+   "roof_height_meters": null,
+   "floors_above_ground": 33,
+   "floors_below_ground": 5,
+   "gross_floor_area_square_meters": null,
+   "completion_year": 2026,
+   "architect": null,
+   "use_mix": "office",
+   "plan_shape": "not researched",
+   "plan_dimensions": "not researched",
+   "facade": "not researched",
+   "sources": [
+    "01_survey/height_check/heights_east.json (core_zone_plots)"
+   ],
+   "unconfirmed": [
+    "plan and facade of every tower",
+    "which plot outline is Z4, Z5 or Z6"
+   ]
+  }
+ ]
+}

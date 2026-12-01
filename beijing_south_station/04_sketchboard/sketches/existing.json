@@ -1,0 +1,10007 @@
+{
+ "protocol_version": 1,
+ "sketch_name": "existing",
+ "sketch_role": "existing_survey",
+ "description": "Beijing South Station as it is now (OpenStreetMap geometry + labelled approximations).",
+ "site_key": "beijing_south",
+ "coordinate_frame": {
+  "utm_epsg_code": 32650,
+  "origin_easting": 446358.42,
+  "origin_northing": 4412809.842,
+  "track_azimuth_degrees": 48.4
+ },
+ "levels": [
+  {
+   "key": "B3",
+   "label": "B3 · Metro Line 14",
+   "elevation_meters": -25.0,
+   "floor_height_meters": 6.0
+  },
+  {
+   "key": "B2",
+   "label": "B2 · Metro Line 4",
+   "elevation_meters": -18.0,
+   "floor_height_meters": 6.0
+  },
+  {
+   "key": "B1",
+   "label": "B1 · Transfer hall / arrivals / parking",
+   "elevation_meters": -11.5,
+   "floor_height_meters": 3.7
+  },
+  {
+   "key": "M",
+   "label": "M · Car-park mezzanine",
+   "elevation_meters": -7.8,
+   "floor_height_meters": 6.0
+  },
+  {
+   "key": "G",
+   "label": "G · Platforms / street",
+   "elevation_meters": 0.0,
+   "floor_height_meters": 9.0
+  },
+  {
+   "key": "L2",
+   "label": "L2 · Elevated departure hall",
+   "elevation_meters": 9.0,
+   "floor_height_meters": 9.0
+  },
+  {
+   "key": "L3",
+   "label": "L3 · Mezzanine",
+   "elevation_meters": 18.0,
+   "floor_height_meters": 6.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "existing_site_boundary_001",
+   "element_type": "site_boundary",
+   "level_key": "G",
+   "applies_to_all_levels": true,
+   "name": "Station precinct (approximate)",
+   "status": "existing",
+   "source": "approximation: hull of the oval and the ring viaduct + 25 m",
+   "note": "APPROXIMATE. Replace with the planning red line.",
+   "points": [
+    [
+     -165.79,
+     -441.94
+    ],
+    [
+     -192.58,
+     -445.44
+    ],
+    [
+     -235.47,
+     -399.97
+    ],
+    [
+     -412.39,
+     -0.2
+    ],
+    [
+     -413.43,
+     23.83
+    ],
+    [
+     -403.25,
+     49.39
+    ],
+    [
+     -336.49,
+     133.29
+    ],
+    [
+     -40.87,
+     312.16
+    ],
+    [
+     9.9,
+     321.61
+    ],
+    [
+     440.74,
+     102.51
+    ],
+    [
+     446.57,
+     84.26
+    ],
+    [
+     437.78,
+     67.24
+    ]
+   ]
+  },
+  {
+   "id": "existing_canopy_001",
+   "element_type": "canopy",
+   "level_key": "G",
+   "name": "Oval roof (whole station envelope)",
+   "literal_model": "oval_station_shell",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045237",
+   "points": [
+    [
+     -184.18,
+     -161.75
+    ],
+    [
+     -168.36,
+     -176.57
+    ],
+    [
+     -151.3,
+     -188.73
+    ],
+    [
+     -129.14,
+     -198.21
+    ],
+    [
+     -105.02,
+     -204.97
+    ],
+    [
+     -77.36,
+     -207.1
+    ],
+    [
+     -41.49,
+     -206.19
+    ],
+    [
+     -4.4,
+     -197.53
+    ],
+    [
+     35.08,
+     -181.5
+    ],
+    [
+     82.03,
+     -157.75
+    ],
+    [
+     111.77,
+     -134.33
+    ],
+    [
+     119.66,
+     -128.12
+    ],
+    [
+     151.86,
+     -92.62
+    ],
+    [
+     177.87,
+     -52.81
+    ],
+    [
+     198.03,
+     -12.59
+    ],
+    [
+     209.55,
+     18.79
+    ],
+    [
+     215.22,
+     49.03
+    ],
+    [
+     217.0,
+     80.85
+    ],
+    [
+     212.89,
+     106.12
+    ],
+    [
+     206.4,
+     125.58
+    ],
+    [
+     195.62,
+     145.45
+    ],
+    [
+     182.11,
+     164.18
+    ],
+    [
+     168.19,
+     178.64
+    ],
+    [
+     151.11,
+     190.41
+    ],
+    [
+     128.19,
+     199.89
+    ],
+    [
+     102.12,
+     206.29
+    ],
+    [
+     76.01,
+     208.79
+    ],
+    [
+     45.21,
+     206.69
+    ],
+    [
+     9.3,
+     199.17
+    ],
+    [
+     -35.26,
+     182.4
+    ],
+    [
+     -73.22,
+     160.92
+    ],
+    [
+     -113.9,
+     132.06
+    ],
+    [
+     -149.72,
+     93.64
+    ],
+    [
+     -177.02,
+     59.05
+    ],
+    [
+     -197.96,
+     18.43
+    ],
+    [
+     -211.1,
+     -19.05
+    ],
+    [
+     -216.34,
+     -46.44
+    ],
+    [
+     -217.43,
+     -78.03
+    ],
+    [
+     -213.39,
+     -103.3
+    ],
+    [
+     -206.44,
+     -124.99
+    ],
+    [
+     -196.85,
+     -145.2
+    ]
+   ],
+   "base_offset_meters": 20.0,
+   "note": "Outline is surveyed; roof height is approximate."
+  },
+  {
+   "id": "existing_concourse_001",
+   "element_type": "concourse",
+   "level_key": "L2",
+   "name": "Elevated departure / waiting hall",
+   "status": "existing",
+   "source": "approximation: area enclosed by the OSM ring viaduct, set back 14 m for kerb and drop-off lanes",
+   "points": [
+    [
+     -32.06,
+     126.34
+    ],
+    [
+     0.11,
+     111.02
+    ],
+    [
+     34.85,
+     83.58
+    ],
+    [
+     69.3,
+     48.79
+    ],
+    [
+     98.31,
+     5.71
+    ],
+    [
+     117.66,
+     -34.6
+    ],
+    [
+     125.69,
+     -62.48
+    ],
+    [
+     129.09,
+     -85.15
+    ],
+    [
+     123.89,
+     -100.0
+    ],
+    [
+     106.21,
+     -119.19
+    ],
+    [
+     86.22,
+     -136.2
+    ],
+    [
+     70.43,
+     -141.09
+    ],
+    [
+     47.93,
+     -135.77
+    ],
+    [
+     0.14,
+     -115.81
+    ],
+    [
+     -40.0,
+     -88.17
+    ],
+    [
+     -75.69,
+     -48.93
+    ],
+    [
+     -106.22,
+     -1.85
+    ],
+    [
+     -123.87,
+     43.03
+    ],
+    [
+     -130.6,
+     71.56
+    ],
+    [
+     -128.9,
+     90.71
+    ],
+    [
+     -110.54,
+     114.07
+    ],
+    [
+     -82.15,
+     132.0
+    ],
+    [
+     -61.23,
+     134.78
+    ]
+   ],
+   "program": "station",
+   "note": "APPROXIMATE outline. Real hall plan to be traced."
+  },
+  {
+   "id": "existing_concourse_002",
+   "element_type": "concourse",
+   "level_key": "B1",
+   "name": "Transfer hall / arrivals",
+   "status": "existing",
+   "source": "approximation: central band of the OSM oval",
+   "points": [
+    [
+     151.86,
+     -92.62
+    ],
+    [
+     119.66,
+     -128.12
+    ],
+    [
+     111.77,
+     -134.33
+    ],
+    [
+     82.03,
+     -157.75
+    ],
+    [
+     35.08,
+     -181.5
+    ],
+    [
+     34.34,
+     -181.8
+    ],
+    [
+     -177.93,
+     57.28
+    ],
+    [
+     -177.02,
+     59.05
+    ],
+    [
+     -149.72,
+     93.64
+    ],
+    [
+     -113.9,
+     132.06
+    ],
+    [
+     -73.22,
+     160.92
+    ],
+    [
+     -35.26,
+     182.4
+    ],
+    [
+     -35.02,
+     182.49
+    ],
+    [
+     176.18,
+     -55.39
+    ]
+   ],
+   "program": "station",
+   "note": "APPROXIMATE outline. Arrivals, metro transfer, taxi pick-up."
+  },
+  {
+   "id": "existing_parking_001",
+   "element_type": "parking",
+   "level_key": "B1",
+   "name": "Underground car park (south-west)",
+   "status": "existing",
+   "source": "approximation: outer cap of the OSM oval",
+   "points": [
+    [
+     -4.4,
+     -197.53
+    ],
+    [
+     -41.49,
+     -206.19
+    ],
+    [
+     -77.36,
+     -207.1
+    ],
+    [
+     -105.02,
+     -204.97
+    ],
+    [
+     -129.14,
+     -198.21
+    ],
+    [
+     -151.3,
+     -188.73
+    ],
+    [
+     -168.36,
+     -176.57
+    ],
+    [
+     -184.18,
+     -161.75
+    ],
+    [
+     -196.85,
+     -145.2
+    ],
+    [
+     -206.44,
+     -124.99
+    ],
+    [
+     -213.39,
+     -103.3
+    ],
+    [
+     -217.43,
+     -78.03
+    ],
+    [
+     -216.34,
+     -46.44
+    ],
+    [
+     -211.1,
+     -19.05
+    ],
+    [
+     -197.96,
+     18.43
+    ],
+    [
+     -177.93,
+     57.28
+    ],
+    [
+     34.34,
+     -181.8
+    ]
+   ],
+   "program": "parking",
+   "floor_count": 1,
+   "note": "APPROXIMATE outline."
+  },
+  {
+   "id": "existing_parking_002",
+   "element_type": "parking",
+   "level_key": "B1",
+   "name": "Underground car park (north-east)",
+   "status": "existing",
+   "source": "approximation: outer cap of the OSM oval",
+   "points": [
+    [
+     9.3,
+     199.17
+    ],
+    [
+     45.21,
+     206.69
+    ],
+    [
+     76.01,
+     208.79
+    ],
+    [
+     102.12,
+     206.29
+    ],
+    [
+     128.19,
+     199.89
+    ],
+    [
+     151.11,
+     190.41
+    ],
+    [
+     168.19,
+     178.64
+    ],
+    [
+     182.11,
+     164.18
+    ],
+    [
+     195.62,
+     145.45
+    ],
+    [
+     206.4,
+     125.58
+    ],
+    [
+     212.89,
+     106.12
+    ],
+    [
+     217.0,
+     80.85
+    ],
+    [
+     215.22,
+     49.03
+    ],
+    [
+     209.55,
+     18.79
+    ],
+    [
+     198.03,
+     -12.59
+    ],
+    [
+     177.87,
+     -52.81
+    ],
+    [
+     176.18,
+     -55.39
+    ],
+    [
+     -35.02,
+     182.49
+    ]
+   ],
+   "program": "parking",
+   "floor_count": 1,
+   "note": "APPROXIMATE outline."
+  },
+  {
+   "id": "existing_platform_001",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站01站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045235",
+   "points": [
+    [
+     118.08,
+     250.61
+    ],
+    [
+     -267.79,
+     -92.32
+    ],
+    [
+     -278.34,
+     -80.54
+    ],
+    [
+     107.46,
+     262.46
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_002",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站02站台03站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045231",
+   "points": [
+    [
+     123.98,
+     244.59
+    ],
+    [
+     131.67,
+     235.99
+    ],
+    [
+     -253.97,
+     -105.99
+    ],
+    [
+     -261.58,
+     -97.47
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_003",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站04站台05站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045229",
+   "points": [
+    [
+     140.78,
+     232.69
+    ],
+    [
+     148.8,
+     223.74
+    ],
+    [
+     -239.47,
+     -121.81
+    ],
+    [
+     -247.55,
+     -112.79
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_004",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站06站台07站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045227",
+   "points": [
+    [
+     144.66,
+     206.61
+    ],
+    [
+     152.2,
+     198.19
+    ],
+    [
+     -216.74,
+     -129.18
+    ],
+    [
+     -224.21,
+     -120.83
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_005",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站08站台09站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045233",
+   "points": [
+    [
+     166.6,
+     183.42
+    ],
+    [
+     -202.85,
+     -144.45
+    ],
+    [
+     -210.76,
+     -135.63
+    ],
+    [
+     158.63,
+     192.32
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_006",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站10站台11站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045239",
+   "points": [
+    [
+     181.19,
+     168.93
+    ],
+    [
+     -189.57,
+     -159.43
+    ],
+    [
+     -197.0,
+     -151.11
+    ],
+    [
+     173.69,
+     177.32
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_007",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站12站台13站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045234",
+   "points": [
+    [
+     -6.16,
+     -8.85
+    ],
+    [
+     186.85,
+     161.45
+    ],
+    [
+     194.83,
+     152.51
+    ],
+    [
+     -175.03,
+     -174.93
+    ],
+    [
+     -183.07,
+     -165.92
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_008",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站14站台15站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045230",
+   "points": [
+    [
+     208.71,
+     137.33
+    ],
+    [
+     -162.28,
+     -190.55
+    ],
+    [
+     -170.13,
+     -181.73
+    ],
+    [
+     200.8,
+     146.2
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_009",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站16站台17站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045236",
+   "points": [
+    [
+     213.69,
+     130.95
+    ],
+    [
+     222.44,
+     121.91
+    ],
+    [
+     -148.06,
+     -205.69
+    ],
+    [
+     -155.67,
+     -197.09
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_010",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站18站台19站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045226",
+   "points": [
+    [
+     -140.47,
+     -213.58
+    ],
+    [
+     215.99,
+     102.58
+    ],
+    [
+     223.49,
+     94.19
+    ],
+    [
+     -132.91,
+     -222.03
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_011",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站20站台21站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045238",
+   "points": [
+    [
+     237.56,
+     79.65
+    ],
+    [
+     -119.25,
+     -237.56
+    ],
+    [
+     -126.94,
+     -228.97
+    ],
+    [
+     229.93,
+     88.17
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_012",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站22站台23站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045228",
+   "points": [
+    [
+     -105.95,
+     -253.79
+    ],
+    [
+     -113.75,
+     -245.06
+    ],
+    [
+     243.71,
+     71.81
+    ],
+    [
+     251.44,
+     63.15
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_013",
+   "element_type": "platform",
+   "level_key": "G",
+   "name": "北京南站24站台",
+   "status": "existing",
+   "source": "OpenStreetMap way/43045232",
+   "points": [
+    [
+     -99.06,
+     -260.34
+    ],
+    [
+     257.78,
+     56.58
+    ],
+    [
+     265.61,
+     47.83
+    ],
+    [
+     -91.28,
+     -269.03
+    ]
+   ]
+  },
+  {
+   "id": "existing_track_001",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/26290074",
+   "points": [
+    [
+     119.65,
+     249.51
+    ],
+    [
+     133.4,
+     259.9
+    ],
+    [
+     146.75,
+     269.3
+    ],
+    [
+     163.62,
+     280.27
+    ],
+    [
+     180.63,
+     289.43
+    ],
+    [
+     208.58,
+     303.48
+    ],
+    [
+     228.36,
+     311.99
+    ],
+    [
+     248.09,
+     319.27
+    ],
+    [
+     265.22,
+     324.9
+    ],
+    [
+     277.66,
+     328.23
+    ],
+    [
+     294.09,
+     332.3
+    ],
+    [
+     319.88,
+     337.48
+    ],
+    [
+     342.67,
+     340.44
+    ],
+    [
+     359.03,
+     342.05
+    ],
+    [
+     377.76,
+     343.43
+    ],
+    [
+     401.69,
+     343.38
+    ],
+    [
+     438.33,
+     341.72
+    ],
+    [
+     463.79,
+     338.02
+    ],
+    [
+     493.45,
+     331.94
+    ],
+    [
+     527.42,
+     323.36
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_002",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/26354005",
+   "points": [
+    [
+     -142.71,
+     -213.14
+    ],
+    [
+     -179.11,
+     -247.4
+    ],
+    [
+     -190.73,
+     -260.18
+    ],
+    [
+     -207.84,
+     -280.83
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_003",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046258",
+   "points": [
+    [
+     -344.53,
+     -210.13
+    ],
+    [
+     -327.33,
+     -186.7
+    ],
+    [
+     -313.54,
+     -169.27
+    ],
+    [
+     -291.47,
+     -144.74
+    ],
+    [
+     -253.65,
+     -108.36
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_004",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046259",
+   "points": [
+    [
+     -356.19,
+     -211.1
+    ],
+    [
+     -350.11,
+     -200.34
+    ],
+    [
+     -340.58,
+     -184.51
+    ],
+    [
+     -324.54,
+     -161.01
+    ],
+    [
+     -313.33,
+     -146.59
+    ],
+    [
+     -304.03,
+     -134.92
+    ],
+    [
+     -291.96,
+     -122.79
+    ],
+    [
+     -264.81,
+     -97.71
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_005",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046260",
+   "points": [
+    [
+     -487.76,
+     -571.79
+    ],
+    [
+     -501.22,
+     -597.44
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_006",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046262",
+   "points": [
+    [
+     -250.32,
+     -112.21
+    ],
+    [
+     -288.81,
+     -148.19
+    ],
+    [
+     -310.81,
+     -172.81
+    ],
+    [
+     -324.58,
+     -189.9
+    ],
+    [
+     -340.56,
+     -211.49
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_007",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046264",
+   "points": [
+    [
+     -239.23,
+     -124.58
+    ],
+    [
+     -292.65,
+     -171.94
+    ],
+    [
+     -309.18,
+     -190.21
+    ],
+    [
+     -327.05,
+     -212.87
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_008",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046265",
+   "points": [
+    [
+     -365.66,
+     -281.44
+    ],
+    [
+     -383.17,
+     -320.35
+    ],
+    [
+     -415.23,
+     -390.18
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_009",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046266",
+   "points": [
+    [
+     -315.46,
+     -214.37
+    ],
+    [
+     -301.19,
+     -194.37
+    ],
+    [
+     -287.73,
+     -177.78
+    ],
+    [
+     -260.97,
+     -152.27
+    ],
+    [
+     -225.36,
+     -120.08
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_010",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046267",
+   "points": [
+    [
+     -302.49,
+     -217.34
+    ],
+    [
+     -287.8,
+     -199.5
+    ],
+    [
+     -274.74,
+     -185.43
+    ],
+    [
+     -251.88,
+     -164.13
+    ],
+    [
+     -216.28,
+     -131.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_011",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046275",
+   "points": [
+    [
+     -401.91,
+     -411.02
+    ],
+    [
+     -370.02,
+     -341.32
+    ],
+    [
+     -342.34,
+     -281.4
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_012",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046276",
+   "points": [
+    [
+     -401.91,
+     -411.02
+    ],
+    [
+     -377.47,
+     -340.69
+    ],
+    [
+     -352.28,
+     -282.49
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_013",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046277",
+   "points": [
+    [
+     -342.34,
+     -281.4
+    ],
+    [
+     -323.47,
+     -247.8
+    ],
+    [
+     -302.49,
+     -217.34
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_014",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046278",
+   "points": [
+    [
+     -352.28,
+     -282.49
+    ],
+    [
+     -335.86,
+     -247.04
+    ],
+    [
+     -315.46,
+     -214.37
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_015",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046279",
+   "points": [
+    [
+     -327.05,
+     -212.87
+    ],
+    [
+     -346.73,
+     -243.88
+    ],
+    [
+     -365.66,
+     -281.44
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_016",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046280",
+   "points": [
+    [
+     -340.56,
+     -211.49
+    ],
+    [
+     -360.28,
+     -245.38
+    ],
+    [
+     -375.72,
+     -280.93
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_017",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046281",
+   "points": [
+    [
+     -379.95,
+     -281.05
+    ],
+    [
+     -364.17,
+     -244.66
+    ],
+    [
+     -344.53,
+     -210.13
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_018",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046282",
+   "points": [
+    [
+     -385.57,
+     -279.39
+    ],
+    [
+     -371.97,
+     -244.5
+    ],
+    [
+     -363.84,
+     -226.26
+    ],
+    [
+     -356.19,
+     -211.1
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_019",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046283",
+   "points": [
+    [
+     -388.77,
+     -279.59
+    ],
+    [
+     -376.61,
+     -244.41
+    ],
+    [
+     -368.58,
+     -223.99
+    ],
+    [
+     -361.2,
+     -209.36
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_020",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段B线",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046285",
+   "points": [
+    [
+     -21.17,
+     7.35
+    ],
+    [
+     -198.75,
+     -149.97
+    ],
+    [
+     -235.86,
+     -184.88
+    ],
+    [
+     -255.84,
+     -205.89
+    ],
+    [
+     -273.22,
+     -227.48
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_021",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046286",
+   "points": [
+    [
+     -263.43,
+     -231.16
+    ],
+    [
+     -227.08,
+     -195.35
+    ],
+    [
+     -189.69,
+     -160.95
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_022",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046287",
+   "points": [
+    [
+     -202.11,
+     -146.85
+    ],
+    [
+     -238.87,
+     -179.64
+    ],
+    [
+     -260.96,
+     -200.72
+    ],
+    [
+     -280.92,
+     -224.75
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_023",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046288",
+   "points": [
+    [
+     -184.66,
+     -164.68
+    ],
+    [
+     -222.8,
+     -198.99
+    ],
+    [
+     -259.56,
+     -234.59
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_024",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046289",
+   "points": [
+    [
+     3.23,
+     -18.86
+    ],
+    [
+     -177.61,
+     -179.0
+    ],
+    [
+     -212.52,
+     -210.73
+    ],
+    [
+     -248.3,
+     -242.12
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_025",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046290",
+   "points": [
+    [
+     -173.54,
+     -181.92
+    ],
+    [
+     -207.79,
+     -214.38
+    ],
+    [
+     -242.96,
+     -245.58
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_026",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046291",
+   "points": [
+    [
+     -323.97,
+     -280.91
+    ],
+    [
+     -315.43,
+     -263.25
+    ],
+    [
+     -308.58,
+     -250.92
+    ],
+    [
+     -298.92,
+     -234.21
+    ],
+    [
+     -290.1,
+     -219.79
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_027",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046298",
+   "points": [
+    [
+     -242.96,
+     -245.58
+    ],
+    [
+     -258.19,
+     -259.62
+    ],
+    [
+     -274.26,
+     -277.33
+    ],
+    [
+     -289.0,
+     -297.81
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_028",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046299",
+   "points": [
+    [
+     -248.3,
+     -242.12
+    ],
+    [
+     -272.47,
+     -266.49
+    ],
+    [
+     -295.63,
+     -295.23
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_029",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046300",
+   "points": [
+    [
+     -259.56,
+     -234.59
+    ],
+    [
+     -282.19,
+     -261.97
+    ],
+    [
+     -301.99,
+     -290.93
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_030",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046301",
+   "points": [
+    [
+     -306.34,
+     -288.36
+    ],
+    [
+     -286.29,
+     -258.51
+    ],
+    [
+     -263.43,
+     -231.16
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_031",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段B线",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046302",
+   "points": [
+    [
+     -273.22,
+     -227.48
+    ],
+    [
+     -291.62,
+     -253.0
+    ],
+    [
+     -311.0,
+     -285.04
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_032",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046303",
+   "points": [
+    [
+     -280.92,
+     -224.75
+    ],
+    [
+     -302.29,
+     -253.38
+    ],
+    [
+     -308.84,
+     -264.04
+    ],
+    [
+     -319.59,
+     -283.29
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_033",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046304",
+   "points": [
+    [
+     -290.1,
+     -219.79
+    ],
+    [
+     -280.29,
+     -206.11
+    ],
+    [
+     -270.9,
+     -194.24
+    ],
+    [
+     -247.62,
+     -168.6
+    ],
+    [
+     -212.78,
+     -135.06
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_034",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046305",
+   "points": [
+    [
+     -161.89,
+     -192.81
+    ],
+    [
+     -197.82,
+     -226.23
+    ],
+    [
+     -230.9,
+     -255.1
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_035",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046306",
+   "points": [
+    [
+     -158.22,
+     -196.54
+    ],
+    [
+     -194.06,
+     -230.07
+    ],
+    [
+     -227.83,
+     -258.93
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_036",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046307",
+   "points": [
+    [
+     -147.33,
+     -208.66
+    ],
+    [
+     -184.08,
+     -241.67
+    ],
+    [
+     -216.87,
+     -268.95
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_037",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046308",
+   "points": [
+    [
+     -216.87,
+     -268.95
+    ],
+    [
+     -269.65,
+     -316.36
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_038",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046309",
+   "points": [
+    [
+     -227.83,
+     -258.93
+    ],
+    [
+     -265.77,
+     -293.62
+    ],
+    [
+     -279.14,
+     -306.6
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_039",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046310",
+   "points": [
+    [
+     -230.9,
+     -255.1
+    ],
+    [
+     -268.73,
+     -289.26
+    ],
+    [
+     -283.69,
+     -304.69
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_040",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046314",
+   "points": [
+    [
+     -193.2,
+     -298.79
+    ],
+    [
+     -177.85,
+     -285.91
+    ],
+    [
+     -158.12,
+     -271.67
+    ],
+    [
+     -139.8,
+     -257.82
+    ],
+    [
+     -119.32,
+     -240.57
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_041",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046315",
+   "points": [
+    [
+     -104.8,
+     -255.77
+    ],
+    [
+     -125.49,
+     -272.59
+    ],
+    [
+     -144.89,
+     -286.76
+    ],
+    [
+     -179.3,
+     -310.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_042",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046316",
+   "points": [
+    [
+     -133.29,
+     -225.26
+    ],
+    [
+     -169.74,
+     -257.17
+    ],
+    [
+     -186.57,
+     -272.17
+    ],
+    [
+     -201.86,
+     -287.87
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_043",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046317",
+   "points": [
+    [
+     -130.25,
+     -229.04
+    ],
+    [
+     -167.33,
+     -261.25
+    ],
+    [
+     -183.25,
+     -276.11
+    ],
+    [
+     -199.09,
+     -292.11
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_044",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046318",
+   "points": [
+    [
+     -115.58,
+     -243.97
+    ],
+    [
+     -137.13,
+     -262.03
+    ],
+    [
+     -155.1,
+     -276.23
+    ],
+    [
+     -174.43,
+     -290.26
+    ],
+    [
+     -189.88,
+     -303.14
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_045",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046319",
+   "points": [
+    [
+     -101.41,
+     -259.62
+    ],
+    [
+     -120.61,
+     -276.36
+    ],
+    [
+     -131.84,
+     -285.55
+    ],
+    [
+     -146.97,
+     -296.92
+    ],
+    [
+     -177.77,
+     -316.06
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_046",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046320",
+   "points": [
+    [
+     -236.82,
+     -354.69
+    ],
+    [
+     -251.24,
+     -369.19
+    ],
+    [
+     -263.58,
+     -382.39
+    ],
+    [
+     -270.19,
+     -389.31
+    ],
+    [
+     -289.24,
+     -408.18
+    ],
+    [
+     -293.31,
+     -411.91
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_047",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046321",
+   "points": [
+    [
+     -258.75,
+     -373.02
+    ],
+    [
+     -261.31,
+     -375.73
+    ],
+    [
+     -280.48,
+     -397.32
+    ],
+    [
+     -293.31,
+     -411.91
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_048",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046322",
+   "points": [
+    [
+     -330.51,
+     -445.57
+    ],
+    [
+     -313.17,
+     -426.57
+    ],
+    [
+     -296.33,
+     -408.76
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_049",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046324",
+   "points": [
+    [
+     -177.77,
+     -316.06
+    ],
+    [
+     -198.19,
+     -329.77
+    ],
+    [
+     -216.23,
+     -342.78
+    ],
+    [
+     -233.11,
+     -356.22
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_050",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046325",
+   "points": [
+    [
+     -179.3,
+     -310.2
+    ],
+    [
+     -201.72,
+     -325.63
+    ],
+    [
+     -220.11,
+     -340.1
+    ],
+    [
+     -236.82,
+     -354.69
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_051",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046326",
+   "points": [
+    [
+     -189.88,
+     -303.14
+    ],
+    [
+     -239.42,
+     -351.53
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_052",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046327",
+   "points": [
+    [
+     -241.7,
+     -348.78
+    ],
+    [
+     -229.76,
+     -334.52
+    ],
+    [
+     -216.76,
+     -320.99
+    ],
+    [
+     -202.63,
+     -307.99
+    ],
+    [
+     -193.2,
+     -298.79
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_053",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046328",
+   "points": [
+    [
+     -199.09,
+     -292.11
+    ],
+    [
+     -220.16,
+     -316.68
+    ],
+    [
+     -242.83,
+     -346.84
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_054",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046329",
+   "points": [
+    [
+     -201.86,
+     -287.87
+    ],
+    [
+     -217.24,
+     -306.64
+    ],
+    [
+     -245.91,
+     -344.2
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_055",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046330",
+   "points": [
+    [
+     -207.84,
+     -280.83
+    ],
+    [
+     -220.85,
+     -299.37
+    ],
+    [
+     -234.85,
+     -322.03
+    ],
+    [
+     -246.94,
+     -341.59
+    ]
+   ],
+   "width_meters": 3.4,
+   "note": "on viaduct"
+  },
+  {
+   "id": "existing_track_056",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046331",
+   "points": [
+    [
+     122.67,
+     244.69
+    ],
+    [
+     144.61,
+     261.75
+    ],
+    [
+     159.75,
+     271.58
+    ],
+    [
+     181.43,
+     284.48
+    ],
+    [
+     199.27,
+     293.9
+    ],
+    [
+     220.4,
+     303.6
+    ],
+    [
+     234.19,
+     309.31
+    ],
+    [
+     250.49,
+     314.82
+    ],
+    [
+     267.45,
+     319.87
+    ],
+    [
+     289.68,
+     325.78
+    ],
+    [
+     310.0,
+     330.38
+    ],
+    [
+     330.33,
+     334.16
+    ],
+    [
+     357.26,
+     337.5
+    ],
+    [
+     382.01,
+     338.8
+    ],
+    [
+     403.54,
+     338.56
+    ],
+    [
+     429.96,
+     337.38
+    ],
+    [
+     444.11,
+     335.53
+    ],
+    [
+     473.55,
+     332.15
+    ],
+    [
+     527.42,
+     323.36
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_057",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046334",
+   "points": [
+    [
+     537.53,
+     310.58
+    ],
+    [
+     506.9,
+     313.94
+    ],
+    [
+     490.5,
+     315.65
+    ],
+    [
+     464.2,
+     317.84
+    ],
+    [
+     454.4,
+     318.61
+    ],
+    [
+     441.82,
+     319.52
+    ],
+    [
+     425.55,
+     320.19
+    ],
+    [
+     410.63,
+     320.76
+    ],
+    [
+     393.04,
+     320.06
+    ],
+    [
+     373.18,
+     318.96
+    ],
+    [
+     354.16,
+     316.73
+    ],
+    [
+     327.2,
+     311.26
+    ],
+    [
+     309.73,
+     307.26
+    ],
+    [
+     294.35,
+     302.81
+    ],
+    [
+     283.7,
+     299.15
+    ],
+    [
+     269.12,
+     294.38
+    ],
+    [
+     251.12,
+     287.27
+    ],
+    [
+     240.4,
+     282.31
+    ],
+    [
+     225.02,
+     275.08
+    ],
+    [
+     210.28,
+     266.72
+    ],
+    [
+     191.41,
+     254.35
+    ],
+    [
+     178.21,
+     245.51
+    ],
+    [
+     164.71,
+     235.94
+    ],
+    [
+     149.87,
+     222.98
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_058",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046335",
+   "points": [
+    [
+     -361.2,
+     -209.36
+    ],
+    [
+     -344.91,
+     -181.27
+    ],
+    [
+     -322.44,
+     -149.38
+    ],
+    [
+     -310.9,
+     -135.48
+    ],
+    [
+     -298.15,
+     -121.85
+    ],
+    [
+     -268.52,
+     -94.35
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_059",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046336",
+   "points": [
+    [
+     634.86,
+     276.73
+    ],
+    [
+     665.24,
+     273.88
+    ],
+    [
+     701.51,
+     269.84
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_060",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046337",
+   "points": [
+    [
+     153.86,
+     197.65
+    ],
+    [
+     168.28,
+     210.05
+    ],
+    [
+     182.68,
+     221.32
+    ],
+    [
+     195.0,
+     229.84
+    ],
+    [
+     210.66,
+     240.08
+    ],
+    [
+     225.51,
+     248.99
+    ],
+    [
+     236.53,
+     254.41
+    ],
+    [
+     250.66,
+     261.79
+    ],
+    [
+     269.65,
+     270.48
+    ],
+    [
+     287.54,
+     277.59
+    ],
+    [
+     305.2,
+     283.35
+    ],
+    [
+     320.64,
+     287.6
+    ],
+    [
+     345.91,
+     292.59
+    ],
+    [
+     370.45,
+     297.09
+    ],
+    [
+     392.69,
+     299.27
+    ],
+    [
+     413.02,
+     300.39
+    ],
+    [
+     429.38,
+     300.95
+    ],
+    [
+     448.31,
+     300.21
+    ],
+    [
+     471.32,
+     298.09
+    ],
+    [
+     503.32,
+     294.98
+    ],
+    [
+     539.08,
+     290.78
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_061",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046338",
+   "points": [
+    [
+     156.42,
+     192.83
+    ],
+    [
+     177.01,
+     209.87
+    ],
+    [
+     195.34,
+     223.43
+    ],
+    [
+     210.29,
+     233.3
+    ],
+    [
+     223.74,
+     241.31
+    ],
+    [
+     240.16,
+     250.12
+    ],
+    [
+     257.12,
+     258.83
+    ],
+    [
+     276.83,
+     267.09
+    ],
+    [
+     297.33,
+     274.76
+    ],
+    [
+     317.39,
+     281.19
+    ],
+    [
+     337.15,
+     286.38
+    ],
+    [
+     358.74,
+     290.14
+    ],
+    [
+     374.93,
+     292.45
+    ],
+    [
+     394.03,
+     294.51
+    ],
+    [
+     412.66,
+     295.4
+    ],
+    [
+     449.15,
+     294.93
+    ],
+    [
+     596.28,
+     280.46
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_062",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046339",
+   "points": [
+    [
+     167.92,
+     182.46
+    ],
+    [
+     180.27,
+     193.43
+    ],
+    [
+     192.94,
+     203.57
+    ],
+    [
+     208.44,
+     214.87
+    ],
+    [
+     221.03,
+     223.34
+    ],
+    [
+     235.3,
+     232.37
+    ],
+    [
+     251.24,
+     241.15
+    ],
+    [
+     268.6,
+     249.98
+    ],
+    [
+     289.32,
+     259.37
+    ],
+    [
+     309.1,
+     267.04
+    ],
+    [
+     329.61,
+     273.14
+    ],
+    [
+     349.56,
+     279.23
+    ],
+    [
+     373.56,
+     284.6
+    ],
+    [
+     386.45,
+     286.46
+    ],
+    [
+     413.13,
+     288.86
+    ],
+    [
+     428.68,
+     289.24
+    ],
+    [
+     447.38,
+     289.39
+    ],
+    [
+     473.21,
+     287.85
+    ],
+    [
+     548.56,
+     279.93
+    ],
+    [
+     582.19,
+     277.63
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_063",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段B线",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046340",
+   "points": [
+    [
+     172.22,
+     178.67
+    ],
+    [
+     187.45,
+     191.56
+    ],
+    [
+     204.94,
+     205.64
+    ],
+    [
+     219.85,
+     216.43
+    ],
+    [
+     236.99,
+     227.2
+    ],
+    [
+     252.01,
+     235.86
+    ],
+    [
+     273.09,
+     245.91
+    ],
+    [
+     297.25,
+     256.31
+    ],
+    [
+     321.43,
+     265.04
+    ],
+    [
+     344.05,
+     271.96
+    ],
+    [
+     375.64,
+     279.19
+    ],
+    [
+     397.55,
+     282.86
+    ],
+    [
+     413.96,
+     283.96
+    ],
+    [
+     433.34,
+     284.64
+    ],
+    [
+     449.57,
+     284.46
+    ],
+    [
+     460.35,
+     283.95
+    ],
+    [
+     472.54,
+     282.99
+    ],
+    [
+     488.82,
+     281.12
+    ],
+    [
+     524.93,
+     278.53
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_064",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046343",
+   "points": [
+    [
+     582.37,
+     272.82
+    ],
+    [
+     553.84,
+     271.29
+    ],
+    [
+     456.69,
+     263.73
+    ],
+    [
+     430.9,
+     261.08
+    ],
+    [
+     410.7,
+     258.43
+    ],
+    [
+     391.67,
+     254.7
+    ],
+    [
+     372.14,
+     249.49
+    ],
+    [
+     349.39,
+     242.24
+    ],
+    [
+     327.44,
+     233.31
+    ],
+    [
+     310.26,
+     225.32
+    ],
+    [
+     296.59,
+     218.7
+    ],
+    [
+     283.5,
+     211.19
+    ],
+    [
+     268.45,
+     202.15
+    ],
+    [
+     253.88,
+     192.44
+    ],
+    [
+     239.68,
+     181.96
+    ],
+    [
+     222.97,
+     168.75
+    ],
+    [
+     199.31,
+     147.57
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_065",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046344",
+   "points": [
+    [
+     545.62,
+     265.52
+    ],
+    [
+     474.41,
+     260.93
+    ],
+    [
+     459.55,
+     259.61
+    ],
+    [
+     443.6,
+     258.25
+    ],
+    [
+     425.33,
+     255.16
+    ],
+    [
+     412.49,
+     252.34
+    ],
+    [
+     399.48,
+     248.75
+    ],
+    [
+     385.79,
+     244.35
+    ],
+    [
+     373.28,
+     239.83
+    ],
+    [
+     360.4,
+     235.2
+    ],
+    [
+     347.31,
+     230.03
+    ],
+    [
+     335.09,
+     225.11
+    ],
+    [
+     323.0,
+     219.0
+    ],
+    [
+     308.62,
+     211.39
+    ],
+    [
+     295.29,
+     203.93
+    ],
+    [
+     281.15,
+     194.9
+    ],
+    [
+     264.1,
+     182.72
+    ],
+    [
+     244.75,
+     167.96
+    ],
+    [
+     209.4,
+     135.87
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_066",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046346",
+   "points": [
+    [
+     499.9,
+     259.8
+    ],
+    [
+     461.23,
+     254.82
+    ],
+    [
+     445.43,
+     252.36
+    ],
+    [
+     428.57,
+     248.88
+    ],
+    [
+     412.51,
+     245.33
+    ],
+    [
+     396.66,
+     241.37
+    ],
+    [
+     383.8,
+     237.67
+    ],
+    [
+     367.35,
+     231.62
+    ],
+    [
+     351.89,
+     225.7
+    ],
+    [
+     336.64,
+     218.96
+    ],
+    [
+     319.03,
+     209.93
+    ],
+    [
+     301.07,
+     200.07
+    ],
+    [
+     285.8,
+     190.1
+    ],
+    [
+     268.99,
+     178.74
+    ],
+    [
+     249.88,
+     164.75
+    ],
+    [
+     212.53,
+     132.16
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_067",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046348",
+   "points": [
+    [
+     228.61,
+     116.93
+    ],
+    [
+     248.75,
+     134.05
+    ],
+    [
+     272.4,
+     151.99
+    ],
+    [
+     297.36,
+     168.93
+    ],
+    [
+     323.59,
+     182.45
+    ],
+    [
+     352.37,
+     194.96
+    ],
+    [
+     384.08,
+     206.29
+    ],
+    [
+     419.8,
+     215.62
+    ],
+    [
+     457.24,
+     221.67
+    ],
+    [
+     543.11,
+     232.04
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_068",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046349",
+   "points": [
+    [
+     223.5,
+     92.26
+    ],
+    [
+     278.63,
+     138.52
+    ],
+    [
+     304.38,
+     157.66
+    ],
+    [
+     324.53,
+     170.49
+    ],
+    [
+     347.67,
+     182.88
+    ],
+    [
+     370.3,
+     192.67
+    ],
+    [
+     389.1,
+     200.07
+    ],
+    [
+     408.16,
+     206.3
+    ],
+    [
+     432.64,
+     212.05
+    ],
+    [
+     455.35,
+     216.63
+    ],
+    [
+     480.45,
+     221.1
+    ],
+    [
+     543.11,
+     232.04
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_069",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046350",
+   "points": [
+    [
+     227.02,
+     88.67
+    ],
+    [
+     272.88,
+     127.2
+    ],
+    [
+     297.17,
+     145.23
+    ],
+    [
+     315.74,
+     157.58
+    ],
+    [
+     335.64,
+     169.2
+    ],
+    [
+     357.64,
+     179.22
+    ],
+    [
+     381.55,
+     189.39
+    ],
+    [
+     419.14,
+     201.14
+    ],
+    [
+     446.14,
+     206.42
+    ],
+    [
+     538.12,
+     217.1
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_070",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046353",
+   "points": [
+    [
+     739.34,
+     247.83
+    ],
+    [
+     657.56,
+     233.49
+    ],
+    [
+     615.09,
+     225.88
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_071",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046354",
+   "points": [
+    [
+     539.04,
+     207.44
+    ],
+    [
+     471.92,
+     192.72
+    ],
+    [
+     447.1,
+     185.9
+    ],
+    [
+     415.77,
+     174.57
+    ],
+    [
+     390.99,
+     164.25
+    ],
+    [
+     366.31,
+     151.65
+    ],
+    [
+     348.63,
+     141.04
+    ],
+    [
+     330.36,
+     128.52
+    ],
+    [
+     308.55,
+     112.7
+    ],
+    [
+     281.99,
+     88.9
+    ],
+    [
+     253.4,
+     62.79
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_072",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43046355",
+   "points": [
+    [
+     539.04,
+     207.44
+    ],
+    [
+     485.22,
+     191.89
+    ],
+    [
+     460.2,
+     184.45
+    ],
+    [
+     436.85,
+     176.51
+    ],
+    [
+     414.95,
+     168.57
+    ],
+    [
+     393.36,
+     159.3
+    ],
+    [
+     372.01,
+     148.82
+    ],
+    [
+     348.34,
+     134.39
+    ],
+    [
+     329.73,
+     121.66
+    ],
+    [
+     297.59,
+     94.94
+    ],
+    [
+     257.3,
+     58.8
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_073",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047259",
+   "points": [
+    [
+     222.66,
+     120.9
+    ],
+    [
+     30.65,
+     -50.13
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_074",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047260",
+   "points": [
+    [
+     228.61,
+     116.93
+    ],
+    [
+     35.38,
+     -55.13
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_075",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047261",
+   "points": [
+    [
+     227.02,
+     88.67
+    ],
+    [
+     48.37,
+     -70.21
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_076",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047262",
+   "points": [
+    [
+     223.5,
+     92.26
+    ],
+    [
+     45.13,
+     -66.48
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_077",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047263",
+   "points": [
+    [
+     59.3,
+     -81.31
+    ],
+    [
+     238.1,
+     78.12
+    ],
+    [
+     252.05,
+     89.81
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_078",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047264",
+   "points": [
+    [
+     255.62,
+     85.43
+    ],
+    [
+     241.51,
+     73.3
+    ],
+    [
+     63.17,
+     -85.15
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_079",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047265",
+   "points": [
+    [
+     257.3,
+     58.8
+    ],
+    [
+     78.44,
+     -100.26
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_080",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047266",
+   "points": [
+    [
+     253.4,
+     62.79
+    ],
+    [
+     74.47,
+     -96.91
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_081",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047267",
+   "points": [
+    [
+     610.93,
+     229.64
+    ],
+    [
+     671.84,
+     240.98
+    ],
+    [
+     737.77,
+     252.57
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_082",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047275",
+   "points": [
+    [
+     209.4,
+     135.87
+    ],
+    [
+     17.6,
+     -33.92
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_083",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047276",
+   "points": [
+    [
+     212.53,
+     132.16
+    ],
+    [
+     20.16,
+     -38.39
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_084",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047278",
+   "points": [
+    [
+     199.31,
+     147.57
+    ],
+    [
+     6.1,
+     -23.19
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_085",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047279",
+   "points": [
+    [
+     -6.16,
+     -8.85
+    ],
+    [
+     -184.66,
+     -164.68
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_086",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047280",
+   "points": [
+    [
+     -189.69,
+     -160.95
+    ],
+    [
+     -8.98,
+     -5.32
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_087",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047281",
+   "points": [
+    [
+     167.92,
+     182.46
+    ],
+    [
+     -24.51,
+     11.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_088",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047283",
+   "points": [
+    [
+     153.86,
+     197.65
+    ],
+    [
+     -39.95,
+     25.45
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_089",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047284",
+   "points": [
+    [
+     156.42,
+     192.83
+    ],
+    [
+     -36.0,
+     21.94
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_090",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047285",
+   "points": [
+    [
+     149.87,
+     222.98
+    ],
+    [
+     -55.11,
+     39.88
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_091",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047286",
+   "points": [
+    [
+     143.57,
+     209.06
+    ],
+    [
+     -50.97,
+     35.5
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_092",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047287",
+   "points": [
+    [
+     -253.65,
+     -108.36
+    ],
+    [
+     -68.15,
+     56.19
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_093",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047288",
+   "points": [
+    [
+     135.64,
+     230.62
+    ],
+    [
+     -65.2,
+     52.21
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_094",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047289",
+   "points": [
+    [
+     -268.52,
+     -94.35
+    ],
+    [
+     -81.91,
+     70.96
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_095",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047290",
+   "points": [
+    [
+     -264.81,
+     -97.71
+    ],
+    [
+     -78.49,
+     66.94
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_096",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047291",
+   "points": [
+    [
+     638.74,
+     298.49
+    ],
+    [
+     685.75,
+     291.4
+    ],
+    [
+     724.82,
+     287.63
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_097",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047292",
+   "points": [
+    [
+     726.81,
+     282.45
+    ],
+    [
+     684.13,
+     286.32
+    ],
+    [
+     637.51,
+     293.38
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_098",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047293",
+   "points": [
+    [
+     143.57,
+     209.06
+    ],
+    [
+     154.19,
+     218.27
+    ],
+    [
+     167.5,
+     227.29
+    ],
+    [
+     180.51,
+     236.59
+    ],
+    [
+     195.87,
+     247.22
+    ],
+    [
+     214.23,
+     257.57
+    ],
+    [
+     235.14,
+     267.99
+    ],
+    [
+     254.16,
+     275.08
+    ],
+    [
+     291.43,
+     289.78
+    ],
+    [
+     308.64,
+     294.74
+    ],
+    [
+     327.3,
+     299.22
+    ],
+    [
+     349.31,
+     303.19
+    ],
+    [
+     370.37,
+     305.83
+    ],
+    [
+     387.82,
+     307.16
+    ],
+    [
+     407.85,
+     307.28
+    ],
+    [
+     434.25,
+     306.73
+    ],
+    [
+     445.83,
+     306.19
+    ],
+    [
+     466.15,
+     303.72
+    ],
+    [
+     489.13,
+     299.76
+    ],
+    [
+     512.31,
+     295.66
+    ],
+    [
+     539.08,
+     290.78
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_099",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047294",
+   "points": [
+    [
+     539.08,
+     290.78
+    ],
+    [
+     556.68,
+     287.52
+    ],
+    [
+     574.32,
+     283.96
+    ],
+    [
+     596.28,
+     280.46
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_100",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047297",
+   "points": [
+    [
+     182.08,
+     166.5
+    ],
+    [
+     202.22,
+     183.88
+    ],
+    [
+     221.3,
+     200.04
+    ],
+    [
+     236.13,
+     210.55
+    ],
+    [
+     251.98,
+     221.08
+    ],
+    [
+     267.71,
+     230.18
+    ],
+    [
+     287.95,
+     240.62
+    ],
+    [
+     303.97,
+     247.74
+    ],
+    [
+     329.57,
+     258.21
+    ],
+    [
+     361.5,
+     267.47
+    ],
+    [
+     375.15,
+     270.91
+    ],
+    [
+     393.76,
+     274.67
+    ],
+    [
+     411.35,
+     277.24
+    ],
+    [
+     430.96,
+     278.95
+    ],
+    [
+     448.05,
+     279.54
+    ],
+    [
+     524.93,
+     278.53
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_101",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/43047299",
+   "points": [
+    [
+     499.9,
+     259.8
+    ],
+    [
+     463.91,
+     252.67
+    ],
+    [
+     451.41,
+     250.23
+    ],
+    [
+     434.6,
+     245.57
+    ],
+    [
+     414.31,
+     239.78
+    ],
+    [
+     395.34,
+     233.67
+    ],
+    [
+     378.0,
+     227.04
+    ],
+    [
+     361.76,
+     220.4
+    ],
+    [
+     342.67,
+     211.08
+    ],
+    [
+     326.99,
+     202.18
+    ],
+    [
+     311.91,
+     193.16
+    ],
+    [
+     296.97,
+     183.12
+    ],
+    [
+     280.24,
+     170.97
+    ],
+    [
+     269.85,
+     162.57
+    ],
+    [
+     262.46,
+     156.02
+    ],
+    [
+     248.56,
+     143.56
+    ],
+    [
+     222.66,
+     120.9
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_102",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/422344891",
+   "points": [
+    [
+     523.92,
+     273.49
+    ],
+    [
+     453.25,
+     273.9
+    ],
+    [
+     430.63,
+     273.27
+    ],
+    [
+     404.14,
+     270.38
+    ],
+    [
+     375.4,
+     264.79
+    ],
+    [
+     352.11,
+     258.73
+    ],
+    [
+     325.38,
+     249.9
+    ],
+    [
+     299.17,
+     238.74
+    ],
+    [
+     280.54,
+     230.33
+    ],
+    [
+     267.04,
+     223.14
+    ],
+    [
+     252.29,
+     214.63
+    ],
+    [
+     241.76,
+     207.91
+    ],
+    [
+     225.17,
+     196.33
+    ],
+    [
+     209.99,
+     184.03
+    ],
+    [
+     185.61,
+     163.03
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_103",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/422345978",
+   "points": [
+    [
+     523.92,
+     273.49
+    ],
+    [
+     490.66,
+     271.78
+    ],
+    [
+     464.65,
+     270.2
+    ],
+    [
+     442.29,
+     268.79
+    ],
+    [
+     422.37,
+     266.12
+    ],
+    [
+     401.44,
+     262.24
+    ],
+    [
+     382.83,
+     258.17
+    ],
+    [
+     361.29,
+     251.91
+    ],
+    [
+     342.98,
+     245.48
+    ],
+    [
+     324.83,
+     238.32
+    ],
+    [
+     310.2,
+     232.29
+    ],
+    [
+     291.33,
+     222.86
+    ],
+    [
+     274.71,
+     212.8
+    ],
+    [
+     270.04,
+     209.88
+    ],
+    [
+     257.39,
+     201.96
+    ],
+    [
+     240.34,
+     190.07
+    ],
+    [
+     223.76,
+     176.33
+    ],
+    [
+     196.09,
+     151.93
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_104",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189029",
+   "points": [
+    [
+     -363.97,
+     -387.72
+    ],
+    [
+     -313.83,
+     -300.53
+    ],
+    [
+     -306.34,
+     -288.36
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_105",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段B线",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189030",
+   "points": [
+    [
+     -313.91,
+     -290.56
+    ],
+    [
+     -311.0,
+     -285.04
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_106",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189080",
+   "points": [
+    [
+     -404.2,
+     -334.21
+    ],
+    [
+     -388.77,
+     -279.59
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_107",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189081",
+   "points": [
+    [
+     -404.2,
+     -334.21
+    ],
+    [
+     -385.57,
+     -279.39
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_108",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189082",
+   "points": [
+    [
+     -419.84,
+     -388.7
+    ],
+    [
+     -404.2,
+     -334.21
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_109",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189083",
+   "points": [
+    [
+     -370.71,
+     -383.33
+    ],
+    [
+     -343.32,
+     -321.31
+    ],
+    [
+     -332.3,
+     -296.94
+    ],
+    [
+     -323.97,
+     -280.91
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_110",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189084",
+   "points": [
+    [
+     -390.33,
+     -420.93
+    ],
+    [
+     -376.24,
+     -393.87
+    ],
+    [
+     -370.71,
+     -383.33
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_111",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189085",
+   "points": [
+    [
+     -363.97,
+     -387.72
+    ],
+    [
+     -313.91,
+     -290.56
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_112",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189086",
+   "points": [
+    [
+     -269.65,
+     -316.36
+    ],
+    [
+     -291.88,
+     -338.01
+    ],
+    [
+     -310.25,
+     -357.54
+    ],
+    [
+     -326.9,
+     -376.72
+    ],
+    [
+     -383.34,
+     -455.66
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_113",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189087",
+   "points": [
+    [
+     -289.0,
+     -297.81
+    ],
+    [
+     -298.69,
+     -311.57
+    ],
+    [
+     -315.26,
+     -336.48
+    ],
+    [
+     -335.92,
+     -370.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_114",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189088",
+   "points": [
+    [
+     -283.69,
+     -304.69
+    ],
+    [
+     -293.66,
+     -315.03
+    ],
+    [
+     -310.55,
+     -335.25
+    ],
+    [
+     -335.92,
+     -370.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_115",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189089",
+   "points": [
+    [
+     -301.99,
+     -290.93
+    ],
+    [
+     -310.34,
+     -304.69
+    ],
+    [
+     -321.08,
+     -323.26
+    ],
+    [
+     -330.07,
+     -338.76
+    ],
+    [
+     -343.82,
+     -362.46
+    ],
+    [
+     -358.64,
+     -387.02
+    ],
+    [
+     -377.0,
+     -419.22
+    ],
+    [
+     -391.81,
+     -445.58
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_116",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189108",
+   "points": [
+    [
+     -340.67,
+     -466.75
+    ],
+    [
+     -350.49,
+     -479.67
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_117",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189110",
+   "points": [
+    [
+     -470.82,
+     -621.69
+    ],
+    [
+     -467.09,
+     -616.31
+    ],
+    [
+     -428.02,
+     -558.19
+    ],
+    [
+     -416.9,
+     -542.84
+    ],
+    [
+     -404.63,
+     -527.85
+    ],
+    [
+     -380.81,
+     -500.82
+    ],
+    [
+     -358.79,
+     -476.98
+    ],
+    [
+     -339.88,
+     -456.26
+    ],
+    [
+     -330.51,
+     -445.57
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_118",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189111",
+   "points": [
+    [
+     -293.31,
+     -411.91
+    ],
+    [
+     -326.84,
+     -448.36
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_119",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189112",
+   "points": [
+    [
+     -296.33,
+     -408.76
+    ],
+    [
+     -311.3,
+     -428.18
+    ],
+    [
+     -326.84,
+     -448.36
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_120",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189113",
+   "points": [
+    [
+     -459.89,
+     -629.85
+    ],
+    [
+     -390.08,
+     -530.47
+    ],
+    [
+     -375.49,
+     -511.77
+    ],
+    [
+     -350.49,
+     -479.67
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_121",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189114",
+   "points": [
+    [
+     -350.49,
+     -479.67
+    ],
+    [
+     -371.84,
+     -513.68
+    ],
+    [
+     -384.24,
+     -531.77
+    ],
+    [
+     -455.46,
+     -632.97
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_122",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189122",
+   "points": [
+    [
+     -296.33,
+     -408.76
+    ],
+    [
+     -264.29,
+     -372.85
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_123",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189123",
+   "points": [
+    [
+     -293.31,
+     -411.91
+    ],
+    [
+     -311.3,
+     -428.18
+    ],
+    [
+     -330.51,
+     -445.57
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_124",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189125",
+   "points": [
+    [
+     -239.42,
+     -351.53
+    ],
+    [
+     -258.75,
+     -373.02
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_125",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189127",
+   "points": [
+    [
+     -242.83,
+     -346.84
+    ],
+    [
+     -256.35,
+     -363.17
+    ],
+    [
+     -264.29,
+     -372.85
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_126",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189129",
+   "points": [
+    [
+     -246.94,
+     -341.59
+    ],
+    [
+     -266.83,
+     -370.44
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_127",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189130",
+   "points": [
+    [
+     -296.33,
+     -408.76
+    ],
+    [
+     -266.83,
+     -370.44
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_128",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189132",
+   "points": [
+    [
+     -264.29,
+     -372.85
+    ],
+    [
+     -260.85,
+     -368.84
+    ],
+    [
+     -241.7,
+     -348.78
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_129",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189133",
+   "points": [
+    [
+     -266.83,
+     -370.44
+    ],
+    [
+     -258.67,
+     -360.52
+    ],
+    [
+     -245.91,
+     -344.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_130",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189142",
+   "points": [
+    [
+     -396.76,
+     -443.29
+    ],
+    [
+     -383.91,
+     -421.55
+    ],
+    [
+     -363.97,
+     -387.72
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_131",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段B线",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189143",
+   "points": [
+    [
+     -495.93,
+     -602.0
+    ],
+    [
+     -468.25,
+     -554.34
+    ],
+    [
+     -432.25,
+     -493.17
+    ],
+    [
+     -421.43,
+     -474.73
+    ],
+    [
+     -401.59,
+     -439.97
+    ],
+    [
+     -390.33,
+     -420.93
+    ],
+    [
+     -368.02,
+     -383.18
+    ],
+    [
+     -313.91,
+     -290.56
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_132",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189144",
+   "points": [
+    [
+     -396.76,
+     -443.29
+    ],
+    [
+     -440.13,
+     -527.82
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_133",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189145",
+   "points": [
+    [
+     -295.63,
+     -295.23
+    ],
+    [
+     -305.67,
+     -309.11
+    ],
+    [
+     -320.7,
+     -333.39
+    ],
+    [
+     -338.19,
+     -363.89
+    ],
+    [
+     -341.15,
+     -368.94
+    ],
+    [
+     -388.11,
+     -449.26
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_134",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189147",
+   "points": [
+    [
+     -279.14,
+     -306.6
+    ],
+    [
+     -288.64,
+     -317.58
+    ],
+    [
+     -304.49,
+     -337.36
+    ],
+    [
+     -315.15,
+     -352.02
+    ],
+    [
+     -329.52,
+     -373.4
+    ],
+    [
+     -383.34,
+     -455.66
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_135",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189148",
+   "points": [
+    [
+     -330.51,
+     -445.57
+    ],
+    [
+     -361.7,
+     -474.71
+    ],
+    [
+     -386.17,
+     -496.59
+    ],
+    [
+     -407.92,
+     -517.51
+    ],
+    [
+     -426.15,
+     -536.86
+    ],
+    [
+     -443.73,
+     -558.39
+    ],
+    [
+     -446.66,
+     -562.42
+    ],
+    [
+     -465.74,
+     -588.63
+    ],
+    [
+     -478.48,
+     -605.33
+    ],
+    [
+     -483.22,
+     -612.0
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_136",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189151",
+   "points": [
+    [
+     -463.95,
+     -626.99
+    ],
+    [
+     -457.87,
+     -618.38
+    ],
+    [
+     -419.4,
+     -563.74
+    ],
+    [
+     -408.04,
+     -547.3
+    ],
+    [
+     -391.83,
+     -526.28
+    ],
+    [
+     -379.55,
+     -509.53
+    ],
+    [
+     -370.24,
+     -497.87
+    ],
+    [
+     -354.19,
+     -478.17
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_137",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189152",
+   "points": [
+    [
+     -354.19,
+     -478.17
+    ],
+    [
+     -355.53,
+     -479.63
+    ],
+    [
+     -370.1,
+     -495.87
+    ],
+    [
+     -389.76,
+     -516.88
+    ],
+    [
+     -401.55,
+     -530.5
+    ],
+    [
+     -413.13,
+     -545.27
+    ],
+    [
+     -424.48,
+     -560.85
+    ],
+    [
+     -462.16,
+     -616.22
+    ],
+    [
+     -467.67,
+     -624.14
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_138",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189162",
+   "points": [
+    [
+     -491.55,
+     -605.5
+    ],
+    [
+     -469.55,
+     -569.5
+    ],
+    [
+     -456.83,
+     -546.8
+    ],
+    [
+     -439.42,
+     -516.92
+    ],
+    [
+     -421.93,
+     -486.59
+    ],
+    [
+     -396.76,
+     -443.29
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_139",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189163",
+   "points": [
+    [
+     -440.13,
+     -527.82
+    ],
+    [
+     -443.14,
+     -533.32
+    ],
+    [
+     -460.51,
+     -562.84
+    ],
+    [
+     -488.05,
+     -608.24
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_140",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189166",
+   "points": [
+    [
+     -492.81,
+     -571.3
+    ],
+    [
+     -480.01,
+     -547.74
+    ],
+    [
+     -470.02,
+     -526.64
+    ],
+    [
+     -463.22,
+     -509.36
+    ],
+    [
+     -455.91,
+     -490.48
+    ],
+    [
+     -440.56,
+     -447.74
+    ],
+    [
+     -419.84,
+     -388.7
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_141",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189167",
+   "points": [
+    [
+     -496.77,
+     -601.27
+    ],
+    [
+     -490.06,
+     -588.22
+    ],
+    [
+     -473.64,
+     -553.95
+    ],
+    [
+     -456.85,
+     -515.56
+    ],
+    [
+     -448.9,
+     -494.37
+    ],
+    [
+     -441.91,
+     -469.29
+    ],
+    [
+     -436.34,
+     -449.08
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_142",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/460189169",
+   "points": [
+    [
+     -456.83,
+     -546.8
+    ],
+    [
+     -445.97,
+     -525.65
+    ],
+    [
+     -432.32,
+     -495.95
+    ],
+    [
+     -421.43,
+     -474.73
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_143",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Beijing-Shanghai High Speed Rail",
+   "status": "existing",
+   "source": "OpenStreetMap way/661551511",
+   "points": [
+    [
+     -468.25,
+     -554.34
+    ],
+    [
+     -437.29,
+     -491.59
+    ],
+    [
+     -427.62,
+     -470.11
+    ],
+    [
+     -401.91,
+     -411.02
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_144",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/713972911",
+   "points": [
+    [
+     543.11,
+     232.04
+    ],
+    [
+     737.51,
+     253.38
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_145",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/713972912",
+   "points": [
+    [
+     615.09,
+     225.88
+    ],
+    [
+     539.04,
+     207.44
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_146",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/713972913",
+   "points": [
+    [
+     537.7,
+     211.95
+    ],
+    [
+     610.93,
+     229.64
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_147",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/713972914",
+   "points": [
+    [
+     739.09,
+     248.58
+    ],
+    [
+     737.1,
+     248.31
+    ],
+    [
+     691.83,
+     243.74
+    ],
+    [
+     671.84,
+     240.98
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_148",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/714011999",
+   "points": [
+    [
+     527.42,
+     323.36
+    ],
+    [
+     586.19,
+     307.57
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_149",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京沪高铁",
+   "status": "existing",
+   "source": "OpenStreetMap way/714392788",
+   "points": [
+    [
+     732.67,
+     267.26
+    ],
+    [
+     728.14,
+     267.47
+    ],
+    [
+     713.06,
+     268.91
+    ],
+    [
+     701.51,
+     269.84
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_150",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/832491959",
+   "points": [
+    [
+     -375.72,
+     -280.93
+    ],
+    [
+     -389.8,
+     -320.73
+    ],
+    [
+     -415.23,
+     -390.18
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_151",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/832491960",
+   "points": [
+    [
+     -505.32,
+     -593.89
+    ],
+    [
+     -492.81,
+     -571.3
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_152",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/832491965",
+   "points": [
+    [
+     132.47,
+     234.14
+    ],
+    [
+     156.21,
+     254.15
+    ],
+    [
+     171.89,
+     265.89
+    ],
+    [
+     187.78,
+     276.15
+    ],
+    [
+     210.52,
+     288.08
+    ],
+    [
+     230.92,
+     297.95
+    ],
+    [
+     250.79,
+     306.38
+    ],
+    [
+     259.75,
+     309.43
+    ],
+    [
+     285.58,
+     318.11
+    ],
+    [
+     306.0,
+     323.42
+    ],
+    [
+     331.45,
+     328.32
+    ],
+    [
+     354.83,
+     331.92
+    ],
+    [
+     381.9,
+     333.79
+    ],
+    [
+     398.59,
+     333.6
+    ],
+    [
+     414.16,
+     333.18
+    ],
+    [
+     437.55,
+     331.53
+    ],
+    [
+     469.08,
+     327.16
+    ],
+    [
+     586.19,
+     307.57
+    ],
+    [
+     638.74,
+     298.49
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_153",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/832491966",
+   "points": [
+    [
+     637.51,
+     293.38
+    ],
+    [
+     559.45,
+     307.25
+    ],
+    [
+     537.53,
+     310.58
+    ],
+    [
+     472.72,
+     321.31
+    ],
+    [
+     450.37,
+     324.73
+    ],
+    [
+     427.94,
+     327.12
+    ],
+    [
+     403.83,
+     327.57
+    ],
+    [
+     383.52,
+     327.95
+    ],
+    [
+     363.83,
+     327.22
+    ],
+    [
+     345.28,
+     325.07
+    ],
+    [
+     332.98,
+     322.87
+    ],
+    [
+     315.29,
+     319.71
+    ],
+    [
+     295.42,
+     314.81
+    ],
+    [
+     276.7,
+     309.61
+    ],
+    [
+     259.91,
+     303.88
+    ],
+    [
+     244.32,
+     298.25
+    ],
+    [
+     220.05,
+     287.39
+    ],
+    [
+     199.6,
+     276.75
+    ],
+    [
+     178.62,
+     263.45
+    ],
+    [
+     160.62,
+     250.51
+    ],
+    [
+     135.64,
+     230.62
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_154",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/836417769",
+   "points": [
+    [
+     -419.84,
+     -388.7
+    ],
+    [
+     -394.85,
+     -317.37
+    ],
+    [
+     -379.95,
+     -281.05
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_155",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/836417770",
+   "points": [
+    [
+     -415.23,
+     -390.18
+    ],
+    [
+     -436.34,
+     -449.08
+    ],
+    [
+     -459.76,
+     -511.37
+    ],
+    [
+     -466.89,
+     -529.17
+    ],
+    [
+     -476.41,
+     -549.48
+    ],
+    [
+     -487.76,
+     -571.79
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_156",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京沪高铁",
+   "status": "existing",
+   "source": "OpenStreetMap way/836425921",
+   "points": [
+    [
+     704.05,
+     275.09
+    ],
+    [
+     720.87,
+     274.89
+    ],
+    [
+     729.69,
+     275.01
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_157",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/836430701",
+   "points": [
+    [
+     252.05,
+     89.81
+    ],
+    [
+     280.72,
+     115.19
+    ],
+    [
+     296.61,
+     128.5
+    ],
+    [
+     317.4,
+     142.84
+    ],
+    [
+     331.66,
+     152.81
+    ],
+    [
+     353.46,
+     165.41
+    ],
+    [
+     369.75,
+     173.85
+    ],
+    [
+     391.1,
+     182.83
+    ],
+    [
+     413.72,
+     191.0
+    ],
+    [
+     434.52,
+     197.52
+    ],
+    [
+     462.5,
+     204.54
+    ],
+    [
+     538.12,
+     217.1
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_158",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/836430702",
+   "points": [
+    [
+     537.7,
+     211.95
+    ],
+    [
+     468.18,
+     199.66
+    ],
+    [
+     451.6,
+     196.0
+    ],
+    [
+     437.55,
+     192.16
+    ],
+    [
+     417.39,
+     186.06
+    ],
+    [
+     394.62,
+     178.41
+    ],
+    [
+     372.46,
+     168.97
+    ],
+    [
+     359.53,
+     162.47
+    ],
+    [
+     336.54,
+     148.65
+    ],
+    [
+     318.94,
+     137.09
+    ],
+    [
+     304.35,
+     126.59
+    ],
+    [
+     284.81,
+     110.72
+    ],
+    [
+     255.62,
+     85.43
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_159",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/1036817352",
+   "points": [
+    [
+     -419.84,
+     -388.7
+    ],
+    [
+     -426.84,
+     -415.65
+    ],
+    [
+     -431.26,
+     -432.45
+    ],
+    [
+     -436.34,
+     -449.08
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_160",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/1036817353",
+   "points": [
+    [
+     -440.56,
+     -447.74
+    ],
+    [
+     -433.95,
+     -431.23
+    ],
+    [
+     -426.84,
+     -415.65
+    ],
+    [
+     -415.23,
+     -390.18
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_161",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/1036817354",
+   "points": [
+    [
+     -341.15,
+     -368.94
+    ],
+    [
+     -350.34,
+     -382.58
+    ],
+    [
+     -376.39,
+     -420.92
+    ],
+    [
+     -391.81,
+     -445.58
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_162",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1036835553",
+   "points": [
+    [
+     -233.11,
+     -356.22
+    ],
+    [
+     -235.58,
+     -358.32
+    ],
+    [
+     -236.01,
+     -358.68
+    ],
+    [
+     -252.27,
+     -372.51
+    ],
+    [
+     -270.19,
+     -389.31
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_163",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/1036839146",
+   "points": [
+    [
+     -406.3,
+     -479.8
+    ],
+    [
+     -436.05,
+     -526.2
+    ],
+    [
+     -460.51,
+     -562.84
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_164",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/1036840159",
+   "points": [
+    [
+     -452.31,
+     -559.64
+    ],
+    [
+     -484.03,
+     -611.37
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_165",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010573",
+   "points": [
+    [
+     -81.91,
+     70.96
+    ],
+    [
+     119.65,
+     249.51
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_166",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010574",
+   "points": [
+    [
+     -78.49,
+     66.94
+    ],
+    [
+     122.67,
+     244.69
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_167",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010575",
+   "points": [
+    [
+     -68.15,
+     56.19
+    ],
+    [
+     132.47,
+     234.14
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_168",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010576",
+   "points": [
+    [
+     -65.2,
+     52.21
+    ],
+    [
+     -250.32,
+     -112.21
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_169",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010577",
+   "points": [
+    [
+     -55.11,
+     39.88
+    ],
+    [
+     -239.23,
+     -124.58
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_170",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010578",
+   "points": [
+    [
+     -50.97,
+     35.5
+    ],
+    [
+     -225.36,
+     -120.08
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_171",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010579",
+   "points": [
+    [
+     -39.95,
+     25.45
+    ],
+    [
+     -216.28,
+     -131.2
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_172",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010580",
+   "points": [
+    [
+     -36.0,
+     21.94
+    ],
+    [
+     -212.78,
+     -135.06
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_173",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010581",
+   "points": [
+    [
+     -24.51,
+     11.2
+    ],
+    [
+     -202.11,
+     -146.85
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_174",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段B线",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010582",
+   "points": [
+    [
+     172.22,
+     178.67
+    ],
+    [
+     -21.17,
+     7.35
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_175",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010583",
+   "points": [
+    [
+     -8.98,
+     -5.32
+    ],
+    [
+     182.08,
+     166.5
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_176",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010584",
+   "points": [
+    [
+     185.61,
+     163.03
+    ],
+    [
+     -6.16,
+     -8.85
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_177",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010585",
+   "points": [
+    [
+     196.09,
+     151.93
+    ],
+    [
+     3.23,
+     -18.86
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_178",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010586",
+   "points": [
+    [
+     6.1,
+     -23.19
+    ],
+    [
+     -173.54,
+     -181.92
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_179",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010587",
+   "points": [
+    [
+     17.6,
+     -33.92
+    ],
+    [
+     -161.89,
+     -192.81
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_180",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010588",
+   "points": [
+    [
+     20.16,
+     -38.39
+    ],
+    [
+     -158.22,
+     -196.54
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_181",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010589",
+   "points": [
+    [
+     30.65,
+     -50.13
+    ],
+    [
+     -147.33,
+     -208.66
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_182",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010590",
+   "points": [
+    [
+     35.38,
+     -55.13
+    ],
+    [
+     -142.71,
+     -213.14
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_183",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010591",
+   "points": [
+    [
+     45.13,
+     -66.48
+    ],
+    [
+     -133.29,
+     -225.26
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_184",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010592",
+   "points": [
+    [
+     48.37,
+     -70.21
+    ],
+    [
+     -130.25,
+     -229.04
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_185",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010593",
+   "points": [
+    [
+     -119.32,
+     -240.57
+    ],
+    [
+     59.3,
+     -81.31
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_186",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010594",
+   "points": [
+    [
+     63.17,
+     -85.15
+    ],
+    [
+     -115.58,
+     -243.97
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_187",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010595",
+   "points": [
+    [
+     74.47,
+     -96.91
+    ],
+    [
+     -104.8,
+     -255.77
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_188",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1038010596",
+   "points": [
+    [
+     78.44,
+     -100.26
+    ],
+    [
+     -101.41,
+     -259.62
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_189",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924457",
+   "points": [
+    [
+     615.09,
+     225.88
+    ],
+    [
+     537.7,
+     211.95
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_190",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924458",
+   "points": [
+    [
+     538.12,
+     217.1
+    ],
+    [
+     610.93,
+     229.64
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_191",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924459",
+   "points": [
+    [
+     -335.92,
+     -370.2
+    ],
+    [
+     -388.11,
+     -449.26
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_192",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924460",
+   "points": [
+    [
+     -370.71,
+     -383.33
+    ],
+    [
+     -340.06,
+     -322.19
+    ],
+    [
+     -319.59,
+     -283.29
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_193",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924461",
+   "points": [
+    [
+     -383.34,
+     -455.66
+    ],
+    [
+     -393.0,
+     -469.49
+    ],
+    [
+     -404.44,
+     -485.3
+    ],
+    [
+     -452.31,
+     -559.64
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_194",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "京南至动车段A线",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924462",
+   "points": [
+    [
+     -388.11,
+     -449.26
+    ],
+    [
+     -403.22,
+     -474.6
+    ],
+    [
+     -406.3,
+     -479.8
+    ],
+    [
+     -433.04,
+     -525.08
+    ],
+    [
+     -443.93,
+     -544.58
+    ],
+    [
+     -452.31,
+     -559.64
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_195",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924463",
+   "points": [
+    [
+     -391.81,
+     -445.58
+    ],
+    [
+     -392.22,
+     -446.32
+    ],
+    [
+     -440.13,
+     -527.82
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_196",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924464",
+   "points": [
+    [
+     596.28,
+     280.46
+    ],
+    [
+     634.86,
+     276.73
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_197",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "crossover",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924465",
+   "points": [
+    [
+     704.05,
+     275.09
+    ],
+    [
+     665.24,
+     273.88
+    ],
+    [
+     633.78,
+     271.58
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_198",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924466",
+   "points": [
+    [
+     524.93,
+     278.53
+    ],
+    [
+     582.19,
+     277.63
+    ],
+    [
+     634.86,
+     276.73
+    ],
+    [
+     704.05,
+     275.09
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_199",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jinghu High-speed Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924467",
+   "points": [
+    [
+     701.51,
+     269.84
+    ],
+    [
+     633.78,
+     271.58
+    ],
+    [
+     582.37,
+     272.82
+    ],
+    [
+     523.92,
+     273.49
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_200",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "siding",
+   "status": "existing",
+   "source": "OpenStreetMap way/1105924468",
+   "points": [
+    [
+     633.78,
+     271.58
+    ],
+    [
+     545.62,
+     265.52
+    ],
+    [
+     516.24,
+     262.0
+    ],
+    [
+     499.9,
+     259.8
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_201",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "Jingjin Intercity Line",
+   "status": "existing",
+   "source": "OpenStreetMap way/1163290554",
+   "points": [
+    [
+     -326.84,
+     -448.36
+    ],
+    [
+     -354.19,
+     -478.17
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_202",
+   "element_type": "track",
+   "level_key": "G",
+   "name": "yard",
+   "status": "existing",
+   "source": "OpenStreetMap way/1336611680",
+   "points": [
+    [
+     -326.84,
+     -448.36
+    ],
+    [
+     -340.67,
+     -466.75
+    ]
+   ],
+   "width_meters": 3.4
+  },
+  {
+   "id": "existing_track_203",
+   "element_type": "track",
+   "level_key": "B2",
+   "name": "地铁4号线",
+   "status": "existing",
+   "source": "OpenStreetMap way/42366932",
+   "points": [
+    [
+     -139.01,
+     634.77
+    ],
+    [
+     -121.38,
+     372.41
+    ],
+    [
+     -105.65,
+     304.3
+    ],
+    [
+     -54.07,
+     181.67
+    ],
+    [
+     -36.67,
+     129.55
+    ],
+    [
+     -25.97,
+     61.48
+    ],
+    [
+     -16.24,
+     -14.89
+    ],
+    [
+     -5.86,
+     -93.01
+    ],
+    [
+     -6.43,
+     -196.76
+    ],
+    [
+     -23.64,
+     -256.21
+    ],
+    [
+     -53.78,
+     -317.35
+    ],
+    [
+     -95.0,
+     -371.5
+    ],
+    [
+     -303.2,
+     -574.86
+    ]
+   ],
+   "width_meters": 4.5,
+   "note": "metro tunnel"
+  },
+  {
+   "id": "existing_track_204",
+   "element_type": "track",
+   "level_key": "B2",
+   "name": "地铁4号线",
+   "status": "existing",
+   "source": "OpenStreetMap way/155024510",
+   "points": [
+    [
+     -293.43,
+     -579.78
+    ],
+    [
+     -87.92,
+     -379.17
+    ],
+    [
+     -40.43,
+     -323.2
+    ],
+    [
+     -8.44,
+     -261.11
+    ],
+    [
+     14.7,
+     -193.63
+    ],
+    [
+     16.98,
+     -89.5
+    ],
+    [
+     5.85,
+     -11.34
+    ],
+    [
+     -5.13,
+     65.83
+    ],
+    [
+     -11.65,
+     119.87
+    ],
+    [
+     -12.56,
+     186.01
+    ],
+    [
+     -7.07,
+     319.12
+    ],
+    [
+     -8.55,
+     380.63
+    ],
+    [
+     -11.5,
+     429.73
+    ],
+    [
+     -32.47,
+     649.17
+    ]
+   ],
+   "width_meters": 4.5,
+   "note": "metro tunnel"
+  },
+  {
+   "id": "existing_track_205",
+   "element_type": "track",
+   "level_key": "B3",
+   "name": "Beijing Subway Line 14",
+   "status": "existing",
+   "source": "OpenStreetMap way/529423266",
+   "points": [
+    [
+     -609.46,
+     -225.58
+    ],
+    [
+     -419.17,
+     -219.07
+    ],
+    [
+     -311.54,
+     -206.71
+    ],
+    [
+     -237.59,
+     -187.27
+    ],
+    [
+     -176.24,
+     -160.4
+    ],
+    [
+     -12.65,
+     -17.78
+    ]
+   ],
+   "width_meters": 4.5,
+   "note": "metro tunnel"
+  },
+  {
+   "id": "existing_track_206",
+   "element_type": "track",
+   "level_key": "B3",
+   "name": "Beijing Subway Line 14",
+   "status": "existing",
+   "source": "OpenStreetMap way/529423270",
+   "points": [
+    [
+     -614.18,
+     -212.39
+    ],
+    [
+     -422.06,
+     -202.23
+    ],
+    [
+     -299.1,
+     -184.6
+    ],
+    [
+     -187.34,
+     -145.28
+    ],
+    [
+     -36.94,
+     -16.05
+    ],
+    [
+     -24.23,
+     -5.11
+    ]
+   ],
+   "width_meters": 4.5,
+   "note": "metro tunnel"
+  },
+  {
+   "id": "existing_track_207",
+   "element_type": "track",
+   "level_key": "B3",
+   "name": "Beijing Subway Line 14",
+   "status": "existing",
+   "source": "OpenStreetMap way/529423271",
+   "points": [
+    [
+     -12.65,
+     -17.78
+    ],
+    [
+     277.27,
+     234.98
+    ],
+    [
+     550.24,
+     345.67
+    ]
+   ],
+   "width_meters": 4.5,
+   "note": "metro tunnel"
+  },
+  {
+   "id": "existing_track_208",
+   "element_type": "track",
+   "level_key": "B3",
+   "name": "Beijing Subway Line 14",
+   "status": "existing",
+   "source": "OpenStreetMap way/529423272",
+   "points": [
+    [
+     543.24,
+     356.72
+    ],
+    [
+     266.28,
+     244.54
+    ],
+    [
+     42.16,
+     51.94
+    ],
+    [
+     -24.23,
+     -5.11
+    ]
+   ],
+   "width_meters": 4.5,
+   "note": "metro tunnel"
+  },
+  {
+   "id": "existing_platform_014",
+   "element_type": "platform",
+   "level_key": "B2",
+   "name": "Metro Line 4 platform",
+   "status": "existing",
+   "source": "OpenStreetMap platform edges (hull)",
+   "points": [
+    [
+     -4.74,
+     -87.52
+    ],
+    [
+     -24.56,
+     58.16
+    ],
+    [
+     -5.72,
+     61.64
+    ],
+    [
+     14.66,
+     -84.52
+    ]
+   ]
+  },
+  {
+   "id": "existing_platform_015",
+   "element_type": "platform",
+   "level_key": "B3",
+   "name": "Metro Line 14 platform",
+   "status": "existing",
+   "source": "OpenStreetMap platform edges (hull)",
+   "points": [
+    [
+     -11.64,
+     -11.44
+    ],
+    [
+     -19.2,
+     -3.53
+    ],
+    [
+     92.78,
+     92.2
+    ],
+    [
+     100.49,
+     85.05
+    ]
+   ]
+  },
+  {
+   "id": "existing_driveway_001",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537996",
+   "points": [
+    [
+     -317.0,
+     117.64
+    ],
+    [
+     -321.78,
+     107.34
+    ],
+    [
+     -324.28,
+     99.34
+    ],
+    [
+     -324.58,
+     91.45
+    ],
+    [
+     -323.33,
+     83.66
+    ],
+    [
+     -320.68,
+     76.65
+    ],
+    [
+     -318.78,
+     73.88
+    ],
+    [
+     -316.87,
+     71.1
+    ],
+    [
+     -309.44,
+     62.51
+    ],
+    [
+     -273.46,
+     40.29
+    ],
+    [
+     -254.96,
+     33.15
+    ],
+    [
+     -240.27,
+     31.55
+    ],
+    [
+     -225.87,
+     36.3
+    ],
+    [
+     -218.65,
+     42.58
+    ],
+    [
+     -186.22,
+     82.59
+    ],
+    [
+     -165.29,
+     106.41
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_002",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537999",
+   "points": [
+    [
+     -149.44,
+     -345.86
+    ],
+    [
+     -208.03,
+     -394.75
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_003",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538009",
+   "points": [
+    [
+     -187.54,
+     -416.05
+    ],
+    [
+     -131.47,
+     -366.32
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_004",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538010",
+   "points": [
+    [
+     -156.79,
+     -338.49
+    ],
+    [
+     -212.64,
+     -389.77
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_005",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538014",
+   "points": [
+    [
+     -181.91,
+     -422.83
+    ],
+    [
+     -125.1,
+     -373.87
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_006",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538029",
+   "points": [
+    [
+     7.07,
+     236.99
+    ],
+    [
+     0.71,
+     229.24
+    ],
+    [
+     -9.9,
+     224.28
+    ],
+    [
+     -22.71,
+     223.29
+    ],
+    [
+     -35.01,
+     227.37
+    ],
+    [
+     -43.75,
+     234.49
+    ],
+    [
+     -49.53,
+     244.51
+    ],
+    [
+     -52.68,
+     256.82
+    ],
+    [
+     -50.74,
+     270.01
+    ],
+    [
+     -42.18,
+     281.92
+    ],
+    [
+     -28.25,
+     290.58
+    ],
+    [
+     -1.69,
+     296.69
+    ],
+    [
+     9.72,
+     296.61
+    ],
+    [
+     21.7,
+     291.92
+    ],
+    [
+     29.66,
+     281.88
+    ],
+    [
+     32.96,
+     270.65
+    ],
+    [
+     32.87,
+     257.44
+    ],
+    [
+     24.26,
+     216.67
+    ],
+    [
+     15.77,
+     187.06
+    ],
+    [
+     2.48,
+     140.78
+    ],
+    [
+     3.44,
+     124.93
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_007",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538033",
+   "points": [
+    [
+     183.3,
+     -27.31
+    ],
+    [
+     198.9,
+     -13.09
+    ],
+    [
+     207.33,
+     5.71
+    ],
+    [
+     211.79,
+     33.38
+    ],
+    [
+     213.75,
+     58.53
+    ],
+    [
+     213.79,
+     88.31
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_008",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538041",
+   "points": [
+    [
+     98.81,
+     203.88
+    ],
+    [
+     64.27,
+     208.14
+    ],
+    [
+     39.41,
+     206.35
+    ],
+    [
+     29.0,
+     200.59
+    ],
+    [
+     15.77,
+     187.06
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_009",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538043",
+   "points": [
+    [
+     -203.42,
+     -5.57
+    ],
+    [
+     -215.81,
+     -21.68
+    ],
+    [
+     -219.96,
+     -42.14
+    ],
+    [
+     -221.26,
+     -65.76
+    ],
+    [
+     -215.24,
+     -108.48
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_010",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538044",
+   "points": [
+    [
+     -125.65,
+     -209.98
+    ],
+    [
+     -96.05,
+     -216.9
+    ],
+    [
+     -77.6,
+     -218.98
+    ],
+    [
+     -54.09,
+     -218.48
+    ],
+    [
+     -39.79,
+     -216.21
+    ],
+    [
+     -28.64,
+     -214.2
+    ],
+    [
+     -10.64,
+     -201.9
+    ],
+    [
+     -3.1,
+     -190.86
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_011",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/155602607",
+   "points": [
+    [
+     130.79,
+     -29.6
+    ],
+    [
+     145.51,
+     -34.14
+    ],
+    [
+     183.3,
+     -27.31
+    ],
+    [
+     208.91,
+     -20.13
+    ],
+    [
+     240.36,
+     -12.54
+    ],
+    [
+     270.96,
+     0.07
+    ],
+    [
+     293.76,
+     17.06
+    ],
+    [
+     336.06,
+     49.77
+    ],
+    [
+     359.71,
+     64.37
+    ],
+    [
+     383.11,
+     74.63
+    ],
+    [
+     404.95,
+     81.48
+    ],
+    [
+     421.66,
+     86.35
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_012",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/155602608",
+   "points": [
+    [
+     -118.73,
+     -8.29
+    ],
+    [
+     -141.49,
+     -1.35
+    ],
+    [
+     -167.94,
+     -0.9
+    ],
+    [
+     -203.42,
+     -5.57
+    ],
+    [
+     -273.37,
+     -18.18
+    ],
+    [
+     -338.3,
+     -26.27
+    ],
+    [
+     -358.58,
+     -23.56
+    ],
+    [
+     -373.68,
+     -16.34
+    ],
+    [
+     -384.98,
+     -3.95
+    ],
+    [
+     -388.55,
+     7.34
+    ],
+    [
+     -388.43,
+     23.65
+    ],
+    [
+     -381.05,
+     37.89
+    ],
+    [
+     -368.46,
+     46.66
+    ],
+    [
+     -353.88,
+     51.18
+    ],
+    [
+     -337.72,
+     49.46
+    ],
+    [
+     -314.34,
+     36.79
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_013",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/155602613",
+   "points": [
+    [
+     -27.07,
+     139.47
+    ],
+    [
+     3.44,
+     124.93
+    ],
+    [
+     7.53,
+     123.0
+    ],
+    [
+     44.2,
+     94.04
+    ],
+    [
+     80.18,
+     57.7
+    ],
+    [
+     110.49,
+     12.69
+    ],
+    [
+     130.79,
+     -29.6
+    ],
+    [
+     139.4,
+     -59.49
+    ],
+    [
+     143.45,
+     -86.5
+    ],
+    [
+     136.15,
+     -107.36
+    ],
+    [
+     115.93,
+     -129.3
+    ],
+    [
+     93.1,
+     -148.73
+    ],
+    [
+     70.92,
+     -155.59
+    ],
+    [
+     43.59,
+     -149.13
+    ],
+    [
+     -6.6,
+     -128.17
+    ],
+    [
+     -49.27,
+     -98.78
+    ],
+    [
+     -86.81,
+     -57.51
+    ],
+    [
+     -118.73,
+     -8.29
+    ],
+    [
+     -137.27,
+     38.84
+    ],
+    [
+     -144.74,
+     70.55
+    ],
+    [
+     -142.48,
+     96.09
+    ],
+    [
+     -120.06,
+     124.62
+    ],
+    [
+     -87.03,
+     145.47
+    ],
+    [
+     -60.16,
+     149.05
+    ],
+    [
+     -27.07,
+     139.47
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_014",
+   "element_type": "driveway",
+   "level_key": "L2",
+   "name": "Elevated ring viaduct",
+   "status": "existing",
+   "source": "OpenStreetMap way/953937726",
+   "points": [
+    [
+     -82.72,
+     180.79
+    ],
+    [
+     -77.54,
+     185.38
+    ],
+    [
+     -60.28,
+     200.27
+    ],
+    [
+     -54.44,
+     207.77
+    ],
+    [
+     -53.37,
+     217.81
+    ],
+    [
+     -67.93,
+     267.37
+    ]
+   ],
+   "width_meters": 9.0,
+   "note": "one-way"
+  },
+  {
+   "id": "existing_driveway_015",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537988",
+   "points": [
+    [
+     97.84,
+     276.89
+    ],
+    [
+     84.2,
+     275.08
+    ],
+    [
+     75.11,
+     276.83
+    ],
+    [
+     66.99,
+     282.72
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_016",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537993",
+   "points": [
+    [
+     -387.02,
+     -57.51
+    ],
+    [
+     -334.35,
+     -69.14
+    ],
+    [
+     -312.94,
+     -73.0
+    ],
+    [
+     -292.91,
+     -70.29
+    ],
+    [
+     -276.84,
+     -62.43
+    ],
+    [
+     -265.62,
+     -51.41
+    ],
+    [
+     -258.65,
+     -36.09
+    ],
+    [
+     -255.98,
+     -21.58
+    ],
+    [
+     -256.72,
+     -4.78
+    ],
+    [
+     -262.91,
+     9.22
+    ],
+    [
+     -274.24,
+     23.25
+    ],
+    [
+     -310.38,
+     45.43
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_017",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537994",
+   "points": [
+    [
+     285.35,
+     -1.7
+    ],
+    [
+     299.28,
+     6.5
+    ],
+    [
+     339.26,
+     36.93
+    ],
+    [
+     367.13,
+     54.24
+    ],
+    [
+     393.43,
+     67.26
+    ],
+    [
+     422.15,
+     74.75
+    ],
+    [
+     443.54,
+     78.4
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_018",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537995",
+   "points": [
+    [
+     -314.34,
+     36.79
+    ],
+    [
+     -299.91,
+     27.61
+    ],
+    [
+     -281.33,
+     15.78
+    ],
+    [
+     -271.4,
+     5.17
+    ],
+    [
+     -265.78,
+     -8.53
+    ],
+    [
+     -265.04,
+     -25.34
+    ],
+    [
+     -269.13,
+     -37.55
+    ],
+    [
+     -277.51,
+     -51.72
+    ],
+    [
+     -293.02,
+     -61.02
+    ],
+    [
+     -312.76,
+     -64.01
+    ],
+    [
+     -333.31,
+     -59.3
+    ],
+    [
+     -358.12,
+     -51.44
+    ],
+    [
+     -393.25,
+     -43.44
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_019",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537997",
+   "points": [
+    [
+     -67.93,
+     267.37
+    ],
+    [
+     -69.57,
+     270.17
+    ],
+    [
+     -73.51,
+     274.28
+    ],
+    [
+     -78.46,
+     277.02
+    ],
+    [
+     -84.82,
+     278.44
+    ],
+    [
+     -99.03,
+     276.97
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_020",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537997",
+   "points": [
+    [
+     -132.75,
+     256.57
+    ],
+    [
+     -137.27,
+     248.86
+    ],
+    [
+     -136.44,
+     240.81
+    ],
+    [
+     -125.72,
+     229.76
+    ],
+    [
+     -117.98,
+     221.8
+    ],
+    [
+     -109.32,
+     212.87
+    ],
+    [
+     -100.65,
+     203.87
+    ],
+    [
+     -92.26,
+     195.17
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_021",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/150537998",
+   "points": [
+    [
+     -125.1,
+     -373.87
+    ],
+    [
+     -122.31,
+     -371.37
+    ],
+    [
+     -80.95,
+     -334.29
+    ],
+    [
+     22.98,
+     -240.49
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_022",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538000",
+   "points": [
+    [
+     -117.98,
+     221.8
+    ],
+    [
+     -152.71,
+     186.46
+    ],
+    [
+     -156.41,
+     182.7
+    ],
+    [
+     -181.52,
+     160.39
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_023",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538001",
+   "points": [
+    [
+     -165.29,
+     106.41
+    ],
+    [
+     -119.94,
+     147.26
+    ],
+    [
+     -111.39,
+     155.39
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_024",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538002",
+   "points": [
+    [
+     -92.26,
+     195.17
+    ],
+    [
+     -129.25,
+     158.75
+    ],
+    [
+     -178.93,
+     112.12
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_025",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538004",
+   "points": [
+    [
+     -131.47,
+     -366.32
+    ],
+    [
+     -47.62,
+     -295.05
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_026",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538007",
+   "points": [
+    [
+     -125.72,
+     229.76
+    ],
+    [
+     -161.68,
+     197.05
+    ],
+    [
+     -213.81,
+     149.64
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_027",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538012",
+   "points": [
+    [
+     -208.03,
+     -394.75
+    ],
+    [
+     -227.01,
+     -408.94
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_028",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538019",
+   "points": [
+    [
+     -100.65,
+     203.87
+    ],
+    [
+     -137.21,
+     168.15
+    ],
+    [
+     -187.59,
+     118.95
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_029",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538020",
+   "points": [
+    [
+     -109.32,
+     212.87
+    ],
+    [
+     -145.75,
+     178.23
+    ],
+    [
+     -196.77,
+     129.69
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_030",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538021",
+   "points": [
+    [
+     -84.28,
+     -291.45
+    ],
+    [
+     -149.44,
+     -345.86
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_031",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538023",
+   "points": [
+    [
+     230.34,
+     -63.09
+    ],
+    [
+     250.15,
+     -45.53
+    ],
+    [
+     329.38,
+     18.72
+    ],
+    [
+     357.57,
+     38.48
+    ],
+    [
+     390.68,
+     55.75
+    ],
+    [
+     411.41,
+     63.54
+    ],
+    [
+     437.72,
+     68.43
+    ],
+    [
+     438.41,
+     68.47
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_032",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538026",
+   "points": [
+    [
+     -299.91,
+     27.61
+    ],
+    [
+     -297.46,
+     13.05
+    ],
+    [
+     -298.96,
+     -37.62
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_033",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538027",
+   "points": [
+    [
+     290.1,
+     49.96
+    ],
+    [
+     244.61,
+     12.28
+    ],
+    [
+     229.18,
+     -2.09
+    ],
+    [
+     204.71,
+     -32.83
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_034",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538032",
+   "points": [
+    [
+     6.09,
+     313.99
+    ],
+    [
+     10.69,
+     306.47
+    ],
+    [
+     11.37,
+     301.14
+    ],
+    [
+     15.22,
+     270.65
+    ],
+    [
+     14.16,
+     250.85
+    ],
+    [
+     7.07,
+     236.99
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_035",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538034",
+   "points": [
+    [
+     250.15,
+     -45.53
+    ],
+    [
+     266.49,
+     -12.93
+    ],
+    [
+     281.3,
+     20.92
+    ],
+    [
+     290.1,
+     49.96
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_036",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538035",
+   "points": [
+    [
+     421.66,
+     86.35
+    ],
+    [
+     437.26,
+     87.94
+    ],
+    [
+     445.23,
+     88.46
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_037",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538038",
+   "points": [
+    [
+     417.39,
+     114.38
+    ],
+    [
+     398.77,
+     111.26
+    ],
+    [
+     358.21,
+     101.86
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_038",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538040",
+   "points": [
+    [
+     -7.78,
+     -214.71
+    ],
+    [
+     -12.02,
+     -224.5
+    ],
+    [
+     -12.22,
+     -231.53
+    ],
+    [
+     -10.42,
+     -238.09
+    ],
+    [
+     -5.69,
+     -244.23
+    ],
+    [
+     0.68,
+     -246.86
+    ],
+    [
+     8.2,
+     -247.13
+    ],
+    [
+     22.98,
+     -240.49
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_039",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538042",
+   "points": [
+    [
+     95.69,
+     264.71
+    ],
+    [
+     81.83,
+     266.96
+    ],
+    [
+     72.16,
+     273.32
+    ],
+    [
+     66.99,
+     282.72
+    ],
+    [
+     61.99,
+     291.56
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_040",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538046",
+   "points": [
+    [
+     -212.64,
+     -389.77
+    ],
+    [
+     -229.61,
+     -406.18
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_041",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538047",
+   "points": [
+    [
+     -311.21,
+     8.87
+    ],
+    [
+     -321.0,
+     -1.3
+    ],
+    [
+     -321.68,
+     -16.96
+    ],
+    [
+     -320.66,
+     -33.76
+    ],
+    [
+     -329.05,
+     -47.94
+    ],
+    [
+     -339.94,
+     -51.85
+    ],
+    [
+     -358.12,
+     -51.44
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_042",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538048",
+   "points": [
+    [
+     15.22,
+     270.65
+    ],
+    [
+     -2.93,
+     245.21
+    ],
+    [
+     -13.43,
+     242.21
+    ],
+    [
+     -23.58,
+     246.27
+    ],
+    [
+     -29.06,
+     256.45
+    ],
+    [
+     -27.14,
+     266.25
+    ],
+    [
+     -18.69,
+     272.27
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_043",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538052",
+   "points": [
+    [
+     -111.39,
+     155.39
+    ],
+    [
+     -77.43,
+     173.98
+    ],
+    [
+     -39.25,
+     193.64
+    ],
+    [
+     3.79,
+     213.09
+    ],
+    [
+     22.33,
+     222.75
+    ],
+    [
+     39.22,
+     236.58
+    ],
+    [
+     47.9,
+     247.85
+    ],
+    [
+     53.71,
+     265.28
+    ],
+    [
+     61.99,
+     291.56
+    ],
+    [
+     61.56,
+     295.34
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_044",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/150538053",
+   "points": [
+    [
+     442.04,
+     98.43
+    ],
+    [
+     433.34,
+     97.52
+    ],
+    [
+     403.87,
+     92.3
+    ],
+    [
+     373.26,
+     81.0
+    ],
+    [
+     344.39,
+     66.65
+    ],
+    [
+     320.51,
+     49.24
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_045",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/155600358",
+   "points": [
+    [
+     37.77,
+     307.43
+    ],
+    [
+     11.37,
+     301.14
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_046",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/155603216",
+   "points": [
+    [
+     290.1,
+     49.96
+    ],
+    [
+     328.39,
+     80.13
+    ],
+    [
+     358.21,
+     101.86
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_047",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/155603217",
+   "points": [
+    [
+     204.71,
+     -32.83
+    ],
+    [
+     195.82,
+     -42.59
+    ],
+    [
+     164.18,
+     -89.4
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_048",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/155603894",
+   "points": [
+    [
+     164.18,
+     -89.4
+    ],
+    [
+     139.82,
+     -119.16
+    ],
+    [
+     89.49,
+     -162.61
+    ],
+    [
+     30.48,
+     -196.74
+    ],
+    [
+     29.89,
+     -197.01
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_049",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/162653699",
+   "points": [
+    [
+     120.81,
+     -155.61
+    ],
+    [
+     144.28,
+     -134.69
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_050",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/162938191",
+   "points": [
+    [
+     -195.48,
+     98.46
+    ],
+    [
+     -225.19,
+     55.94
+    ],
+    [
+     -232.61,
+     48.7
+    ],
+    [
+     -244.39,
+     45.08
+    ],
+    [
+     -255.31,
+     44.92
+    ],
+    [
+     -265.85,
+     48.43
+    ],
+    [
+     -304.18,
+     71.67
+    ],
+    [
+     -311.16,
+     80.24
+    ],
+    [
+     -313.79,
+     87.71
+    ],
+    [
+     -314.0,
+     95.16
+    ],
+    [
+     -311.56,
+     103.63
+    ],
+    [
+     -307.55,
+     111.34
+    ],
+    [
+     -300.08,
+     120.6
+    ],
+    [
+     -286.97,
+     133.7
+    ],
+    [
+     -270.95,
+     147.83
+    ],
+    [
+     -204.27,
+     194.13
+    ],
+    [
+     -189.77,
+     208.6
+    ],
+    [
+     -180.93,
+     221.85
+    ],
+    [
+     -179.33,
+     228.38
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_051",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/162938193",
+   "points": [
+    [
+     -187.59,
+     118.95
+    ],
+    [
+     -197.2,
+     110.14
+    ],
+    [
+     -201.46,
+     106.23
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_052",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/162938195",
+   "points": [
+    [
+     -181.52,
+     160.39
+    ],
+    [
+     -205.1,
+     139.44
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_053",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/164954108",
+   "points": [
+    [
+     -205.1,
+     139.44
+    ],
+    [
+     -219.9,
+     126.33
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_054",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/165167404",
+   "points": [
+    [
+     22.98,
+     -240.49
+    ],
+    [
+     61.48,
+     -208.3
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_055",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/165167406",
+   "points": [
+    [
+     -7.78,
+     -214.71
+    ],
+    [
+     -31.83,
+     -224.12
+    ],
+    [
+     -156.79,
+     -338.49
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_056",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "洋桥南滨河路",
+   "status": "existing",
+   "source": "OpenStreetMap way/165167408",
+   "points": [
+    [
+     -180.01,
+     -443.8
+    ],
+    [
+     -183.07,
+     -440.16
+    ],
+    [
+     -191.43,
+     -430.63
+    ],
+    [
+     -196.97,
+     -424.31
+    ]
+   ],
+   "width_meters": 8.0
+  },
+  {
+   "id": "existing_driveway_057",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/173319100",
+   "points": [
+    [
+     358.21,
+     101.86
+    ],
+    [
+     395.11,
+     120.5
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_058",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/173319127",
+   "points": [
+    [
+     230.34,
+     -63.09
+    ],
+    [
+     232.36,
+     -48.58
+    ],
+    [
+     229.66,
+     -40.59
+    ],
+    [
+     225.22,
+     -34.79
+    ],
+    [
+     216.05,
+     -31.44
+    ],
+    [
+     204.71,
+     -32.83
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_059",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/173319133",
+   "points": [
+    [
+     167.76,
+     -113.78
+    ],
+    [
+     230.34,
+     -63.09
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_060",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/520617020",
+   "points": [
+    [
+     -279.55,
+     -92.1
+    ],
+    [
+     -337.05,
+     -144.02
+    ],
+    [
+     -344.88,
+     -148.54
+    ],
+    [
+     -346.81,
+     -148.38
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_061",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/953937725",
+   "points": [
+    [
+     -192.83,
+     220.22
+    ],
+    [
+     -193.56,
+     218.61
+    ],
+    [
+     -199.62,
+     210.43
+    ],
+    [
+     -214.91,
+     198.85
+    ],
+    [
+     -274.5,
+     159.09
+    ],
+    [
+     -292.12,
+     144.61
+    ],
+    [
+     -307.05,
+     129.15
+    ],
+    [
+     -317.0,
+     117.64
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_062",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/983419867",
+   "points": [
+    [
+     -111.39,
+     155.39
+    ],
+    [
+     -82.72,
+     180.79
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_063",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/988493455",
+   "points": [
+    [
+     -199.95,
+     -437.62
+    ],
+    [
+     -191.43,
+     -430.63
+    ],
+    [
+     -181.91,
+     -422.83
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_064",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/1055883603",
+   "points": [
+    [
+     -178.93,
+     112.12
+    ],
+    [
+     -195.48,
+     98.46
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_065",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "南站幸福路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1057815784",
+   "points": [
+    [
+     -63.93,
+     298.21
+    ],
+    [
+     6.09,
+     313.99
+    ]
+   ],
+   "width_meters": 8.0
+  },
+  {
+   "id": "existing_driveway_066",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/1107279347",
+   "points": [
+    [
+     -213.81,
+     149.64
+    ],
+    [
+     -228.94,
+     136.71
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_067",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/1131694640",
+   "points": [
+    [
+     -196.77,
+     129.69
+    ],
+    [
+     -211.21,
+     116.85
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_068",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1169655789",
+   "points": [
+    [
+     156.02,
+     -124.23
+    ],
+    [
+     166.2,
+     -115.17
+    ],
+    [
+     167.62,
+     -113.9
+    ],
+    [
+     167.76,
+     -113.78
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_069",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1169655790",
+   "points": [
+    [
+     144.28,
+     -134.69
+    ],
+    [
+     156.02,
+     -124.23
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_070",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1169655791",
+   "points": [
+    [
+     109.07,
+     -166.07
+    ],
+    [
+     120.81,
+     -155.61
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_071",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1169655792",
+   "points": [
+    [
+     97.33,
+     -176.52
+    ],
+    [
+     109.07,
+     -166.07
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_072",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1169655796",
+   "points": [
+    [
+     29.89,
+     -197.01
+    ],
+    [
+     -7.78,
+     -214.71
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_073",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/1216169025",
+   "points": [
+    [
+     -298.96,
+     -37.62
+    ],
+    [
+     -305.08,
+     -14.37
+    ],
+    [
+     -311.21,
+     8.87
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_074",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "Ground driveway",
+   "status": "existing",
+   "source": "OpenStreetMap way/1216169026",
+   "points": [
+    [
+     285.35,
+     -1.7
+    ],
+    [
+     313.18,
+     38.62
+    ],
+    [
+     320.51,
+     49.24
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_driveway_075",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "北京南站路",
+   "status": "existing",
+   "source": "OpenStreetMap way/1267913507",
+   "points": [
+    [
+     61.48,
+     -208.3
+    ],
+    [
+     97.33,
+     -176.52
+    ]
+   ],
+   "width_meters": 4.5
+  },
+  {
+   "id": "existing_dropoff_001",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "Bus bay",
+   "status": "existing",
+   "source": "OpenStreetMap way/1164969434",
+   "points": [
+    [
+     -181.01,
+     175.65
+    ],
+    [
+     -177.01,
+     171.19
+    ],
+    [
+     -213.71,
+     138.32
+    ],
+    [
+     -217.71,
+     142.78
+    ]
+   ]
+  },
+  {
+   "id": "existing_dropoff_002",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "Bus bay",
+   "status": "existing",
+   "source": "OpenStreetMap way/1164969435",
+   "points": [
+    [
+     -172.03,
+     163.82
+    ],
+    [
+     -168.03,
+     159.36
+    ],
+    [
+     -204.74,
+     126.49
+    ],
+    [
+     -208.74,
+     130.95
+    ]
+   ]
+  },
+  {
+   "id": "existing_dropoff_003",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "Bus bay",
+   "status": "existing",
+   "source": "OpenStreetMap way/1164969436",
+   "points": [
+    [
+     -163.61,
+     154.4
+    ],
+    [
+     -159.61,
+     149.94
+    ],
+    [
+     -196.31,
+     117.05
+    ],
+    [
+     -200.31,
+     121.51
+    ]
+   ]
+  },
+  {
+   "id": "existing_dropoff_004",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "Bus bay",
+   "status": "existing",
+   "source": "OpenStreetMap way/1164969437",
+   "points": [
+    [
+     -155.64,
+     144.74
+    ],
+    [
+     -151.64,
+     140.28
+    ],
+    [
+     -188.35,
+     107.41
+    ],
+    [
+     -192.35,
+     111.87
+    ]
+   ]
+  },
+  {
+   "id": "existing_note_001",
+   "element_type": "note",
+   "level_key": "G",
+   "name": "网约车停车处",
+   "status": "existing",
+   "source": "OpenStreetMap node/11268529129",
+   "points": [
+    [
+     -305.08,
+     -14.37
+    ]
+   ],
+   "text": "网约车停车处"
+  },
+  {
+   "id": "existing_note_002",
+   "element_type": "note",
+   "level_key": "G",
+   "name": "网约车停车处",
+   "status": "existing",
+   "source": "OpenStreetMap node/11268529130",
+   "points": [
+    [
+     313.18,
+     38.62
+    ]
+   ],
+   "text": "网约车停车处"
+  }
+ ]
+}

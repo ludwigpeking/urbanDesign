@@ -1,0 +1,355 @@
+{
+ "note": "Detailed models of existing buildings. Positions in metres east / north of the site origin; meshes next to this file.",
+ "landmarks": [
+  {
+   "key": "citic_tower",
+   "display_name": "CITIC Tower (China Zun), plot Z15 中信大厦（中国尊）",
+   "mesh_file": "citic_tower.mesh",
+   "site_position_meters": [
+    390.71,
+    497.21
+   ],
+   "top_height_meters": 527.7,
+   "replaced_context_building_ids": [
+    "way/599547918"
+   ]
+  },
+  {
+   "key": "china_world_trade_center_tower_3a",
+   "display_name": "China World Trade Center Tower 3A (China World Tower / Tower III) 国贸三期A（国贸大厦A座）",
+   "mesh_file": "china_world_trade_center_tower_3a.mesh",
+   "site_position_meters": [
+    -282.32,
+    442.97
+   ],
+   "top_height_meters": 330.0,
+   "replaced_context_building_ids": [
+    "way/116944490"
+   ]
+  },
+  {
+   "key": "china_world_trade_center_tower_3b",
+   "display_name": "China World Trade Center Tower 3B (China World Tower B) 国贸三期B（国贸大厦B座）",
+   "mesh_file": "china_world_trade_center_tower_3b.mesh",
+   "site_position_meters": [
+    -93.22,
+    502.28
+   ],
+   "top_height_meters": 295.6,
+   "replaced_context_building_ids": [
+    "way/916885302"
+   ]
+  },
+  {
+   "key": "cctv_headquarters",
+   "display_name": "CCTV Headquarters 中央电视台总部大楼",
+   "mesh_file": "cctv_headquarters.mesh",
+   "site_position_meters": [
+    198.04,
+    754.78
+   ],
+   "top_height_meters": 234.2,
+   "replaced_context_building_ids": [
+    "way/547523486",
+    "way/547523487",
+    "way/548126516",
+    "way/548126517",
+    "relation/7820447"
+   ]
+  },
+  {
+   "key": "tvcc_mandarin_oriental",
+   "display_name": "Television Cultural Center (TVCC), former Mandarin Oriental hotel tower 北京电视文化中心（央视电视文化中心 TVCC）",
+   "mesh_file": "tvcc_mandarin_oriental.mesh",
+   "site_position_meters": [
+    152.83,
+    971.16
+   ],
+   "top_height_meters": 159.0,
+   "replaced_context_building_ids": [
+    "way/116944495"
+   ]
+  },
+  {
+   "key": "china_world_tower_1",
+   "display_name": "China World Tower 1 (China World Office 1) 国贸写字楼1座（国贸大厦1座）",
+   "mesh_file": "china_world_tower_1.mesh",
+   "site_position_meters": [
+    -302.8,
+    124.96
+   ],
+   "top_height_meters": 155.0,
+   "replaced_context_building_ids": [
+    "way/233523270"
+   ]
+  },
+  {
+   "key": "china_world_tower_2",
+   "display_name": "China World Tower 2 (China World Office 2) 国贸大厦2座（国贸写字楼2座）",
+   "mesh_file": "china_world_tower_2.mesh",
+   "site_position_meters": [
+    -122.12,
+    280.32
+   ],
+   "top_height_meters": 155.0,
+   "replaced_context_building_ids": [
+    "way/33459526"
+   ]
+  },
+  {
+   "key": "china_world_hotel",
+   "display_name": "China World Hotel (Shangri-La) 中国大饭店",
+   "mesh_file": "china_world_hotel.mesh",
+   "site_position_meters": [
+    -232.63,
+    201.61
+   ],
+   "top_height_meters": 80.0,
+   "replaced_context_building_ids": [
+    "way/33459419"
+   ]
+  },
+  {
+   "key": "china_world_apartments",
+   "display_name": "China World Apartments (North and South Lodge) 国贸公寓（南、北公寓）",
+   "mesh_file": "china_world_apartments.mesh",
+   "site_position_meters": [
+    -370.06,
+    277.27
+   ],
+   "top_height_meters": 100.0,
+   "replaced_context_building_ids": [
+    "way/33459557",
+    "way/233523277"
+   ]
+  },
+  {
+   "key": "beijing_yintai_centre",
+   "display_name": "Beijing Yintai Centre Tower 2 (Park Tower / Park Hyatt) 北京银泰中心主楼（柏悦酒店 / 柏悦府）",
+   "mesh_file": "beijing_yintai_centre.mesh",
+   "site_position_meters": [
+    -226.08,
+    -128.17
+   ],
+   "top_height_meters": 249.9,
+   "replaced_context_building_ids": [
+    "way/226280808",
+    "way/226280809",
+    "way/916885301"
+   ]
+  },
+  {
+   "key": "fortune_financial_center",
+   "display_name": "Fortune Financial Center (Fortune Plaza Phase 3) 财富金融中心（北京财富中心三期）",
+   "mesh_file": "fortune_financial_center.mesh",
+   "site_position_meters": [
+    -113.59,
+    1048.54
+   ],
+   "top_height_meters": 267.0,
+   "replaced_context_building_ids": [
+    "way/338085198"
+   ]
+  },
+  {
+   "key": "jing_guang_centre",
+   "display_name": "Jing Guang Centre 京广中心",
+   "mesh_file": "jing_guang_centre.mesh",
+   "site_position_meters": [
+    -103.53,
+    1320.07
+   ],
+   "top_height_meters": 208.0,
+   "replaced_context_building_ids": [
+    "way/156297781"
+   ]
+  },
+  {
+   "key": "beijing_tv_centre",
+   "display_name": "Beijing TV Centre 北京电视中心",
+   "mesh_file": "beijing_tv_centre.mesh",
+   "site_position_meters": [
+    555.04,
+    -185.78
+   ],
+   "top_height_meters": 239.0,
+   "replaced_context_building_ids": [
+    "way/220881238"
+   ]
+  },
+  {
+   "key": "peoples_daily_new_headquarters",
+   "display_name": "People's Daily New Headquarters 人民日报社新楼（报刊综合业务楼 / 新媒体大厦）",
+   "mesh_file": "peoples_daily_new_headquarters.mesh",
+   "site_position_meters": [
+    768.08,
+    1234.17
+   ],
+   "top_height_meters": 179.7,
+   "replaced_context_building_ids": [
+    "way/786151472"
+   ]
+  },
+  {
+   "key": "samsung_china_headquarters",
+   "display_name": "Samsung China Headquarters, plot Z2b 三星大厦（三星中国总部）",
+   "mesh_file": "samsung_china_headquarters.mesh",
+   "site_position_meters": [
+    238.56,
+    425.04
+   ],
+   "top_height_meters": 260.0,
+   "replaced_context_building_ids": [
+    "way/764434414"
+   ]
+  },
+  {
+   "key": "cp_center_zhengda",
+   "display_name": "CP Center / Zhengda Center and World Chinese Entrepreneurs Center (twin towers), plot Z14 正大中心 + 世界华商中心（Z14地块双塔）",
+   "mesh_file": "cp_center_zhengda.mesh",
+   "site_position_meters": [
+    531.3,
+    462.07
+   ],
+   "top_height_meters": 238.0,
+   "replaced_context_building_ids": [
+    "way/599547915",
+    "way/662019986"
+   ]
+  },
+  {
+   "key": "sunshine_insurance_headquarters",
+   "display_name": "Sunshine Insurance Headquarters (Sunshine Financial Center), plot Z2a 阳光金融中心（阳光保险总部）",
+   "mesh_file": "sunshine_insurance_headquarters.mesh",
+   "site_position_meters": [
+    140.99,
+    421.52
+   ],
+   "top_height_meters": 205.0,
+   "replaced_context_building_ids": [
+    "way/764434415"
+   ]
+  },
+  {
+   "key": "taikang_headquarters",
+   "display_name": "Taikang Headquarters Building, plot Z12 泰康集团大厦",
+   "mesh_file": "taikang_headquarters.mesh",
+   "site_position_meters": [
+    513.88,
+    322.52
+   ],
+   "top_height_meters": 223.4,
+   "replaced_context_building_ids": [
+    "way/764434360"
+   ]
+  },
+  {
+   "key": "china_life_financial_center",
+   "display_name": "China Life Financial Center, plot Z13 中国人寿金融中心",
+   "mesh_file": "china_life_financial_center.mesh",
+   "site_position_meters": [
+    614.45,
+    308.56
+   ],
+   "top_height_meters": 189.9,
+   "replaced_context_building_ids": [
+    "way/764434361"
+   ]
+  },
+  {
+   "key": "zhongxiu_tower",
+   "display_name": "Zhongxiu Tower (Tsinghua University Guanghua Road campus), plot Z1b 众秀大厦",
+   "mesh_file": "zhongxiu_tower.mesh",
+   "site_position_meters": [
+    236.74,
+    507.92
+   ],
+   "top_height_meters": 230.9,
+   "replaced_context_building_ids": [
+    "way/764434416"
+   ]
+  },
+  {
+   "key": "beijing_kerry_centre",
+   "display_name": "Beijing Kerry Centre (two office towers, hotel and mall) 北京嘉里中心",
+   "mesh_file": "beijing_kerry_centre.mesh",
+   "site_position_meters": [
+    -122.14,
+    635.8
+   ],
+   "top_height_meters": 123.5,
+   "replaced_context_building_ids": [
+    "way/241504665",
+    "way/241504700"
+   ]
+  },
+  {
+   "key": "sk_tower",
+   "display_name": "SK Tower Beijing SK大厦",
+   "mesh_file": "sk_tower.mesh",
+   "site_position_meters": [
+    -427.63,
+    -93.47
+   ],
+   "top_height_meters": 133.0,
+   "replaced_context_building_ids": [
+    "way/33459296"
+   ]
+  },
+  {
+   "key": "china_central_place",
+   "display_name": "China Central Place office towers (Huamao Center) 华贸中心写字楼",
+   "mesh_file": "china_central_place.mesh",
+   "site_position_meters": [
+    1629.33,
+    99.95
+   ],
+   "top_height_meters": 167.0,
+   "replaced_context_building_ids": [
+    "way/289331433",
+    "way/289331434",
+    "way/289331435"
+   ]
+  },
+  {
+   "key": "core_zone_towers_2026",
+   "display_name": "Core zone towers Z3, Z4, Z5, Z6 核心区Z3金通港中心、Z4民生银行、Z5大家未来中心、Z6维晟中心",
+   "mesh_file": "core_zone_towers_2026.mesh",
+   "site_position_meters": [
+    198.06,
+    270.58
+   ],
+   "top_height_meters": 160.0,
+   "replaced_context_building_ids": [
+    "way/971902535",
+    "way/1559046231",
+    "way/1559046232",
+    "way/1559046233"
+   ]
+  },
+  {
+   "key": "jianwai_soho",
+   "display_name": "Jianwai SOHO 建外SOHO",
+   "mesh_file": "jianwai_soho.mesh",
+   "site_position_meters": [
+    -240.94,
+    -293.23
+   ],
+   "top_height_meters": 112.0,
+   "replaced_context_building_ids": [
+    "way/233513055",
+    "way/233513056",
+    "way/233513057",
+    "way/233513058",
+    "way/233513059",
+    "way/233513060",
+    "way/233513061",
+    "way/233513063",
+    "way/233513064",
+    "way/233513065",
+    "way/481646128",
+    "way/1016685335"
+   ]
+  }
+ ]
+}

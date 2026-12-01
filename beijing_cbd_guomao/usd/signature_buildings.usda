@@ -1,0 +1,211 @@
+#usda 1.0
+(
+    defaultPrim = "SignatureBuildings"
+    doc = "Signature buildings of the Beijing CBD in the site frame: metres east / north of the Guomao interchange, Z up."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "SignatureBuildings"
+{
+    def Xform "citic_tower" (
+        prepend references = @./signature_buildings/citic_tower.usdc@
+    )
+    {
+        double3 xformOp:translate = (390.71, 497.21, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_world_trade_center_tower_3a" (
+        prepend references = @./signature_buildings/china_world_trade_center_tower_3a.usdc@
+    )
+    {
+        double3 xformOp:translate = (-282.32, 442.97, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_world_trade_center_tower_3b" (
+        prepend references = @./signature_buildings/china_world_trade_center_tower_3b.usdc@
+    )
+    {
+        double3 xformOp:translate = (-93.22, 502.28, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "cctv_headquarters" (
+        prepend references = @./signature_buildings/cctv_headquarters.usdc@
+    )
+    {
+        double3 xformOp:translate = (198.04, 754.78, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "tvcc_mandarin_oriental" (
+        prepend references = @./signature_buildings/tvcc_mandarin_oriental.usdc@
+    )
+    {
+        double3 xformOp:translate = (152.83, 971.16, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_world_tower_1" (
+        prepend references = @./signature_buildings/china_world_tower_1.usdc@
+    )
+    {
+        double3 xformOp:translate = (-302.8, 124.96, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_world_tower_2" (
+        prepend references = @./signature_buildings/china_world_tower_2.usdc@
+    )
+    {
+        double3 xformOp:translate = (-122.12, 280.32, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_world_hotel" (
+        prepend references = @./signature_buildings/china_world_hotel.usdc@
+    )
+    {
+        double3 xformOp:translate = (-232.63, 201.61, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_world_apartments" (
+        prepend references = @./signature_buildings/china_world_apartments.usdc@
+    )
+    {
+        double3 xformOp:translate = (-370.06, 277.27, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "beijing_yintai_centre" (
+        prepend references = @./signature_buildings/beijing_yintai_centre.usdc@
+    )
+    {
+        double3 xformOp:translate = (-226.08, -128.17, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "fortune_financial_center" (
+        prepend references = @./signature_buildings/fortune_financial_center.usdc@
+    )
+    {
+        double3 xformOp:translate = (-113.59, 1048.54, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "jing_guang_centre" (
+        prepend references = @./signature_buildings/jing_guang_centre.usdc@
+    )
+    {
+        double3 xformOp:translate = (-103.53, 1320.07, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "beijing_tv_centre" (
+        prepend references = @./signature_buildings/beijing_tv_centre.usdc@
+    )
+    {
+        double3 xformOp:translate = (555.04, -185.78, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "peoples_daily_new_headquarters" (
+        prepend references = @./signature_buildings/peoples_daily_new_headquarters.usdc@
+    )
+    {
+        double3 xformOp:translate = (768.08, 1234.17, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "samsung_china_headquarters" (
+        prepend references = @./signature_buildings/samsung_china_headquarters.usdc@
+    )
+    {
+        double3 xformOp:translate = (238.56, 425.04, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "cp_center_zhengda" (
+        prepend references = @./signature_buildings/cp_center_zhengda.usdc@
+    )
+    {
+        double3 xformOp:translate = (531.3, 462.07, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "sunshine_insurance_headquarters" (
+        prepend references = @./signature_buildings/sunshine_insurance_headquarters.usdc@
+    )
+    {
+        double3 xformOp:translate = (140.99, 421.52, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "taikang_headquarters" (
+        prepend references = @./signature_buildings/taikang_headquarters.usdc@
+    )
+    {
+        double3 xformOp:translate = (513.88, 322.52, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_life_financial_center" (
+        prepend references = @./signature_buildings/china_life_financial_center.usdc@
+    )
+    {
+        double3 xformOp:translate = (614.45, 308.56, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "zhongxiu_tower" (
+        prepend references = @./signature_buildings/zhongxiu_tower.usdc@
+    )
+    {
+        double3 xformOp:translate = (236.74, 507.92, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "beijing_kerry_centre" (
+        prepend references = @./signature_buildings/beijing_kerry_centre.usdc@
+    )
+    {
+        double3 xformOp:translate = (-122.14, 635.8, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "sk_tower" (
+        prepend references = @./signature_buildings/sk_tower.usdc@
+    )
+    {
+        double3 xformOp:translate = (-427.63, -93.47, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "china_central_place" (
+        prepend references = @./signature_buildings/china_central_place.usdc@
+    )
+    {
+        double3 xformOp:translate = (1629.33, 99.95, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "core_zone_towers_2026" (
+        prepend references = @./signature_buildings/core_zone_towers_2026.usdc@
+    )
+    {
+        double3 xformOp:translate = (198.06, 270.58, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "jianwai_soho" (
+        prepend references = @./signature_buildings/jianwai_soho.usdc@
+    )
+    {
+        double3 xformOp:translate = (-240.94, -293.23, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+

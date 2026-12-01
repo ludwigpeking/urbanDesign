@@ -1,0 +1,1291 @@
+{
+ "site_key": "beijing_cbd",
+ "note": "Building heights checked against published sources. They replace the heights of the map data when 00_context/build_site_layers.py runs. 'status' says what is published and what is estimated. An area gives one height to every footprint of a size range inside an outline. Written by 01_survey/build_verified_heights.py.",
+ "buildings": [
+  {
+   "osm_id": "way/599547918",
+   "name": "CITIC Tower (China Zun) 中信大厦（中国尊）",
+   "height_meters": 527.7,
+   "level_count": 109,
+   "status": "height published",
+   "note": "Plot Z15. CTBUH: architectural 527.7 m, occupied 515.5 m, 109 floors above ground, 8 below. Commonly rounded to 528 m / 108 floors; one Chinese article says '120层' (counts basements/mezzanines). Map value 528 m is fine; map levels 108 vs CTBUH 109.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/citic-tower/11116",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://news.sohu.com/a/893375897_121123884"
+   ]
+  },
+  {
+   "osm_id": "way/116944490",
+   "name": "China World Tower (CWTC Tower 3A) 国贸大厦A座（国贸三期A）",
+   "height_meters": 330.0,
+   "level_count": 74,
+   "status": "height published",
+   "note": "CTBUH: 330 m architectural, 311.8 m highest occupied floor, 74 floors above ground, 5 below. Owner and Baidu Baike count 81 floors (owner's floor numbering). Map value 330 m / 74 is correct.",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/685",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://cwtc.com/about.html"
+   ]
+  },
+  {
+   "osm_id": "way/916885302",
+   "name": "China World Trade Center Phase 3B 国贸大厦B座（国贸三期B）",
+   "height_meters": 295.6,
+   "level_count": 59,
+   "status": "height published",
+   "note": "CTBUH 295.6 m / 59 floors; owner site and People's Daily say 296 m. Disagreements: Baidu Baike table gives 269 m and 63 floors above ground (63 is the owner's top floor number; the 269 m is not explained, probably a roof or occupied level); English Wikipedia list gives 70 floors. Map value 296 m is fine; map levels 60 is close to CTBUH 59.",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/685",
+    "http://cwtc.com/about.html",
+    "http://ccnews.people.com.cn/n1/2017/0809/c141677-29459712.html",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/338085198",
+   "name": "Fortune Financial Center 财富金融中心（北京财富中心三期，FFC）",
+   "height_meters": 267.0,
+   "level_count": 60,
+   "status": "height published",
+   "note": "CTBUH: 267 m, 60 floors, completed 2014. Disagreements: Baidu Baike 265 m, 61 above / 4 below; Chinese Wikipedia 265.3 m, 63 floors; English Wikipedia list 265 m / 63. Lift floor numbers run to 68 (marketing numbering). Map height 265 m is within 2 m; MAP LEVELS 55 IS WRONG (60 to 63).",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/881",
+    "https://www.skyscrapercenter.com/city/beijing",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/764434414",
+   "name": "Samsung China Headquarters 三星大厦",
+   "height_meters": 260.0,
+   "level_count": 57,
+   "status": "height published",
+   "note": "Plot Z2b (CTBUH 'Z2-B'; China Construction First Group also says Z2b). 260 m, 57 above / 6 below, completed 2018. Map value confirmed.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/samsung-china-headquarters/16367",
+    "https://news.sohu.com/a/893375897_121123884"
+   ]
+  },
+  {
+   "osm_id": "way/916885301",
+   "name": "Beijing Yintai Centre - Park Tower 北京银泰中心主楼（柏悦酒店）",
+   "height_meters": 249.9,
+   "level_count": 63,
+   "status": "height published",
+   "note": "249.9 m in Chinese sources, 250 m rounded in CTBUH; 63 floors. Map value correct.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.skyscrapercenter.com/city/beijing"
+   ]
+  },
+  {
+   "osm_id": "way/662019986",
+   "name": "CP Center (Z14 Plot Development 1) 正大中心（正大集团总部）",
+   "height_meters": 238.0,
+   "level_count": 45,
+   "status": "height published",
+   "note": "Plot Z14, twin towers joined by a retail podium. 238 m; 45 above / 6 below per Chinese source; English Wikipedia (SkyscraperPage) says 48 floors.",
+   "sources": [
+    "https://news.sohu.com/a/893375897_121123884",
+    "https://m.36kr.com/p/2855874090601349",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/599547915",
+   "name": "World Chinese Entrepreneurs Center (Z14 Plot Development 2) 世界华商中心",
+   "height_meters": 238.0,
+   "level_count": 45,
+   "status": "height published",
+   "note": "Twin of CP Center on plot Z14: '两栋238米高的双子塔'. Floors 45 (Chinese) vs 48 (English Wikipedia).",
+   "sources": [
+    "https://m.36kr.com/p/2855874090601349",
+    "https://news.sohu.com/a/893375897_121123884",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "relation/7820447",
+   "name": "CCTV Headquarters 中央电视台总部大楼",
+   "height_meters": 234.0,
+   "level_count": 54,
+   "status": "height published",
+   "note": "CTBUH: architectural 234 m, to tip 237.5 m, occupied 213.9 m, 54 floors (English Wikipedia says 51). Map value 245 m is not supported by any source found. Height/floors of the lower Tower 2 not found.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/cctv-headquarters/1068",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/764434416",
+   "name": "Zhongxiu Tower (Tsinghua University Z1 lot) 众秀大厦（原清华大厦）",
+   "height_meters": 230.9,
+   "level_count": 48,
+   "status": "height published",
+   "note": "Plot Z1b, 景辉街31-33号院. Several Chinese leasing/owner pages give 230.90 m, 48 above / 4 below (one notes '也有说法为44层'). English Wikipedia (via SkyscraperPage): 231 m / 50 floors. The map value 227.65 m was not found in any source consulted.",
+   "sources": [
+    "https://www.zhongxiudasha.com/list_3/21.html",
+    "https://news.sohu.com/a/893375897_121123884",
+    "https://www.xzlsd.com/faq/detail/7207.html",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/764434360",
+   "name": "Taikang Headquarters Building 泰康集团大厦",
+   "height_meters": 223.4,
+   "level_count": 45,
+   "status": "height published",
+   "note": "Plot Z12. CTBUH: architectural 223.4 m, occupied 210 m, 45 above / 6 below, completed 2021. Chinese article: 220 m, 46 above / 5 below.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/taikang-headquarters-building/26846",
+    "https://news.sohu.com/a/893375897_121123884"
+   ]
+  },
+  {
+   "osm_id": "way/156297781",
+   "name": "Jing Guang Centre 京广中心",
+   "height_meters": 208.0,
+   "level_count": 52,
+   "status": "height published",
+   "note": "Chinese Wikipedia: 208.7 m, 52 floors above ground plus a 2-floor rooftop tower, 3 below. CTBUH / English Wikipedia: 208 m, 53 floors. Leasing sites say 209 m. Map value 208.7 / 52 is fine.",
+   "sources": [
+    "https://zh.wikipedia.org/zh-hans/%E4%BA%AC%E5%B9%BF%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/338084354",
+   "name": "Fortune Heights 御金台 (Fortune Plaza phase 2)",
+   "height_meters": 199.0,
+   "level_count": 60,
+   "status": "height published",
+   "note": "CTBUH 199 m / 55 floors; the operator counts 60. Footprint identified by position (the tower west of Fortune Financial Center).",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/764434361",
+   "name": "China Life Financial Center 中国人寿金融中心（国寿金融中心）",
+   "height_meters": 189.88,
+   "level_count": 39,
+   "status": "height published",
+   "note": "Plot Z13. Chinese: 189.88 m, 39 above / 5 below. English Wikipedia: 188 m / 38 floors. Your 190 m is fine. Map levels value '1' is wrong.",
+   "sources": [
+    "https://news.sohu.com/a/893375897_121123884",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/226280808",
+   "name": "Beijing Yintai Centre office tower (west) 银泰写字楼",
+   "height_meters": 186.0,
+   "level_count": 42,
+   "status": "height published",
+   "note": "186 m / 42 floors (Wikipedia zh and en, from CTBUH). Beijing CBD directory says 44 floors for the Yintai office tower. Map value correct.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/226280809",
+   "name": "Beijing Yintai Centre office tower (east) 银泰写字楼",
+   "height_meters": 186.0,
+   "level_count": 42,
+   "status": "height published",
+   "note": "186 m / 42 floors (Wikipedia zh and en, from CTBUH). Beijing CBD directory says 44 floors for the Yintai office tower. Map value correct.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/786151472",
+   "name": "People's Daily New Headquarters 人民日报社新媒体大厦",
+   "height_meters": 179.7,
+   "level_count": 33,
+   "status": "height published",
+   "note": "CTBUH: architectural 179.7 m, occupied (top floor) 144 m, 33 floors, 2015. The crown is a tall unoccupied shell, so the roof-like massing reaches about 180 m but the top occupied floor is at 144 m.",
+   "sources": [
+    "https://www.skyscrapercenter.com/beijing/people's-daily-new-headquarters/14326",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/289331435",
+   "name": "China Central Place office tower 3 (east) = CTBUH 'Tower 1' 华贸中心3号写字楼（东）",
+   "height_meters": 167.0,
+   "level_count": 36,
+   "status": "height published",
+   "note": "Map value 96 m / 30 levels is wrong. 36 floors / 167 m by storey matching (see tower 1 note). If you had 167 m on the western tower and the lowest value on the eastern one, the order must be reversed: heights rise from west to east.",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/1783",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://china.org.cn/bjzt/chinese/2012-12/26/content_27587040_5.htm"
+   ]
+  },
+  {
+   "osm_id": "way/116939989",
+   "name": "Fortune Plaza Office Building (Tower A) 北京财富中心写字楼A座（一期办公楼）",
+   "height_meters": 165.9,
+   "level_count": 40,
+   "status": "height published",
+   "note": "Beijing construction acceptance certificate (quoted in Baidu Baike): office building 40 floors above ground, 3 below, building height 165.9 m, storey height 3.7 m. CTBUH: 166 m, 46 floors, 2006. SkyscraperPage: roof 545 ft (166 m), 46 floors. '46 floors' is the marketed floor numbering. Outliers: CBD directory 'about 155 m, 46 floors'; English Wikipedia 'Phase 1: 150 m, 34 floors'. Use 166 m.",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://www.skyscrapercenter.com/complex/881",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://skyscraperpage.com/cities/?buildingID=20756",
+    "https://en.wikipedia.org/wiki/Fortune_Plaza"
+   ]
+  },
+  {
+   "osm_id": "way/116944495",
+   "name": "TVCC / Television Cultural Centre (Mandarin Oriental) 中央电视台电视文化中心（北京文华东方酒店）",
+   "height_meters": 159.0,
+   "level_count": 31,
+   "status": "height published",
+   "note": "CTBUH: 159 m, 31 floors, completion 2016 (after the 2009 fire). English Wikipedia: 159 m / 33 floors / 2012. Map value 6.4 m / 2 levels is wrong for the tower; the 11,242 m2 polygon is probably the whole complex footprint including the low podium, so the 159 m applies only to the tower part.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/tvcc/3418",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/33459526",
+   "name": "China World Office 2 国贸写字楼2座",
+   "height_meters": 155.0,
+   "level_count": 38,
+   "status": "height published",
+   "note": "Twin of Tower 1; outline confirmed on the aerial photo.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/233523270",
+   "name": "China World Office 1 国贸写字楼1座",
+   "height_meters": 155.0,
+   "level_count": 38,
+   "status": "height published",
+   "note": "CTBUH 155 m / 38; the owner says 156 m / 39. Outline confirmed on the aerial photo.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/371402277",
+   "name": "Beijing IFC (International Finance Center) 北京国际财源中心（北京IFC）",
+   "height_meters": 152.95,
+   "level_count": 35,
+   "status": "height published",
+   "note": "MAP VALUE WRONG (80 m / 25 levels). West tower (blocks A/B, 146,385 m2): 152.95 m. English Wikipedia / CTBUH: 'Beijing IFC West Tower A/B' 153 m, 36 floors, 2010. Baike: about 151.2 m, 40 above / 5 below. CBD directory: 35 above / 5 below. Disagreement: ifctower.cn says 'south tower 25 floors, north tower 22 floors, about 100 m', which conflicts with all the others and may describe a lower block or the east tower. The IFC 'East Tower' (93,218 m2) is a separate building.",
+   "sources": [
+    "https://sbzszx.com/productinfo/2518660.html",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E8%B4%A2%E6%BA%90%E4%B8%AD%E5%BF%83/61305761",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.ifctower.cn/"
+   ]
+  },
+  {
+   "osm_id": "way/289331434",
+   "name": "China Central Place office tower 2 (middle) 华贸中心2号写字楼（中）",
+   "height_meters": 151.0,
+   "level_count": 32,
+   "status": "height published",
+   "note": "Map value 96 m / 30 levels is wrong. CTBUH 151 m / 32 floors; Baidu Baike gives 151.3 m for 2号写字楼 (but calls it the tallest, which conflicts with the 36-floor 3号楼).",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/1783",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%8D%8E%E8%B4%B8%E4%B8%AD%E5%BF%83/6109946",
+    "http://china.org.cn/bjzt/chinese/2012-12/26/content_27587040_5.htm"
+   ]
+  },
+  {
+   "osm_id": "way/33459437",
+   "name": "China Merchants Tower 招商局大厦",
+   "height_meters": 150.0,
+   "level_count": 34,
+   "status": "height published",
+   "note": "建国路118号. '共34层，总高度超过150米'; English Wikipedia lists 150 m / 34 floors / 1997.",
+   "sources": [
+    "https://zhaoshangjudasha.cn",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/33459296",
+   "name": "SK Tower SK大厦（原中环世贸中心D座、凯德大厦）",
+   "height_meters": 140.0,
+   "level_count": 35,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "35 floors above ground, 5 below (Baike, Sina 2021, several leasing sites); CBD directory says 40 above / 5 below. No published height in metres found - the map's 133 m is unverified; map levels 35 is right.",
+   "sources": [
+    "https://baike.baidu.com/item/SK%E5%A4%A7%E5%8E%A6/7511711",
+    "https://finance.sina.com.cn/tech/2021-06-09/doc-ikqcfnca0094909.shtml",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/481646249",
+   "name": "LG Twin Towers LG双子座大厦（汇京双子座）",
+   "height_meters": 140.0,
+   "level_count": 30,
+   "status": "height published",
+   "note": "MAP VALUE LIKELY WRONG (unnamed, 22 levels / 70.4 m). By position (two matching footprints 100 m apart on the south side of Jianguomenwai Avenue just east of New China Insurance Tower; address 乙12号) these are most likely the LG Twin Towers: each 140 m, 30 floors above ground, 4 below, topped out 2004. The identification is an inference - confirm on imagery.",
+   "sources": [
+    "http://style.sina.com.cn/42/2008/0801/36.html",
+    "https://iimedia.cn/c1040/65272.html",
+    "https://lgshuangzizuo.cn"
+   ]
+  },
+  {
+   "osm_id": "way/481646248",
+   "name": "LG Twin Towers LG双子座大厦（汇京双子座）",
+   "height_meters": 140.0,
+   "level_count": 30,
+   "status": "height published",
+   "note": "MAP VALUE LIKELY WRONG (unnamed, 22 levels / 70.4 m). By position (two matching footprints 100 m apart on the south side of Jianguomenwai Avenue just east of New China Insurance Tower; address 乙12号) these are most likely the LG Twin Towers: each 140 m, 30 floors above ground, 4 below, topped out 2004. The identification is an inference - confirm on imagery.",
+   "sources": [
+    "http://style.sina.com.cn/42/2008/0801/36.html",
+    "https://iimedia.cn/c1040/65272.html",
+    "https://lgshuangzizuo.cn"
+   ]
+  },
+  {
+   "osm_id": "way/289331433",
+   "name": "China Central Place office tower 1 (west) = CTBUH 'Tower 3' 华贸中心1号写字楼（西）",
+   "height_meters": 135.0,
+   "level_count": 28,
+   "status": "height published",
+   "note": "Map value 96 m / 30 levels is wrong. Chinese sources: '写字楼自西向东依次走高，一号楼28层，二号楼32层，三号楼36层'. CTBUH lists the three towers as 167 m/36 fl, 151 m/32 fl, 135 m/28 fl but numbers them in the opposite order (its 'Tower 1' is the 36-floor one). Matching by storey count, the western 1号楼 is the 28-floor, 135 m tower. Your 120 m for the lowest tower is not supported; CTBUH says 135 m.",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/1783",
+    "http://china.org.cn/bjzt/chinese/2012-12/26/content_27587040_5.htm",
+    "http://chinacentralplace.top"
+   ]
+  },
+  {
+   "osm_id": "way/295949271",
+   "name": "Oriental Media Center 东方梅地亚中心",
+   "height_meters": 132.0,
+   "level_count": 33,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "光华路4号. Four buildings: A座 29 floors, C座 33 floors (another page says 31), B座 6-storey podium, D座 9 floors. A and C are described only as '近百米高' (nearly 100 m); no exact height published. Storey value given is for C座.",
+   "sources": [
+    "https://bjdfmdy.cn",
+    "https://jinglou8.com/xiezilou/dongfangmdy.html"
+   ]
+  },
+  {
+   "osm_id": "way/338147228",
+   "name": "Fortune Plaza Apartments I 财富中心公寓（一期公寓楼）",
+   "height_meters": 128.65,
+   "level_count": 40,
+   "status": "height published",
+   "note": "The map names this footprint 'Office Tower A' a second time. By position (west of the real office tower; the acceptance certificate says the office and apartment buildings face each other east-west, joined by a steel bridge) it is most likely the Phase 1 apartment building - an inference, check on imagery. Acceptance certificate: apartment building 40 floors above ground, 3 below, about 128.65 m, storey height 2.9 m. CTBUH 'Fortune Plaza Apartments I': 123 m, 40 floors, 2005. Baidu Baike 财富中心公寓: south tower 45 floors, north tower 42 floors, about 506 units (two joined slabs; marketed floor numbers; listings show 40 / 42 / 45).",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://www.skyscrapercenter.com/complex/881",
+    "https://baike.baidu.com/item/%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83%E5%85%AC%E5%AF%93/12793055"
+   ]
+  },
+  {
+   "osm_id": "way/233497497",
+   "name": "Zhongfu (China Garments) Building 中服大厦",
+   "height_meters": 126.0,
+   "level_count": 27,
+   "status": "height published",
+   "note": "Old cylindrical office tower at the NE corner of Guomao bridge: 126 m, 27 above / 3 below.",
+   "sources": [
+    "https://bjzfds.cn",
+    "https://news.sohu.com/a/893375897_121123884"
+   ]
+  },
+  {
+   "osm_id": "way/241504665",
+   "name": "Beijing Kerry Centre North Tower 北京嘉里中心北楼",
+   "height_meters": 123.5,
+   "level_count": 31,
+   "status": "height published",
+   "note": "CTBUH 'Beijing Kerry Centre Office Building': 123.5 m, 31 floors. CBD directory and Baike: two 31-storey octagonal towers, 31 above / 3 below. The 124 m in use is confirmed.",
+   "sources": [
+    "https://www.skyscrapercenter.com/beijing/beijing-kerry-centre-office-building/18980",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%98%89%E9%87%8C%E4%B8%AD%E5%BF%83/16075815"
+   ]
+  },
+  {
+   "osm_id": "way/241504700",
+   "name": "Beijing Kerry Centre South Tower 北京嘉里中心南楼",
+   "height_meters": 123.5,
+   "level_count": 31,
+   "status": "height published",
+   "note": "CTBUH 'Beijing Kerry Centre Office Building': 123.5 m, 31 floors. CBD directory and Baike: two 31-storey octagonal towers, 31 above / 3 below. The 124 m in use is confirmed.",
+   "sources": [
+    "https://www.skyscrapercenter.com/beijing/beijing-kerry-centre-office-building/18980",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%98%89%E9%87%8C%E4%B8%AD%E5%BF%83/16075815"
+   ]
+  },
+  {
+   "osm_id": "way/337648655",
+   "name": "Emperor Group Centre 英皇集团中心",
+   "height_meters": 120.0,
+   "level_count": 20,
+   "status": "height published",
+   "note": "CTBUH: 120 m, completed 2016, floor count not given. Baike (from owner site): 120 m tall, 20 floors.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/emperor-group-centre/18852",
+    "https://baike.baidu.com/item/%E8%8B%B1%E7%9A%87%E9%9B%86%E5%9B%A2%E4%B8%AD%E5%BF%83"
+   ]
+  },
+  {
+   "osm_id": "way/432732522",
+   "name": "Landgent Center tower 乐成中心（A/B座之一）",
+   "height_meters": 116.95,
+   "level_count": 26,
+   "status": "height published",
+   "note": "东三环中路20号. Two 26-floor office towers (A and B), 3 basements, building height 116.95 m.",
+   "sources": [
+    "https://bjlechengzhongxin.cn/",
+    "https://www.yuechengzhongxin.cn/"
+   ]
+  },
+  {
+   "osm_id": "way/432732523",
+   "name": "Landgent Center tower 乐成中心（A/B座之一）",
+   "height_meters": 116.95,
+   "level_count": 26,
+   "status": "height published",
+   "note": "Twin of the other Landgent Center tower.",
+   "sources": [
+    "https://bjlechengzhongxin.cn/",
+    "https://www.yuechengzhongxin.cn/"
+   ]
+  },
+  {
+   "osm_id": "way/156298332",
+   "name": "Full Tower 富尔大厦",
+   "height_meters": 116.0,
+   "level_count": 29,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "Beijing CBD directory: 29 floors, 9 East 3rd Ring Middle Road. Height not published. One listing says 42 floors in total but seems to mix it with Fortune Plaza.",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/233513045",
+   "name": "Prosper Center 世纪财富中心",
+   "height_meters": 116.0,
+   "level_count": 29,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "CBD directory: Prosper Center, 5 Guanghua Road: building 1 = 29 floors, building 2 = 23 floors. The map has three footprints here (世纪财富中心, Prosper Center, 东亚银行大厦); which footprint is the 29-floor and which the 23-floor tower is not confirmed. Heights not published.",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/343683104",
+   "name": "SOHO Shangdu South Tower SOHO尚都南塔",
+   "height_meters": 116.0,
+   "level_count": 29,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "CBD directory: south tower 29 floors. Height not published.",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/33459590",
+   "name": "Shangdu International Center 尚都国际中心",
+   "height_meters": 116.0,
+   "level_count": 29,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "CBD directory: 29 floors, 8 Dongdaqiao Road. Height not published.",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%B0%9A%E9%83%BD%E5%9B%BD%E9%99%85%E4%B8%AD%E5%BF%83"
+   ]
+  },
+  {
+   "osm_id": "way/116944489",
+   "name": "Hanwei Plaza 汉威大厦",
+   "height_meters": 112.0,
+   "level_count": 28,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "28 floors, completed 1997 (most leasing sites; one says 26). Height not published.",
+   "sources": [
+    "http://hanweidasha.cn",
+    "https://bjhwds.cn",
+    "https://www.hanweiwuye.cn/"
+   ]
+  },
+  {
+   "osm_id": "way/233513063",
+   "name": "Jianwai SOHO office tower A 建外SOHO东区A座（写字楼）",
+   "height_meters": 112.0,
+   "level_count": 28,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "MAP VALUE WRONG (31 levels / 100 m): the two office towers are 28 storeys each (SOHO China). Leasing sites list 32 total floors (28 plus basements). Height not published; it cannot exceed the 99.9 m limit.",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/233513065",
+   "name": "Jianwai SOHO office tower B 建外SOHO东区B座（写字楼）",
+   "height_meters": 112.0,
+   "level_count": 28,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "MAP VALUE WRONG (31 levels / 100 m): the two office towers are 28 storeys each (SOHO China). Leasing sites list 32 total floors (28 plus basements). Height not published; it cannot exceed the 99.9 m limit.",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/679176770",
+   "name": "Sunshine 100 International Apartments 阳光100国际公寓",
+   "height_meters": 108.0,
+   "level_count": 36,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "See estates. One agency says residential towers are 36-38 floors; not confirmed by a second source (floor labels may be inflated).",
+   "sources": [
+    "https://scout-realestate.com/zh/%E7%A7%9F%E8%B5%81/%E9%98%B3%E5%85%89100",
+    "https://bj.lianjia.com/xiaoqu/1111027381647/gonglueV2.html"
+   ]
+  },
+  {
+   "osm_id": "way/299128293",
+   "name": "CITIC Building 国际大厦（中信国际大厦，巧克力大厦）",
+   "height_meters": 101.0,
+   "level_count": 29,
+   "status": "height published",
+   "note": "Chaoyang district history document: opened July 1985, main building 101 m, 29 floors above ground, 2 below. Confirms 101 m.",
+   "sources": [
+    "http://chyzx.bjchy.gov.cn/UserFiles/File/2%E6%AD%A3%E6%96%87(4).pdf",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ]
+  },
+  {
+   "osm_id": "way/33459557",
+   "name": "China World Apartments South Lodge 国贸公寓",
+   "height_meters": 100.0,
+   "level_count": 30,
+   "status": "storeys published, height estimated",
+   "note": "The map said 20 levels / 64 m. 30 storeys published by the owner; no official height (SkyscraperPage: 106 m, unconfirmed), 3.3 m per storey taken.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/233523277",
+   "name": "China World Apartments North Lodge 国贸公寓",
+   "height_meters": 100.0,
+   "level_count": 30,
+   "status": "height published",
+   "note": "As the South Lodge.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/156297789",
+   "name": "World Financial Centre (East and West Towers) 环球金融中心（东塔、西塔）",
+   "height_meters": 100.0,
+   "level_count": 22,
+   "status": "height published",
+   "note": "CTBUH: East Tower and West Tower each 100 m, 22 floors, 2009. CBD directory says 24 floors. One footprint covers both towers and the link.",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/6678",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/295949274",
+   "name": "Wanda Plaza CBD, south zone (west block on Jianguo Road) 北京CBD万达广场 南区（建国路沿线，西侧体块）",
+   "height_meters": 99.9,
+   "level_count": 25,
+   "status": "height published",
+   "note": "Map value 150 m / 50 levels is WRONG. Official site: south zone (phase 2, completed end 2006, gmp design) = office towers A and B plus tower C (Sofitel, now Wanda Vista hotel), '建筑高度99.9米，地下3层，地上25层（没有13、14、24层）' so labels run to about 28; hotel sites say the hotel is 27 floors. All three south-zone towers are about 100 m. Which OSM polygon holds which tower was not verified (one source: hotel = west, offices = middle and east).",
+   "sources": [
+    "http://beijingcbd.wandaplaza.cn/about",
+    "https://xzlsd.com/office_detail/791.html",
+    "https://zh.wikipedia.org/zh-cn/%E5%8C%97%E4%BA%ACCBD%E4%B8%87%E8%BE%BE%E5%B9%BF%E5%9C%BA"
+   ]
+  },
+  {
+   "osm_id": "way/764431903",
+   "name": "Wanda Plaza CBD, south zone (east block on Jianguo Road) 北京CBD万达广场 南区（建国路沿线，东侧体块）",
+   "height_meters": 99.9,
+   "level_count": 25,
+   "status": "height published",
+   "note": "Map value 150 m / 50 levels is WRONG; see the other Wanda south-zone entry. 99.9 m, 25 real floors.",
+   "sources": [
+    "http://beijingcbd.wandaplaza.cn/about",
+    "https://xzlsd.com/office_detail/791.html"
+   ]
+  },
+  {
+   "osm_id": "way/156061555",
+   "name": "Vantone Center 万通中心（A、B、C、D座）",
+   "height_meters": 99.8,
+   "level_count": 23,
+   "status": "height published",
+   "note": "Developer site: building height 99.8 m, 136,034 m2, completed 2008. Four square towers A-D on a 3-floor podium, 23 floors above ground, 4 below (CBD directory). Leasing sites claiming 27, 28 or 32 floors / 148 m contradict the developer's figure.",
+   "sources": [
+    "https://www.vantone.com/case/beijing-vantone-center",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://xzlsd.com/information/detail/44357.html"
+   ]
+  },
+  {
+   "osm_id": "way/233134827",
+   "name": "AVIC Building 艾维克大厦",
+   "height_meters": 99.6,
+   "level_count": 26,
+   "status": "height published",
+   "note": "东三环中路乙10号. D座 office 26 above / 3 below, E座 hotel and linked podium; '最高点99.6米' (single leasing source). Completed 2002.",
+   "sources": [
+    "https://m.jinglou8.com/bjxzl/?4.html",
+    "https://baike.baidu.com/item/%E8%89%BE%E7%BB%B4%E5%85%8B%E5%A4%A7%E5%8E%A6/8316960"
+   ]
+  },
+  {
+   "osm_id": "way/233513051",
+   "name": "The Place Tower 天阶大厦（世贸天阶）",
+   "height_meters": 99.19,
+   "level_count": 21,
+   "status": "height published",
+   "note": "The Place: building height 99.19 m (Baike.com, stated for the complex). Leasing sites: 21 floors above ground, 4 below. The CBD directory's '25 floors' equals 21 + 4 basements. Floor plate: Tianjie Tower 2100 m2, Trends Tower 1400 m2.",
+   "sources": [
+    "https://baike.com/wikiid/3936984401445739077",
+    "http://www.bjxzlwyzszx.com/index.php?m=content&c=index&a=show&catid=2&id=818",
+    "http://www.ajh666.com/chaoyangqu/20200704189.html",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/233513052",
+   "name": "Trends Tower 时尚大厦（世贸天阶）",
+   "height_meters": 99.19,
+   "level_count": 21,
+   "status": "height published",
+   "note": "The Place: building height 99.19 m (Baike.com, stated for the complex). Leasing sites: 21 floors above ground, 4 below. The CBD directory's '25 floors' equals 21 + 4 basements. Floor plate: Tianjie Tower 2100 m2, Trends Tower 1400 m2.",
+   "sources": [
+    "https://baike.com/wikiid/3936984401445739077",
+    "http://www.bjxzlwyzszx.com/index.php?m=content&c=index&a=show&catid=2&id=818",
+    "http://www.ajh666.com/chaoyangqu/20200704189.html",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/343683105",
+   "name": "SOHO Shangdu North Tower SOHO尚都北塔",
+   "height_meters": 96.0,
+   "level_count": 24,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "CBD directory: north tower 24 floors. Height not published.",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/117559456",
+   "name": "Central Park 新城国际, north-west ring",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/117561198",
+   "name": "Central Park 新城国际, north-west ring, inner block",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/156297766",
+   "name": "Central Park 新城国际, south-west ring",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/117559458",
+   "name": "Central Park 新城国际, north-east ring",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/117561222",
+   "name": "Central Park 新城国际, north-east ring, inner block",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/117559459",
+   "name": "Central Park 新城国际, east block",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/117559455",
+   "name": "Central Park 新城国际, south-east block",
+   "height_meters": 96.0,
+   "level_count": 32,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Towers of 25 to 34 storeys (SkyscraperPage records, single source), low blocks of 9; 32 taken for every ring. The rings step down at their ends, which is not modelled. No height in metres is published.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/337129533",
+   "name": "Reignwood Center 华彬中心（华彬国际大厦）",
+   "height_meters": 92.0,
+   "level_count": 23,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "23 floors above ground, 5 below; two square blocks forming an arch. Height not published.",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8D%8E%E5%BD%AC%E5%9B%BD%E9%99%85%E5%A4%A7%E5%8E%A6/12790490",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/116944493",
+   "name": "Prosper Center (second footprint) 世纪财富中心（Prosper Center）",
+   "height_meters": 92.0,
+   "level_count": 23,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "See way/233513045: towers of 29 and 23 floors; assignment to footprints not confirmed.",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/638337424",
+   "name": "FESCO Building 外企大厦（FESCO）",
+   "height_meters": 92.0,
+   "level_count": 23,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "西大望路15号, NW corner of Xidawang Road and Guangqu Road, completed 2006. 23 above / 3 below, floor height 3.3 m, lobby 9 m. Map value 3.2 m / 1 level is wrong.",
+   "sources": [
+    "https://www.waiqihouse.cn/guanyu.html",
+    "https://bjwaiqidasha.cn"
+   ]
+  },
+  {
+   "osm_id": "way/338084085",
+   "name": "Grand Millennium Beijing 北京千禧大酒店",
+   "height_meters": 91.8,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.4 m per storey, hotel)",
+   "note": "CTBUH: 27 floors, 2008; its 104 m is flagged by CTBUH as an ESTIMATE from the floor count, not a published height. Hotel press text: executive lounge on the 27th floor, 521 rooms. One leasing site claims 46 floors - not credible.",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/grand-millennium-beijing/18979",
+    "https://www.skyscrapercenter.com/complex/881"
+   ]
+  },
+  {
+   "osm_id": "way/764431933",
+   "name": "Winterless Center Tower A 温特莱中心A座",
+   "height_meters": 90.0,
+   "level_count": 22,
+   "status": "height published",
+   "note": "西大望路1号. '楼宇高度达90米': one business building of 22 floors (partly 20, floor height 3.4 m) and one office building of 22 floors (3.5 m); ground floor 7.5 m, second floor 4.1 m, 4 basements. Map 70.4 m / 22 levels: storeys right, height low.",
+   "sources": [
+    "http://www.bjxzlzl.com/content438.html",
+    "https://xzlsd.com/faq/detail/6265.html"
+   ]
+  },
+  {
+   "osm_id": "way/764446078",
+   "name": "Winterless Center Tower B 温特莱中心B座",
+   "height_meters": 90.0,
+   "level_count": 22,
+   "status": "height published",
+   "note": "Sources describe both Winterless buildings as 22 floors (one partly 20) and the complex as 90 m. Map value 32 m / 10 levels looks wrong unless this polygon is only a lower wing; not verified per polygon.",
+   "sources": [
+    "http://www.bjxzlzl.com/content438.html",
+    "https://xzlsd.com/faq/detail/6265.html"
+   ]
+  },
+  {
+   "osm_id": "way/128504874",
+   "name": "Gemdale International Garden 金地国际花园, apartment slab",
+   "height_meters": 90.0,
+   "level_count": 30,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Five slabs of 24, 30 and 34 storeys; which slab has which is not published, 30 taken for all.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/297809756",
+   "name": "Gemdale International Garden 金地国际花园, apartment slab",
+   "height_meters": 90.0,
+   "level_count": 30,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Five slabs of 24, 30 and 34 storeys; which slab has which is not published, 30 taken for all.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/297809758",
+   "name": "Gemdale International Garden 金地国际花园, apartment slab",
+   "height_meters": 90.0,
+   "level_count": 30,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Five slabs of 24, 30 and 34 storeys; which slab has which is not published, 30 taken for all.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/297809760",
+   "name": "Gemdale International Garden 金地国际花园, apartment slab",
+   "height_meters": 90.0,
+   "level_count": 30,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Five slabs of 24, 30 and 34 storeys; which slab has which is not published, 30 taken for all.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/455557605",
+   "name": "Gemdale International Garden 金地国际花园, apartment slab",
+   "height_meters": 90.0,
+   "level_count": 30,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Five slabs of 24, 30 and 34 storeys; which slab has which is not published, 30 taken for all.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/156297801",
+   "name": "Parkview Green FangCaoDi 侨福芳草地",
+   "height_meters": 87.0,
+   "level_count": 18,
+   "status": "height published",
+   "note": "Building height 87 m (Sohu); Baike: maximum height 85.9 m, up to 18 floors above ground, 5 below. Two 18-floor and two 9-floor blocks inside one sloped glass envelope - a sloped volume, not a box.",
+   "sources": [
+    "https://www.sohu.com/a/412119001_100246286",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%BE%A8%E7%A6%8F%E8%8A%B3%E8%8D%89%E5%9C%B0/60852067"
+   ]
+  },
+  {
+   "osm_id": "way/338042824",
+   "name": "New China Insurance Tower 新华保险大厦",
+   "height_meters": 84.0,
+   "level_count": 21,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "21 floors above ground, 4 below (leasing sites). Height not published.",
+   "sources": [
+    "http://www.xinhuabaoxian.cc/",
+    "https://m.11467.com/product/d22958237.htm"
+   ]
+  },
+  {
+   "osm_id": "way/238923623",
+   "name": "Shimao Tower 世茂大厦",
+   "height_meters": 84.0,
+   "level_count": 21,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "建国路甲92号, three linked office blocks. Floors 1-4 retail, 5-21 office; 21 above / 3 below. A 2025 auction notice says '地下4层至地上24层' (probably floor labels). Height not found.",
+   "sources": [
+    "https://www.shimaogroup.com/smlist/wap_view.php?aid=232",
+    "https://www.shimaohouse.cn/",
+    "https://cj.sina.com.cn/articles/view/1279746217/m4c4760a903301c10m"
+   ]
+  },
+  {
+   "osm_id": "way/233134832",
+   "name": "The Exchange Beijing (Jinghui Tower) 京汇大厦",
+   "height_meters": 84.0,
+   "level_count": 21,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "建国路乙118号. Baidu Baike: 21 floors above ground, floor height 3.1 m, 40,988 m2. Other listings say 18, or 25 (floor labels run 3-25). Map value 28 levels / 89.6 m is not supported. Height not published.",
+   "sources": [
+    "https://baike.baidu.com/item/%E4%BA%AC%E6%B1%87%E5%A4%A7%E5%8E%A6/9538761",
+    "http://jinghuids.cn/",
+    "https://www.beijingjinghuidasha.cn/about_2/"
+   ]
+  },
+  {
+   "osm_id": "way/297809771",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/297809773",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/297809775",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/297809777",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/764431900",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/764431901",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/764431902",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "supplement/aada193a-b88d-42dd-a46a-",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "supplement/68dcc92d-845f-45cb-bdb1-",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "supplement/44a21670-833f-4223-baa4-",
+   "name": "Wanda Plaza CBD 万达广场, north zone",
+   "height_meters": 81.0,
+   "level_count": 27,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Weak source: one listing gives floor labels up to 30 (about 27 real storeys); no official figure found.",
+   "sources": [
+    "01_survey/height_check/heights_east.json"
+   ]
+  },
+  {
+   "osm_id": "way/263321707",
+   "name": "Moma Building 摩码大厦（青春汇馆）",
+   "height_meters": 80.0,
+   "level_count": 20,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "朝阳北路199号, single mixed residential/office tower completed 2003, 388 units; listing shows '共20层'. Height not found.",
+   "sources": [
+    "https://zufangbj.com/index/work/detail?id=858",
+    "https://baike.baidu.com/item/%E6%91%A9%E7%A0%81%E5%A4%A7%E5%8E%A6/4580024"
+   ]
+  },
+  {
+   "osm_id": "way/233136982",
+   "name": "HP Building (Foresea Life Financial Center) 中国惠普大厦（前海人寿金融中心）",
+   "height_meters": 72.0,
+   "level_count": 18,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "建国路112号, completed 1998. Most listings: 18 floors, floor height 3.3 m; one says 21. Height not found.",
+   "sources": [
+    "https://www.huipuds.cn/",
+    "https://huipudasha.haozu.com",
+    "https://www.bangongwang.cn/building/8601.html"
+   ]
+  },
+  {
+   "osm_id": "way/233136984",
+   "name": "Hengqin Life Tower 横琴人寿大厦",
+   "height_meters": 72.0,
+   "level_count": 18,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "建国路108号. One source: 38,137 m2, 18 floors above ground; another listing says 总楼层26层. Conflict unresolved; height not found.",
+   "sources": [
+    "https://163.com/dy/article/KSGCI6TM0556AOWG.html",
+    "https://hhdasha.cn"
+   ]
+  },
+  {
+   "osm_id": "way/33459419",
+   "name": "China World Hotel 中国大饭店",
+   "height_meters": 71.4,
+   "level_count": 21,
+   "status": "storeys published, height estimated (3.4 m per storey, hotel)",
+   "note": "21 floors above ground, 2 below (Baidu Baike table citing the owner site). No published height in metres found; the 80 m in use stays an estimate.",
+   "sources": [
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "https://www.long-range.com.cn/apartment/beijing/gm_13.html"
+   ]
+  },
+  {
+   "osm_id": "way/233091757",
+   "name": "Fanyue 108 梵悦108",
+   "height_meters": 69.0,
+   "level_count": 23,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "建国路乙108号, two residential towers (east and west) of 23 floors; typical floor 3.3-3.4 m, top duplex floors (21-23) 6 m, west tower floors 1-3 lofts at 4.5 m. Height in metres not published.",
+   "sources": [
+    "https://163.com/dy/article/KE8MOL270556CBYY.html",
+    "https://163.com/dy/article/JL293G3405568HU2.html"
+   ]
+  },
+  {
+   "osm_id": "way/233513049",
+   "name": "Guanghua SOHO 光华路SOHO",
+   "height_meters": 62.7,
+   "level_count": 17,
+   "status": "height published",
+   "note": "Baike: building height 62.7 m; SOHO China: four towers about 60 m high. CBD directory and leasing sites: 17 floors (17 floors in 62.7 m is tight; the count may include basement or mezzanine levels).",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%85%89%E5%8D%8E%E8%B7%AFSOHO/8390052",
+    "https://www.sohochina.com/project.aspx?projectid=21",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ]
+  },
+  {
+   "osm_id": "way/156061543",
+   "name": "Chaowai SOHO 朝外SOHO",
+   "height_meters": 48.0,
+   "level_count": 12,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "One outline for the whole complex: blocks B, C and D have 12 storeys, only block A has 29. 12 taken.",
+   "sources": [
+    "01_survey/height_check/heights_west.json"
+   ]
+  },
+  {
+   "osm_id": "way/233523265",
+   "name": "Jinglun Hotel 北京京伦饭店",
+   "height_meters": 32.5,
+   "level_count": 12,
+   "status": "height published",
+   "note": "Chinese Wikipedia infobox: height 32.5 m, 12 floors above ground. 32.5 m for 12 hotel floors is low (2.7 m per floor) - treat with caution; the map says 38.4 m / 12 levels. Below 40 m either way.",
+   "sources": [
+    "https://zh.wikipedia.org/zh/%E4%BA%AC%E4%BC%A6%E9%A5%AD%E5%BA%97"
+   ]
+  },
+  {
+   "osm_id": "relation/3144288",
+   "name": "Jianguo Hotel 建国饭店",
+   "height_meters": 30.6,
+   "level_count": 9,
+   "status": "storeys published, height estimated (3.4 m per storey, hotel)",
+   "note": "Front block 4.5 storeys, rear block 9 storeys. Height not published; low building.",
+   "sources": [
+    "https://cj.sina.com.cn/articles/view/2328665481/8acc9d8900101c4z7"
+   ]
+  },
+  {
+   "osm_id": "way/233523272",
+   "name": "China World East Building 国贸东楼 (2019), south part",
+   "height_meters": 30.0,
+   "level_count": 6,
+   "status": "storeys published, height estimated (5.0 m per storey, retail)",
+   "note": "On the site of the exhibition hall demolished in 2014; identified by position.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/479407952",
+   "name": "China World East Building 国贸东楼 (2019), north part",
+   "height_meters": 30.0,
+   "level_count": 6,
+   "status": "storeys published, height estimated (5.0 m per storey, retail)",
+   "note": "Identified by position.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/481646089",
+   "name": "Former Traders Hotel 国贸饭店, east wing (now 5L Hotel)",
+   "height_meters": 27.2,
+   "level_count": 8,
+   "status": "storeys published, height estimated (3.4 m per storey, hotel)",
+   "note": "The map said 128 m / 32 levels; no source lists such a building. Identified by position on the owner's master plan.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/481646090",
+   "name": "Former Traders Hotel 国贸饭店, west wing",
+   "height_meters": 27.2,
+   "level_count": 8,
+   "status": "storeys published, height estimated (3.4 m per storey, hotel)",
+   "note": "Identified by position on the owner's master plan.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/116939990",
+   "name": "Fortune Plaza apartment wing 财富中心公寓翼楼",
+   "height_meters": 27.0,
+   "level_count": 9,
+   "status": "storeys published, height estimated (3.0 m per storey, residential)",
+   "note": "Baidu Baike building parameters: wing building 9 floors. Height not published (below 40 m).",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571"
+   ]
+  },
+  {
+   "osm_id": "way/435302059",
+   "name": "Baishihe Building 百事和大厦",
+   "height_meters": 24.0,
+   "level_count": 6,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "郎家园甲10号. Only 6 above / 2 below, standard floor 3.2 m: a low building, below your 40 m threshold.",
+   "sources": [
+    "https://baike.baidu.com/item/%E7%99%BE%E4%BA%8B%E5%92%8C%E5%A4%A7%E5%8E%A6/23070915",
+    "https://www.baishihedasha.cn/"
+   ]
+  },
+  {
+   "osm_id": "way/371402227",
+   "name": "China World West Building 国贸西楼",
+   "height_meters": 24.0,
+   "level_count": 6,
+   "status": "storeys published, height estimated (4.0 m per storey, office)",
+   "note": "Identified by position.",
+   "sources": [
+    "01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "osm_id": "way/156297794",
+   "name": "Fortune Mall 财富购物中心",
+   "height_meters": 20.0,
+   "level_count": 4,
+   "status": "storeys published, height estimated (5.0 m per storey, retail)",
+   "note": "Mall podium, about 38,000 m2, four floors. Low building.",
+   "sources": [
+    "https://www.beijingmillennium.com/aboutus/"
+   ]
+  },
+  {
+   "osm_id": "way/295949273",
+   "name": "Gemdale Plaza mall podium 金地购物中心",
+   "height_meters": 15.0,
+   "level_count": 3,
+   "status": "storeys published, height estimated (5.0 m per storey, retail)",
+   "note": "3 storeys above ground plus B1 linked to metro Line 1. Low podium.",
+   "sources": [
+    "http://bjjindizhongxin.cn"
+   ]
+  },
+  {
+   "osm_id": "way/1144330317",
+   "name": "Landgent Center SPACE3 mall 乐成中心SPACE3",
+   "height_meters": 15.0,
+   "level_count": 3,
+   "status": "storeys published, height estimated (5.0 m per storey, retail)",
+   "note": "3-storey boutique mall podium of Landgent Center.",
+   "sources": [
+    "https://bjlechengzhongxin.cn/"
+   ]
+  }
+ ],
+ "areas": []
+}

@@ -1,0 +1,91 @@
+#usda 1.0
+(
+    defaultPrim = "Comparison"
+    doc = "Beijing South and the reference stations side by side at the same scale (metres, Z up)."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Comparison"
+{
+    def Xform "beijing_south"
+    {
+        custom string station:displayName = "Beijing South / 北京南站"
+
+        def Xform "Context" (
+            prepend references = @./context.usdc@
+        )
+        {
+        }
+
+        def Xform "Existing" (
+            prepend references = @./existing.usda@
+        )
+        {
+        }
+    }
+
+    def Xform "grand_central" (
+        prepend references = @./comparison/grand_central.usdc@
+    )
+    {
+        custom string station:displayName = "Grand Central Terminal, New York"
+        double3 xformOp:translate = (-4500, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "penn_station" (
+        prepend references = @./comparison/penn_station.usdc@
+    )
+    {
+        custom string station:displayName = "Penn Station, New York"
+        double3 xformOp:translate = (-3000, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "tokyo_station" (
+        prepend references = @./comparison/tokyo_station.usdc@
+    )
+    {
+        custom string station:displayName = "Tokyo Station / 東京駅"
+        double3 xformOp:translate = (-1500, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "kyoto_station" (
+        prepend references = @./comparison/kyoto_station.usdc@
+    )
+    {
+        custom string station:displayName = "Kyoto Station / 京都駅"
+        double3 xformOp:translate = (0, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "umeda" (
+        prepend references = @./comparison/umeda.usdc@
+    )
+    {
+        custom string station:displayName = "Osaka–Umeda / 大阪・梅田"
+        double3 xformOp:translate = (1500, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "namba" (
+        prepend references = @./comparison/namba.usdc@
+    )
+    {
+        custom string station:displayName = "Namba / 難波"
+        double3 xformOp:translate = (3000, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "nagoya" (
+        prepend references = @./comparison/nagoya.usdc@
+    )
+    {
+        custom string station:displayName = "Nagoya Station / 名古屋駅"
+        double3 xformOp:translate = (4500, 2400, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+

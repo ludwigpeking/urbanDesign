@@ -1,0 +1,16 @@
+{
+  "note": "Projects shown in the app (app.bat). To add one: create a folder with the same layout as beijing_south_station (site_config.json with study_site_key, data/, 04_sketchboard/sketch_protocol.json, 04_sketchboard/sketches/) and list it here. Optional: data/landmarks/landmarks.json (detailed models of existing buildings, shown in the 3D view) and 02_scale_comparison/scale_overlay.png.",
+  "default_project_key": "beijing_south_station",
+  "projects": [
+    {
+      "project_key": "beijing_south_station",
+      "display_name": "Beijing South Station 北京南站",
+      "directory": "beijing_south_station"
+    },
+    {
+      "project_key": "beijing_cbd_guomao",
+      "display_name": "Beijing CBD Guomao 北京CBD 国贸",
+      "directory": "beijing_cbd_guomao"
+    }
+  ]
+}

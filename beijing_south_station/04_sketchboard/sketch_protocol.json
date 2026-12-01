@@ -1,0 +1,170 @@
+{
+  "protocol_version": 1,
+  "units": "meters",
+  "coordinate_frame": "x = metres east, y = metres north of the Beijing South station centre (UTM 50N minus origin, see site_config.json). Elevations are metres above platform / street level.",
+  "geometry_kinds": {
+    "polygon": "closed outline, points listed once (no repeated last point)",
+    "polyline": "centre line with a width_meters attribute",
+    "point": "single position"
+  },
+  "element_types": [
+    {
+      "key": "site_boundary", "label": "Site boundary", "label_chinese": "用地红线", "group": "Site",
+      "geometry": "polygon", "color": "#111111", "fill_opacity": 0.0, "line_dash": [12, 6],
+      "shortcut": "0", "applies_to_all_levels": true,
+      "default_height_meters": 0.0, "counts_as_floor_area": false,
+      "description": "Redevelopment site. Its area is the base for floor-area ratio and site coverage."
+    },
+    {
+      "key": "demolish", "label": "Remove / demolish", "label_chinese": "拆除", "group": "Site",
+      "geometry": "polygon", "color": "#D62728", "fill_opacity": 0.22, "line_dash": [4, 4], "hatch": true,
+      "shortcut": "X",
+      "default_height_meters": 0.0, "counts_as_floor_area": false,
+      "description": "Everything existing on this level inside the outline is removed. Tick 'all levels' to clear the whole vertical stack."
+    },
+    {
+      "key": "track", "label": "Track", "label_chinese": "轨道", "group": "Rail",
+      "geometry": "polyline", "color": "#3B2F5C", "fill_opacity": 1.0,
+      "shortcut": "T", "default_width_meters": 3.4,
+      "default_height_meters": 0.3, "counts_as_floor_area": false,
+      "description": "Track centre line. Width is the structure gauge of one track."
+    },
+    {
+      "key": "platform", "label": "Platform", "label_chinese": "站台", "group": "Rail",
+      "geometry": "polygon", "color": "#E3B505", "fill_opacity": 0.55,
+      "shortcut": "P",
+      "default_height_meters": 1.25, "counts_as_floor_area": false,
+      "description": "Passenger platform. High-speed platforms in China are 450 m long and 1.25 m high."
+    },
+    {
+      "key": "concourse", "label": "Concourse / hall", "label_chinese": "候车厅 / 集散厅", "group": "Station",
+      "geometry": "polygon", "color": "#3A86C8", "fill_opacity": 0.40,
+      "shortcut": "C", "has_program": true, "default_program": "station",
+      "default_height_meters": null, "counts_as_floor_area": true,
+      "description": "Waiting hall, arrival hall, transfer hall. One storey; height follows the level."
+    },
+    {
+      "key": "passage", "label": "Passage", "label_chinese": "通道", "group": "Station",
+      "geometry": "polyline", "color": "#17A2B8", "fill_opacity": 0.55,
+      "shortcut": "G", "default_width_meters": 8.0, "has_program": true, "default_program": "station",
+      "default_height_meters": null, "counts_as_floor_area": true,
+      "description": "Pedestrian link: corridor, bridge, tunnel, arcade. Drawn as a centre line with a width."
+    },
+    {
+      "key": "vertical_circulation", "label": "Stairs / escalator / lift", "label_chinese": "垂直交通", "group": "Station",
+      "geometry": "point", "color": "#0B5FA5", "fill_opacity": 1.0,
+      "shortcut": "V", "applies_to_all_levels": false,
+      "default_height_meters": null, "counts_as_floor_area": false,
+      "description": "A vertical connection. Put the levels it serves in the 'connects levels' field, e.g. 'B1,G,L2'."
+    },
+    {
+      "key": "entrance", "label": "Entrance", "label_chinese": "出入口", "group": "Station",
+      "geometry": "point", "color": "#E4572E", "fill_opacity": 1.0,
+      "shortcut": "E",
+      "default_height_meters": null, "counts_as_floor_area": false,
+      "description": "Door between the public realm and the station or a building."
+    },
+    {
+      "key": "driveway", "label": "Driveway", "label_chinese": "车行道", "group": "Vehicles",
+      "geometry": "polyline", "color": "#6C757D", "fill_opacity": 0.75,
+      "shortcut": "D", "default_width_meters": 7.0,
+      "default_height_meters": 0.4, "counts_as_floor_area": false,
+      "description": "Vehicle lane or ramp centre line. Width 3.5 m per lane."
+    },
+    {
+      "key": "dropoff", "label": "Drop-off / pick-up", "label_chinese": "落客 / 接客区", "group": "Vehicles",
+      "geometry": "polygon", "color": "#F08C2E", "fill_opacity": 0.55,
+      "shortcut": "F",
+      "default_height_meters": 0.2, "counts_as_floor_area": false,
+      "description": "Kerbside zone for taxi, ride-hailing, private car or bus. Name it with the mode it serves."
+    },
+    {
+      "key": "parking", "label": "Parking", "label_chinese": "停车", "group": "Vehicles",
+      "geometry": "polygon", "color": "#8D99AE", "fill_opacity": 0.45,
+      "shortcut": "K", "has_program": true, "default_program": "parking", "has_floor_count": true,
+      "default_height_meters": null, "counts_as_floor_area": true,
+      "description": "Car, taxi-holding or bicycle parking. About 35 m² per car space including aisles."
+    },
+    {
+      "key": "building", "label": "Building", "label_chinese": "建筑", "group": "Buildings",
+      "geometry": "polygon", "color": "#4C78A8", "fill_opacity": 0.50, "color_by_program": true,
+      "shortcut": "B", "has_program": true, "default_program": "office", "has_floor_count": true,
+      "default_height_meters": null, "counts_as_floor_area": true,
+      "description": "Building mass starting on the current level. Gross floor area = footprint × floors."
+    },
+    {
+      "key": "floor_zone", "label": "Floor-plan zone", "label_chinese": "楼层功能分区", "group": "Buildings",
+      "geometry": "polygon", "color": "#E45756", "fill_opacity": 0.45, "color_by_program": true,
+      "shortcut": "Z", "has_program": true, "default_program": "retail",
+      "default_height_meters": null, "counts_as_floor_area": true,
+      "description": "One use on one floor (a shop zone, food hall, lobby …). Use it to draw floor plans level by level."
+    },
+    {
+      "key": "canopy", "label": "Roof / canopy", "label_chinese": "屋盖 / 雨棚", "group": "Buildings",
+      "geometry": "polygon", "color": "#90A4AE", "fill_opacity": 0.25,
+      "shortcut": "Y", "default_base_offset_meters": 20.0,
+      "default_height_meters": 1.0, "counts_as_floor_area": false,
+      "description": "Roof or platform canopy. 'Base offset' is its clear height above the level."
+    },
+    {
+      "key": "plaza", "label": "Plaza / pedestrian", "label_chinese": "广场 / 步行", "group": "Open space",
+      "geometry": "polygon", "color": "#C9A66B", "fill_opacity": 0.45,
+      "shortcut": "A",
+      "default_height_meters": 0.15, "counts_as_floor_area": false,
+      "description": "Paved open space for people."
+    },
+    {
+      "key": "green", "label": "Green / park", "label_chinese": "绿地", "group": "Open space",
+      "geometry": "polygon", "color": "#3D9A4B", "fill_opacity": 0.45,
+      "shortcut": "N",
+      "default_height_meters": 0.3, "counts_as_floor_area": false,
+      "description": "Planted open space, also on roofs and decks."
+    },
+    {
+      "key": "note", "label": "Note", "label_chinese": "备注", "group": "Open space",
+      "geometry": "point", "color": "#7B2CBF", "fill_opacity": 1.0,
+      "shortcut": "M",
+      "default_height_meters": null, "counts_as_floor_area": false,
+      "description": "A text remark pinned to a place — design intent, a question, an instruction for the model builder."
+    }
+  ],
+  "programs": [
+    {"key": "station", "label": "Station (halls, ticketing, waiting)", "label_chinese": "站房", "color": "#3A86C8", "default_floor_height_meters": 9.0},
+    {"key": "office", "label": "Office", "label_chinese": "办公", "color": "#4C78A8", "default_floor_height_meters": 4.2},
+    {"key": "hotel", "label": "Hotel", "label_chinese": "酒店", "color": "#9D6BB3", "default_floor_height_meters": 3.6},
+    {"key": "department_store", "label": "Department store", "label_chinese": "百货", "color": "#D1478F", "default_floor_height_meters": 5.5},
+    {"key": "retail", "label": "Retail", "label_chinese": "零售", "color": "#E45756", "default_floor_height_meters": 5.0},
+    {"key": "catering", "label": "Catering / food", "label_chinese": "餐饮", "color": "#F58518", "default_floor_height_meters": 5.0},
+    {"key": "residential", "label": "Residential", "label_chinese": "居住", "color": "#E0C030", "default_floor_height_meters": 3.0},
+    {"key": "culture", "label": "Culture / public", "label_chinese": "文化 / 公共", "color": "#2A9D8F", "default_floor_height_meters": 6.0},
+    {"key": "parking", "label": "Parking", "label_chinese": "停车", "color": "#8D99AE", "default_floor_height_meters": 3.6},
+    {"key": "service", "label": "Service / back of house", "label_chinese": "设备 / 后勤", "color": "#7F7F7F", "default_floor_height_meters": 5.0}
+  ],
+  "default_levels": [
+    {"key": "B3", "label": "B3 · Metro Line 14", "elevation_meters": -25.0, "floor_height_meters": 6.0},
+    {"key": "B2", "label": "B2 · Metro Line 4", "elevation_meters": -18.0, "floor_height_meters": 6.0},
+    {"key": "B1", "label": "B1 · Transfer hall / arrivals / parking", "elevation_meters": -11.5, "floor_height_meters": 3.7},
+    {"key": "M", "label": "M · Car-park mezzanine", "elevation_meters": -7.8, "floor_height_meters": 6.0},
+    {"key": "G", "label": "G · Platforms / street", "elevation_meters": 0.0, "floor_height_meters": 9.0},
+    {"key": "L2", "label": "L2 · Elevated departure hall", "elevation_meters": 9.0, "floor_height_meters": 9.0},
+    {"key": "L3", "label": "L3 · Mezzanine", "elevation_meters": 18.0, "floor_height_meters": 6.0}
+  ],
+  "element_fields": {
+    "id": "unique string",
+    "element_type": "one of element_types[].key",
+    "level_key": "one of levels[].key — the level the element stands on",
+    "applies_to_all_levels": "true for site_boundary; optional for demolish",
+    "name": "free text label",
+    "program": "one of programs[].key (only for types with has_program)",
+    "floor_count": "number of storeys (only for types with has_floor_count)",
+    "floor_height_meters": "storey height; default comes from the program or the level",
+    "height_meters": "explicit total height, overrides floor_count × floor_height_meters",
+    "base_offset_meters": "vertical offset above the level elevation (e.g. a tower starting on a podium roof)",
+    "width_meters": "polyline width",
+    "connects_levels": "comma separated level keys (vertical_circulation)",
+    "note": "free text",
+    "status": "existing | new (new by default; the survey sketch uses existing)",
+    "source": "where the geometry comes from (OpenStreetMap id, approximation, hand sketch)",
+    "points": "[[x, y], …]"
+  }
+}

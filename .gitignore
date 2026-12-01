@@ -1,0 +1,37 @@
+# Local settings, caches, logs
+.claude/
+__pycache__/
+*.pyc
+*.log
+blender_bridge/command_*
+*.blend1
+
+# Aerial photos: fetched from a map service, not ours to republish. Rebuild with the fetch scripts.
+*aerial*.jpg
+*aerial*.jpeg
+*aerial*.png
+*aerial*.tif
+*aerial*.jgw
+**/data/aerial/
+
+# Raw downloads that the scripts fetch again
+**/data/osm_raw/
+**/data/wrong_centre/
+
+# City-wide map products, too large for the repository (rebuild with scripts/)
+maps/*.blend
+maps/*.dxf
+maps/*.glb
+maps/*.npy
+maps/*overlay_full_res.png
+
+# Video work: recordings, voice tracks, frames, third-party reference images
+beijing_south_station/06_video/**/*.mp4
+beijing_south_station/06_video/**/*.wav
+beijing_south_station/06_video/**/*.mp3
+beijing_south_station/06_video/**/*.jpg
+beijing_south_station/06_video/**/*.png
+beijing_south_station/06_video/**/*.npz
+beijing_south_station/06_video/**/reference_images/
+beijing_south_station/06_video/**/pieces/
+*.ttf

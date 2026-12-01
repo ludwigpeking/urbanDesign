@@ -1,0 +1,457 @@
+{
+  "schema_notes": "SI units (metres, square metres). null = figure not found in a citable source during research (2026-11). Coordinates are WGS84 decimal degrees. 'platform_count' counts physical platforms (islands/sides), not platform faces, unless the notes say otherwise.",
+  "stations": [
+    {
+      "station_key": "beijing_south",
+      "name_english": "Beijing South Railway Station",
+      "name_local": "北京南站",
+      "city": "Beijing",
+      "opened_year": 1897,
+      "last_major_rebuild_year": 2008,
+      "center_latitude": 39.8637,
+      "center_longitude": 116.3728,
+      "platform_count": 13,
+      "track_count": 24,
+      "rail_line_count": 3,
+      "metro_line_count": 2,
+      "daily_passengers": 300000,
+      "daily_passengers_year": 2025,
+      "daily_passengers_definition": "national rail only, arrivals + departures, rounded ('nearly 300,000 passengers a day' quoted in 2025 Beijing key-station-area improvement report); departures only: 123,000/day average in 2017, about 167,000/day in summer 2026, forecast peak day about 274,000 departures (1 Oct 2026)",
+      "station_building_floor_area_square_meters": 309400,
+      "site_area_square_meters": 499200,
+      "station_building_footprint_length_meters": 500,
+      "station_building_footprint_width_meters": 350,
+      "floors_above_ground": 2,
+      "floors_below_ground": 3,
+      "integrated_development": [],
+      "urban_integration_notes": "A free-standing oval set about 42 degrees off the Beijing grid between the South 2nd and South 3rd Ring Roads, roughly 7.5 km south of the city centre. Cars arrive on a one-way elevated ring viaduct (about 2.8 km of inner and outer loops) fed by ramps from the ring roads, Majiapu East Road and Kaiyang Road; arrivals, taxis, ride-hailing and car parks are in the B1 transfer hall, with Metro Line 4 (B2) and Line 14 (B3) below. There is no over-station or attached commercial development; the north and south plazas are mainly bus, taxi and drop-off space, and the station is separated from surrounding housing by its own ramps, the rail approaches and the ring roads.",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/北京南站",
+        "https://en.wikipedia.org/wiki/Beijing_South_railway_station",
+        "https://zdzqgw.beijing.gov.cn/zqfw/bjnzdq/bjnzzqjs/202008/t20200821_1988377.html",
+        "https://www.12306.cn/mormhweb/zcfc/bj/201001/t20100123_1653.html",
+        "https://www.worldconstructionnetwork.com/projects/beijing-station",
+        "https://m.gmw.cn/2025-04/29/content_1304025697.htm",
+        "https://m.21jingji.com/article/20181201/c0d52f0d2bd84108f075c3f49eac9394.html",
+        "https://m.gmw.cn/2026-07/26/content_1304538322.htm",
+        "https://cbgc.scol.com.cn/news/7993731",
+        "https://nominatim.openstreetmap.org/"
+      ],
+      "notes": "Published sizes conflict. Floor area: 309,400 m2 total (zh.wikipedia; it itemises 252,000 m2 main building and 71,000 m2 canopy projection, which do not add up to the total), 320,000 m2 (en.wikipedia), 226,000 m2 'main building' (12306 operator page), 144,190 m2 (World Construction Network, probably excluding basement levels). Site area: 49.92 ha (zh.wikipedia) versus 32 ha (en.wikipedia) versus 94 ha (World Construction Network). Footprint 500 x 350 m is the above-ground oval including canopies (Beijing key station area management committee); the underground part is 397.1 x 332.6 m; zh.wikipedia gives 350 x 195 m for the elevated-level oval. Highest point 40.0 m, eaves 20.0 m. Tracks: conventional yard 3 platforms / 5 tracks, Beijing-Shanghai HSR yard 6 / 12, Beijing-Tianjin intercity yard 4 / 7. opened_year is the original Majiapu station; the present building opened 1 August 2008. Coordinates from the OpenStreetMap building centroid, which matches zh.wikipedia (39.8636, 116.3728); en.wikipedia gives 39.8658, 116.3764. Chinese web maps use the GCJ-02 offset datum."
+    },
+    {
+      "station_key": "grand_central",
+      "name_english": "Grand Central Terminal",
+      "name_local": "Grand Central Terminal",
+      "city": "New York",
+      "opened_year": 1913,
+      "last_major_rebuild_year": 2023,
+      "center_latitude": 40.7527,
+      "center_longitude": -73.9772,
+      "platform_count": 44,
+      "track_count": 67,
+      "rail_line_count": 3,
+      "metro_line_count": 5,
+      "daily_passengers": 750000,
+      "daily_passengers_year": 2013,
+      "daily_passengers_definition": "everyone passing through the terminal per day (Metro-North passengers, subway transfers, shoppers, diners and visitors), the widely quoted '750,000 people a day' (NPR centennial report 2013, the terminal's own website, repeated in an MTA retail press release); NOT rail passengers only. Rail only: about 67 million Metro-North passengers per year (fiscal 2018, excludes subway and LIRR), roughly 184,000 per day (derived, not published).",
+      "station_building_floor_area_square_meters": null,
+      "site_area_square_meters": 194000,
+      "station_building_footprint_length_meters": null,
+      "station_building_footprint_width_meters": null,
+      "floors_above_ground": null,
+      "floors_below_ground": 2,
+      "integrated_development": [
+        {
+          "name": "MetLife Building (200 Park Avenue, former Pan Am Building)",
+          "use_mix": "office, retail; built over the two track levels directly north of the terminal, lobby passage to the Main Concourse",
+          "gross_floor_area_square_meters": 263985,
+          "height_meters": 246.3,
+          "completed_year": 1963
+        },
+        {
+          "name": "One Vanderbilt",
+          "use_mix": "office, retail, restaurant, observation deck, transit hall with underground link to the terminal and subway",
+          "gross_floor_area_square_meters": 162600,
+          "height_meters": 427,
+          "completed_year": 2020
+        },
+        {
+          "name": "Grand Central Madison (Long Island Rail Road deep-level terminal under the Metro-North tracks)",
+          "use_mix": "rail concourse and platforms, retail",
+          "gross_floor_area_square_meters": null,
+          "height_meters": null,
+          "completed_year": 2023
+        }
+      ],
+      "urban_integration_notes": "The terminal sits directly on the Midtown street grid at 42nd Street; all 44 platforms and the 48-acre (19 ha) yard are below ground on two levels, and Park Avenue plus the cross streets from 43rd to 59th Street run on viaducts over the tracks, so the yard is completely built over ('Terminal City'). Pedestrian passages (Graybar, Lexington, 45th Street, and the roughly 300 m and 370 m Grand Central North tunnels with exits up to 48th Street) lead straight into neighbouring office buildings and the subway. The Park Avenue Viaduct carries road traffic around the building rather than to a forecourt.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grand_Central_Terminal",
+    "https://www.npr.org/2013/02/01/170692025/grand-central-a-cathedral-for-commuters-celebrates-100",
+    "https://www.mta.info/press-release/mta-retail-continues-strong-comeback-new-restaurant-openings-grand-central-terminal",
+        "https://en.wikipedia.org/wiki/MetLife_Building",
+        "https://en.wikipedia.org/wiki/One_Vanderbilt",
+        "https://nominatim.openstreetmap.org/"
+      ],
+      "notes": "44 platforms (43 island, 1 side) and 67 tracks in total, of which 41 are in regular passenger use (28 upper level, 13 lower level). Site area is the 48-acre (19 ha) underground terminal and yard. Main Concourse floor is 3,300 m2. Head-house overall length, width, height and gross floor area were NOT found in the sources read: left null. rail_line_count = Metro-North Hudson, Harlem, New Haven lines (LIRR via Grand Central Madison not counted); metro_line_count = subway services 4, 5, 6, 7, S. One Vanderbilt height is to spire tip (roof 397 m). last_major_rebuild_year is the opening of Grand Central Madison; the main restoration of the historic terminal was in the late 1990s."
+    },
+    {
+      "station_key": "penn_station",
+      "name_english": "Pennsylvania Station (New York Penn Station)",
+      "name_local": "Pennsylvania Station",
+      "city": "New York",
+      "opened_year": 1910,
+      "last_major_rebuild_year": 2021,
+      "center_latitude": 40.7506,
+      "center_longitude": -73.9939,
+      "platform_count": 11,
+      "track_count": 21,
+      "rail_line_count": 3,
+      "metro_line_count": 6,
+      "daily_passengers": 600000,
+      "daily_passengers_year": 2019,
+      "daily_passengers_definition": "all rail operators (Amtrak, LIRR, NJ Transit), passengers per weekday, 'more than 600,000' (Wikipedia lead); 650,000 quoted for 2015",
+      "station_building_floor_area_square_meters": null,
+      "site_area_square_meters": null,
+      "station_building_footprint_length_meters": null,
+      "station_building_footprint_width_meters": null,
+      "floors_above_ground": 0,
+      "floors_below_ground": 3,
+      "integrated_development": [
+        {
+          "name": "Moynihan Train Hall (in the James A. Farley Building, west of Eighth Avenue)",
+          "use_mix": "rail concourse for Amtrak and LIRR, retail, office in the rest of the building",
+          "gross_floor_area_square_meters": 23700,
+          "height_meters": null,
+          "completed_year": 2021
+        },
+        {
+          "name": "Madison Square Garden (4 Pennsylvania Plaza)",
+          "use_mix": "arena (about 20,000 seats) built directly on top of the station",
+          "gross_floor_area_square_meters": 76000,
+          "height_meters": null,
+          "completed_year": 1968
+        },
+        {
+          "name": "PENN 1 (One Penn Plaza)",
+          "use_mix": "office, retail; underground passage to the LIRR concourse",
+          "gross_floor_area_square_meters": 240296,
+          "height_meters": 229,
+          "completed_year": 1972
+        },
+        {
+          "name": "PENN 2 (Two Penn Plaza)",
+          "use_mix": "office, retail; stands directly above the station on Seventh Avenue",
+          "gross_floor_area_square_meters": 150400,
+          "height_meters": 138,
+          "completed_year": 1968
+        }
+      ],
+      "urban_integration_notes": "Since the 1963-1968 demolition of the original head house the station is entirely underground (two concourse levels and a platform level) beneath Madison Square Garden and PENN 2, in the block between Seventh and Eighth Avenues and 31st and 33rd Streets; Moynihan Train Hall extends it to Ninth Avenue. It is entered by stairs and escalators from the sidewalks (separate entrances on 31st, 32nd, 33rd and 34th Streets) and from two subway stations, with no forecourt or drop-off loop. It lies in the Midtown core, a few minutes' walk from Herald Square and Hudson Yards.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pennsylvania_Station_(New_York_City)",
+        "https://en.wikipedia.org/wiki/Moynihan_Train_Hall",
+        "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+        "https://en.wikipedia.org/wiki/Penn_1",
+        "https://www.vno.com/office/property/penn-2/3311675/landing",
+        "https://www.skyscrapercenter.com/building/penn-2/49362"
+      ],
+      "notes": "Station floor area, site area and overall dimensions were NOT found: left null. Moynihan figure is the 255,000 sq ft given in the Wikipedia infobox (the main hall itself is 2,900 m2). Madison Square Garden 76,000 m2 (820,000 sq ft) is from the Wikipedia infobox and its label is ambiguous (unverified as gross floor area). PENN 2: about 1,619,000 sq ft per owner Vornado, converted to m2; 138 m is height to the highest occupied floor (CTBUH); built 1968, re-clad and enlarged 2024. PENN 1 has 57 floors. metro_line_count = subway services 1, 2, 3 and A, C, E at two separate stations. rail_line_count counts the three operators, not individual lines. Annual: Amtrak 13.04 million (fiscal 2025)."
+    },
+    {
+      "station_key": "tokyo_station",
+      "name_english": "Tokyo Station",
+      "name_local": "東京駅",
+      "city": "Tokyo",
+      "opened_year": 1914,
+      "last_major_rebuild_year": 2012,
+      "center_latitude": 35.6811,
+      "center_longitude": 139.7667,
+      "platform_count": 14,
+      "track_count": 28,
+      "rail_line_count": 16,
+      "metro_line_count": 1,
+      "daily_passengers": 434564,
+      "daily_passengers_year": 2024,
+      "daily_passengers_definition": "boardings only, JR East (fiscal 2024, includes 70,323 Shinkansen boardings); additionally JR Central 97,122 boardings (fiscal 2024) and Tokyo Metro 209,216 entries + exits (fiscal 2025); whole station about 1.26 million entries + exits per day",
+      "station_building_floor_area_square_meters": 42972,
+      "site_area_square_meters": null,
+      "station_building_footprint_length_meters": 335,
+      "station_building_footprint_width_meters": 20,
+      "floors_above_ground": 3,
+      "floors_below_ground": 2,
+      "integrated_development": [
+        {
+          "name": "Marunouchi Station Building (restored 1914 brick building) with Tokyo Station Hotel and Tokyo Station Gallery",
+          "use_mix": "station, hotel, gallery",
+          "gross_floor_area_square_meters": 42972,
+          "height_meters": null,
+          "completed_year": 2012
+        },
+        {
+          "name": "GranTokyo North Tower",
+          "use_mix": "office, department store (Daimaru), parking",
+          "gross_floor_area_square_meters": 212158,
+          "height_meters": 204.9,
+          "completed_year": 2007
+        },
+        {
+          "name": "GranTokyo South Tower",
+          "use_mix": "office, retail, station facilities, parking",
+          "gross_floor_area_square_meters": 140168,
+          "height_meters": 204.9,
+          "completed_year": 2007
+        },
+        {
+          "name": "GranRoof (240 m pedestrian deck and membrane roof linking the two towers on the Yaesu side)",
+          "use_mix": "pedestrian deck, retail",
+          "gross_floor_area_square_meters": null,
+          "height_meters": null,
+          "completed_year": 2013
+        }
+      ],
+      "urban_integration_notes": "The station lies in the middle of the central business district between Marunouchi (west, facing the Imperial Palace) and Yaesu/Nihonbashi (east), with the tracks on viaduct and deep underground so that free passages and underground concourses cross beneath them. The Marunouchi side keeps the 335 m brick station building and a plaza; the Yaesu side was rebuilt as the twin GranTokyo towers joined by the GranRoof deck. Underground malls and passages (Yaesu underground mall, Gyoko-dori underground passage, Tokyo Station First Avenue) connect on foot to Otemachi and towards Ginza without going outside; the surplus air rights of the low station building were transferred to the surrounding towers.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/東京駅",
+        "https://en.wikipedia.org/wiki/Tokyo_Station",
+        "https://ja.wikipedia.org/wiki/グラントウキョウ",
+        "https://www.kenchikushikai.or.jp/data/rengokai-sho/2014/tokubetsusho.pdf",
+        "https://www.nippon.com/ja/views/b01601/"
+      ],
+      "notes": "Platform count is the sum of JR platforms in ja.wikipedia: conventional elevated 5 platforms / 10 tracks, Sobu underground 2 / 4, Keiyo underground 2 / 4, Shinkansen 5 / 10 (JR East 2 / 4, JR Central 3 / 6) = 14 platforms, 28 tracks; Tokyo Metro Marunouchi Line adds 1 platform / 2 tracks. en.wikipedia infobox says 15 island platforms. Floor area and footprint are for the restored Marunouchi building only (42,971.53 m2, 335 m x 20 m, per the Japan Federation of Architects and Building Engineers award document); that document lists 4 storeys above ground (partly 5) and 2 below, while other sources describe it as restored to 3 storeys; 3 is used here. Gross floor area of the whole station complex and site area were NOT found (ja.wikipedia lists an unexplained 'area about 46,800 m2'). Tokyo Station Hotel room count not confirmed. Sobu platforms are 5 levels and Keiyo platforms 4 levels below ground."
+    },
+    {
+      "station_key": "kyoto_station",
+      "name_english": "Kyoto Station",
+      "name_local": "京都駅",
+      "city": "Kyoto",
+      "opened_year": 1877,
+      "last_major_rebuild_year": 1997,
+      "center_latitude": 34.9855,
+      "center_longitude": 135.7578,
+      "platform_count": 16,
+      "track_count": 24,
+      "rail_line_count": null,
+      "metro_line_count": 1,
+      "daily_passengers": 344080,
+      "daily_passengers_year": 2024,
+      "daily_passengers_definition": "boardings only, JR West (fiscal 2024); additionally JR Central 89,721 boardings, Kintetsu 75,771 and Kyoto subway 137,042 per day (2025, Kintetsu and subway probably entries + exits); station overview quotes about 600,000 entries + exits per day in total",
+      "station_building_floor_area_square_meters": 238000,
+      "site_area_square_meters": 38000,
+      "station_building_footprint_length_meters": 470,
+      "station_building_footprint_width_meters": 80,
+      "floors_above_ground": 16,
+      "floors_below_ground": 3,
+      "integrated_development": [
+        {
+          "name": "Kyoto Station Building (architect Hiroshi Hara) containing JR Kyoto Isetan, Hotel Granvia Kyoto, Kyoto Theatre, The Cube shopping mall",
+          "use_mix": "station, department store, hotel (about 70,000 m2), theatre, retail, parking, public atrium and grand stair",
+          "gross_floor_area_square_meters": 238000,
+          "height_meters": 60,
+          "completed_year": 1997
+        },
+        {
+          "name": "Porta underground shopping mall (under the Karasuma-side bus terminal plaza)",
+          "use_mix": "underground retail, direct link to subway gates",
+          "gross_floor_area_square_meters": null,
+          "height_meters": null,
+          "completed_year": 1981
+        }
+      ],
+      "urban_integration_notes": "A single 470 m long, 60 m high slab on the north (Karasuma) side of the tracks contains the concourse, department store, hotel and theatre around a public atrium 147 m long, 29 m deep and 50 m high, with a 171-step grand stair (35 m rise) and a 185 m skywalk 45 m above ground. The station is at the southern edge of the city near Hachijo-dori, away from the traditional centre around Shijo, and the city bus terminal and Porta underground mall sit in the north plaza. The building is criticised as a 60 m wall that blocks the north-south continuity of the city and for its mirror-glass appearance in the historic townscape.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/京都駅",
+        "https://ja.wikipedia.org/wiki/京都駅ビル",
+        "https://en.wikipedia.org/wiki/Kyoto_Station",
+        "https://www.kenken.go.jp/shouco2/past/pdf/summary/26-2/26-2-4.pdf"
+      ],
+      "notes": "Platforms: JR conventional 9 platforms / 14 tracks, Tokaido Shinkansen 2 / 4, Kintetsu 4 / 4, subway Karasuma Line 1 / 2 = 16 platforms, 24 tracks. Floor area 238,000 m2, site 38,000 m2, building footprint 32,400 m2, 470 m x 80 m, 60 m high from ja.wikipedia 京都駅ビル; en.wikipedia gives 70 m high and a government energy-retrofit document gives 235,942 m2. The 38,000 m2 site is the station building plot, not the whole rail precinct (not found). rail_line_count not established."
+    },
+    {
+      "station_key": "umeda",
+      "name_english": "JR Osaka Station (Osaka Station City) and the Umeda terminal cluster",
+      "name_local": "大阪駅・梅田",
+      "city": "Osaka",
+      "opened_year": 1874,
+      "last_major_rebuild_year": 2011,
+      "center_latitude": 34.7019,
+      "center_longitude": 135.4950,
+      "platform_count": 8,
+      "track_count": 15,
+      "rail_line_count": null,
+      "metro_line_count": 3,
+      "daily_passengers": 385501,
+      "daily_passengers_year": 2025,
+      "daily_passengers_definition": "boardings only, JR West Osaka Station (fiscal 2025 as stated in ja.wikipedia); Umeda cluster total (JR Osaka, JR Kitashinchi, Hankyu, Hanshin, three Osaka Metro stations) about 2.5 million users per day per Osaka City's Umeda basic plan (older figure); a fiscal-2023 total of 2,185,147 per day was seen in a search summary only (unverified)",
+      "station_building_floor_area_square_meters": 862000,
+      "site_area_square_meters": null,
+      "station_building_footprint_length_meters": 180,
+      "station_building_footprint_width_meters": 100,
+      "floors_above_ground": 29,
+      "floors_below_ground": 4,
+      "integrated_development": [
+        {
+          "name": "Osaka Station City - North Gate Building (LUCUA, LUCUA 1100, offices, cinema)",
+          "use_mix": "station facilities, shopping centre, office, cinema",
+          "gross_floor_area_square_meters": 210000,
+          "height_meters": 150,
+          "completed_year": 2011
+        },
+        {
+          "name": "Osaka Station City - South Gate Building (Daimaru Umeda, Hotel Granvia Osaka; former Acty Osaka 1983, extended 2011)",
+          "use_mix": "station facilities, department store, hotel, clinics",
+          "gross_floor_area_square_meters": 171000,
+          "height_meters": 122.3,
+          "completed_year": 2011
+        },
+        {
+          "name": "Grand Front Osaka Tower A (South Building)",
+          "use_mix": "office, retail",
+          "gross_floor_area_square_meters": 187846,
+          "height_meters": 179.5,
+          "completed_year": 2013
+        },
+        {
+          "name": "Grand Front Osaka Towers B and C (North Building, incl. Knowledge Capital and InterContinental hotel)",
+          "use_mix": "office, retail, hotel, convention, showrooms",
+          "gross_floor_area_square_meters": 295100,
+          "height_meters": 175,
+          "completed_year": 2013
+        },
+        {
+          "name": "JP Tower Osaka and Inogate Osaka (west side of the station)",
+          "use_mix": "office, retail, hotel, theatre",
+          "gross_floor_area_square_meters": null,
+          "height_meters": null,
+          "completed_year": 2024
+        }
+      ],
+      "urban_integration_notes": "JR Osaka Station is an elevated through station bridged by a two-level deck and concourse under a 180 m x 100 m roof (50 m high) that joins the North Gate and South Gate buildings; the 3,000 m2 Toki-no-Hiroba plaza sits above the platforms. It is the hub of the Umeda cluster: Hankyu and Hanshin Osaka-Umeda, the Osaka Metro Umeda, Nishi-Umeda and Higashi-Umeda stations and JR Kitashinchi are all reached on foot through underground malls and passages, and a pedestrian deck and a 10,000 m2 station plaza connect north to Grand Front Osaka on the former freight yard. Umeda is itself Osaka's northern city centre.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/大阪駅",
+        "https://ja.wikipedia.org/wiki/大阪ステーションシティ",
+        "https://ja.wikipedia.org/wiki/ノースゲートビルディング",
+        "https://ja.wikipedia.org/wiki/サウスゲートビルディング",
+        "https://ja.wikipedia.org/wiki/グランフロント大阪",
+        "https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000178/178842/umeda_kihon1.pdf"
+      ],
+      "notes": "Platforms: elevated 6 platforms / 11 tracks plus the Umekita underground platforms 2 / 4 opened 2023. station_building_floor_area is the total quoted for the whole Osaka Station City complex (about 862,000 m2 including the 2024 west-side buildings; the same article also says 'about 820,000 m2', so treat as approximate); commercial area about 120,000 m2. Footprint length and width given here are the dimensions of the great roof over the platforms, NOT the whole complex (not found). Floors are those of the North Gate Building (29 above, 3 below) and South Gate Building (27 above, 4 below). North Gate Building has a 150 m west tower and a 78 m east block. South Gate Building: 171,000 m2 in the infobox, 138,537 m2 in the article text. Grand Front Towers B and C share one 295,100 m2 figure (B 175 m, C 154 m); a fourth residential tower is 174.2 m. Station site area not found. metro_line_count = Midosuji, Yotsubashi, Tanimachi lines; private railways Hankyu and Hanshin are additional."
+    },
+    {
+      "station_key": "namba",
+      "name_english": "Nankai Namba Station and the Namba terminal cluster",
+      "name_local": "難波駅（南海）・なんば",
+      "city": "Osaka",
+      "opened_year": 1885,
+      "last_major_rebuild_year": 1980,
+      "center_latitude": 34.6634,
+      "center_longitude": 135.5019,
+      "platform_count": 9,
+      "track_count": 8,
+      "rail_line_count": 2,
+      "metro_line_count": 3,
+      "daily_passengers": 231085,
+      "daily_passengers_year": 2025,
+      "daily_passengers_definition": "entries + exits, Nankai Namba only (fiscal 2025, busiest of Nankai's 105 stations); Namba cluster total (Nankai, Osaka Metro, Kintetsu, Hanshin, JR Namba) of 794,305 per day for fiscal 2023 was seen in a search summary only (unverified)",
+      "station_building_floor_area_square_meters": 54000,
+      "site_area_square_meters": null,
+      "station_building_footprint_length_meters": null,
+      "station_building_footprint_width_meters": null,
+      "floors_above_ground": 7,
+      "floors_below_ground": 2,
+      "integrated_development": [
+        {
+          "name": "Nankai Building (terminal building, Takashimaya Osaka department store)",
+          "use_mix": "station, department store, retail, restaurants, multipurpose hall",
+          "gross_floor_area_square_meters": 54000,
+          "height_meters": 31,
+          "completed_year": 1932
+        },
+        {
+          "name": "Nankai South Tower / Swissotel Nankai Osaka (directly above the station)",
+          "use_mix": "hotel (546 rooms and 28 suites), express bus terminal",
+          "gross_floor_area_square_meters": null,
+          "height_meters": 147,
+          "completed_year": 1990
+        },
+        {
+          "name": "Namba Parks (on the former Osaka Stadium site, Parks Tower plus terraced roof garden)",
+          "use_mix": "shopping centre (51,800 m2 commercial area), office tower, 11,500 m2 rooftop park, cinema",
+          "gross_floor_area_square_meters": null,
+          "height_meters": 149.65,
+          "completed_year": 2007
+        },
+        {
+          "name": "Namba Skyo (rebuilt Nankai Kaikan building)",
+          "use_mix": "office, retail, multipurpose hall, medical",
+          "gross_floor_area_square_meters": 84125,
+          "height_meters": 150,
+          "completed_year": 2018
+        },
+        {
+          "name": "Namba City (shopping centre under the elevated platforms)",
+          "use_mix": "retail",
+          "gross_floor_area_square_meters": null,
+          "height_meters": null,
+          "completed_year": null
+        }
+      ],
+      "urban_integration_notes": "A stub terminal with the platforms on the third floor: the 1932 Nankai Building with Takashimaya forms the street front facing Midosuji at the north end, and the space under and beside the elevated tracks is filled with Namba City, the hotel tower, Namba Skyo and Namba Parks stepping south along the viaduct. The Osaka Metro Namba station (Midosuji, Yotsubashi, Sennichimae lines) and Kintetsu/Hanshin Osaka-Namba are reached through the Namba Walk underground mall, while JR Namba is a 12 to 15 minute walk. The station is inside Minami, Osaka's southern downtown entertainment and shopping district.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/難波駅_(南海)",
+        "https://ja.wikipedia.org/wiki/南海ビルディング",
+        "https://en.wikipedia.org/wiki/Swissôtel_Nankai_Osaka",
+        "https://ja.wikipedia.org/wiki/なんばパークス",
+        "https://ja.wikipedia.org/wiki/なんばスカイオ"
+      ],
+      "notes": "ja.wikipedia describes the layout as '9面8線' (9 platform strips serving 8 dead-end tracks, platform numbers 0 to 9) on the third floor. last_major_rebuild_year 1980 (completion of the Namba station remodelling and Namba City) is from general knowledge and is (unverified); the sources read give only 1932 for the Nankai Building and 1937-1938 for the elevated platforms. Nankai Building floor area: about 40,707 m2 at completion, about 54,000 m2 for the old-building part today; floors 7 above, 2 below, about 31 m high. Gross floor areas of Namba Parks (site 33,000 m2; phase 1 opened 2003, phase 2 2007), Swissotel Nankai (36 floors) and Namba City were NOT found: null. Namba Skyo site area 34,252 m2 is the shared station plot. Station footprint dimensions and site area not found. rail_line_count = Nankai Main Line and Koya Line."
+    },
+    {
+      "station_key": "nagoya",
+      "name_english": "Nagoya Station (JR Central Towers)",
+      "name_local": "名古屋駅",
+      "city": "Nagoya",
+      "opened_year": 1886,
+      "last_major_rebuild_year": 1999,
+      "center_latitude": 35.1707,
+      "center_longitude": 136.8816,
+      "platform_count": 8,
+      "track_count": 16,
+      "rail_line_count": null,
+      "metro_line_count": 2,
+      "daily_passengers": 208433,
+      "daily_passengers_year": 2024,
+      "daily_passengers_definition": "boardings only, JR Central (fiscal 2024); additionally Nagoya subway 185,783 and Aonami Line 18,711 boardings per day; adjacent Meitetsu Nagoya and Kintetsu Nagoya stations not included",
+      "station_building_floor_area_square_meters": 416565,
+      "site_area_square_meters": 82191,
+      "station_building_footprint_length_meters": null,
+      "station_building_footprint_width_meters": null,
+      "floors_above_ground": 53,
+      "floors_below_ground": 4,
+      "integrated_development": [
+        {
+          "name": "JR Central Towers (office tower 245.1 m / 51 floors, hotel tower 226.0 m / 53 floors, on a common podium that is the station building)",
+          "use_mix": "station facilities, department store (JR Nagoya Takashimaya), hotel (Nagoya Marriott Associa), office, restaurants, parking",
+          "gross_floor_area_square_meters": 416565,
+          "height_meters": 245.1,
+          "completed_year": 1999
+        },
+        {
+          "name": "JR Gate Tower",
+          "use_mix": "office, retail, hotel, bus terminal, parking, station facilities",
+          "gross_floor_area_square_meters": 265576,
+          "height_meters": 220,
+          "completed_year": 2017
+        }
+      ],
+      "urban_integration_notes": "The station building itself is the JR Central Towers podium and twin towers standing directly on the east (Sakura-dori) side of the tracks, extended north by JR Gate Tower with its integrated bus terminal. A dense web of underground malls (Unimall, Sun Road, Meichika, Gate Walk, Esca on the west side, and others) links JR to the Meitetsu and Kintetsu Nagoya stations and the Higashiyama and Sakura-dori subway lines. The station district (Meieki) is a second centre west of the traditional Sakae downtown, reached by subway.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/名古屋駅",
+        "https://ja.wikipedia.org/wiki/JRセントラルタワーズ",
+        "https://ja.wikipedia.org/wiki/JRゲートタワー",
+        "https://nominatim.openstreetmap.org/"
+      ],
+      "notes": "JR platforms: Shinkansen 2 platforms / 4 tracks, conventional 6 / 12 = 8 / 16; Aonami Line adds 1 / 2 and the two subway lines 2 / 4. station_building_floor_area and floor counts are those of JR Central Towers (building footprint 18,220 m2, site 82,191 m2, which is the tower/station plot as registered and not necessarily the full yard). JR Gate Tower: 265,575.95 m2, site 11,695 m2, 46 floors above and 6 below. JP Tower Nagoya figures and the distance to Sakae were NOT found in the sources read. Podium length and width not found. rail_line_count not established."
+    }
+  ]
+}

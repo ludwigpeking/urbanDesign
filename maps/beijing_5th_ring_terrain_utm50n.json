@@ -1,0 +1,17 @@
+{
+  "coordinate_note": "local frame = UTM 50N meters minus origin; row 0 of the heightfield is the southern grid row",
+  "local_origin_easting": 446351,
+  "local_origin_northing": 4415737,
+  "grid_west_local": -16336.689000000013,
+  "grid_south_local": -16401.382000000216,
+  "grid_spacing_meters": 30.0,
+  "column_count": 1089,
+  "row_count": 1093,
+  "aerial_extent_local": {
+    "west": -16336.689000000013,
+    "east": 16297.793999999994,
+    "south": -16401.382000000216,
+    "north": 16338.382000000216
+  },
+  "elevation_source": "AWS elevation-tiles-prod terrarium z12 (Mapzen/SRTM)"
+}

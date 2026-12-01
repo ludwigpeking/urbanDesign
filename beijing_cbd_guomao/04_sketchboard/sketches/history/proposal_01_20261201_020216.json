@@ -1,0 +1,59 @@
+{
+ "protocol_version": 1,
+ "sketch_name": "proposal_01",
+ "sketch_role": "proposal",
+ "description": "",
+ "site_key": "beijing_cbd",
+ "coordinate_frame": "x = metres east, y = metres north of the Guomao interchange (UTM 50N minus origin, see site_config.json). Elevations are metres above street level.",
+ "levels": [
+  {
+   "key": "B2",
+   "label": "B2 · Metro platforms / basement",
+   "elevation_meters": -14,
+   "floor_height_meters": 7
+  },
+  {
+   "key": "B1",
+   "label": "B1 · Underground concourse",
+   "elevation_meters": -7,
+   "floor_height_meters": 7
+  },
+  {
+   "key": "G",
+   "label": "G · Street",
+   "elevation_meters": 0,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "L2",
+   "label": "L2 · Podium / skywalk",
+   "elevation_meters": 6,
+   "floor_height_meters": 6
+  }
+ ],
+ "elements": [],
+ "layer_settings": {
+  "visibility": {
+   "aerial": true,
+   "sketch": true,
+   "existingStation": true,
+   "existingRail": true,
+   "contextBuildings": true,
+   "contextRoads": false,
+   "metro": true,
+   "otherLevels": true,
+   "labels": false,
+   "grid": true
+  },
+  "locks": {
+   "sketch": false,
+   "existingStation": false,
+   "existingRail": false
+  },
+  "hidden_element_types": {},
+  "locked_element_types": {},
+  "aerial_opacity": 0.75,
+  "other_levels_opacity": 0.3
+ },
+ "modified_time": "2026-12-01T01:42:07"
+}

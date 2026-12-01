@@ -1,0 +1,322 @@
+Sketch 'existing' — 310 drawn elements.
+Site 358,125 m², resulting GFA 177,606 m², FAR 0.12.
+[all levels] site_boundary: Station precinct (approximate), 358,125 m²
+
+B3 · Metro Line 14 (elevation -25.0 m)
+  - track 'Beijing Subway Line 14' at (-293, -169): 659 m long, 4.5 m wide — note: metro tunnel
+  - track 'Beijing Subway Line 14' at (-302, -153): 650 m long, 4.5 m wide — note: metro tunnel
+  - track 'Beijing Subway Line 14' at (+254, +187): 679 m long, 4.5 m wide — note: metro tunnel
+  - track 'Beijing Subway Line 14' at (+245, +199): 682 m long, 4.5 m wide — note: metro tunnel
+  - platform 'Metro Line 14 platform' at (+40, +40): 1,578 m²
+
+B2 · Metro Line 4 (elevation -18.0 m)
+  - track '地铁4号线' at (-95, -6): 1,338 m long, 4.5 m wide — note: metro tunnel
+  - track '地铁4号线' at (-50, -6): 1,348 m long, 4.5 m wide — note: metro tunnel
+  - platform 'Metro Line 4 platform' at (-5, -13): 2,855 m²
+
+B1 · Transfer hall / arrivals / parking (elevation -11.5 m)
+  - concourse 'Transfer hall / arrivals' at (+0, -0): 64,167 m², station — note: APPROXIMATE outline. Arrivals, metro transfer, taxi pick-up.
+  - parking 'Underground car park (south-west)' at (-118, -104): 34,586 m², parking, 1 floors = 34,586 m² GFA — note: APPROXIMATE outline.
+  - parking 'Underground car park (north-east)' at (+117, +105): 34,541 m², parking, 1 floors = 34,541 m² GFA — note: APPROXIMATE outline.
+
+G · Platforms / street (elevation +0.0 m)
+  - canopy 'Oval roof (whole station envelope)' at (-0, +0): 133,294 m² — note: Outline is surveyed; roof height is approximate.
+  - platform '北京南站01站台' at (-80, +85): 8,189 m²
+  - platform '北京南站02站台03站台' at (-65, +70): 5,917 m²
+  - platform '北京南站04站台05站台' at (-50, +55): 6,270 m²
+  - platform '北京南站06站台07站台' at (-36, +39): 5,550 m²
+  - platform '北京南站08站台09站台' at (-22, +24): 5,877 m²
+  - platform '北京南站10站台11站台' at (-8, +9): 5,549 m²
+  - platform '北京南站12站台13站台' at (+6, -7): 6,036 m²
+  - platform '北京南站14站台15站台' at (+19, -22): 5,865 m²
+  - platform '北京南站16站台17站台' at (+36, -35): 5,944 m²
+  - platform '北京南站18站台19站台' at (+41, -60): 5,382 m²
+  - platform '北京南站20站台21站台' at (+55, -75): 5,482 m²
+  - platform '北京南站22站台23站台' at (+69, -91): 5,569 m²
+  - platform '北京南站24站台' at (+83, -106): 5,585 m²
+  - track 'siding' at (+317, +320): 431 m long, 3.4 m wide
+  - track 'siding' at (-176, -246): 94 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-301, -158): 137 m long, 3.4 m wide
+  - track 'siding' at (-314, -152): 147 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-494, -585): 29 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-297, -160): 135 m long, 3.4 m wide
+  - track 'siding' at (-285, -167): 125 m long, 3.4 m wide
+  - track 'siding' at (-390, -336): 120 m long, 3.4 m wide
+  - track 'siding' at (-273, -165): 131 m long, 3.4 m wide
+  - track 'siding' at (-261, -173): 122 m long, 3.4 m wide
+  - track 'siding' at (-372, -346): 143 m long, 3.4 m wide
+  - track 'siding' at (-378, -346): 138 m long, 3.4 m wide
+  - track 'siding' at (-323, -249): 76 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-335, -248): 78 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-347, -247): 79 m long, 3.4 m wide — note: on viaduct
+  - track 'Jinghu Line' at (-359, -246): 78 m long, 3.4 m wide — note: on viaduct
+  - track 'Jinghu Line' at (-363, -245): 79 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-372, -245): 74 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-376, -244): 76 m long, 3.4 m wide — note: on viaduct
+  - track '京南至动车段B线' at (-150, -108): 345 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-227, -196): 102 m long, 3.4 m wide
+  - track 'siding' at (-243, -185): 111 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-222, -199): 102 m long, 3.4 m wide
+  - track '京南至动车段A线' at (-123, -130): 336 m long, 3.4 m wide
+  - track 'siding' at (-208, -214): 94 m long, 3.4 m wide
+  - track 'siding' at (-308, -250): 70 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-267, -271): 70 m long, 3.4 m wide — note: on viaduct
+  - track '京南至动车段A线' at (-273, -268): 71 m long, 3.4 m wide — note: on viaduct
+  - track 'Jinghu High-speed Line' at (-281, -262): 71 m long, 3.4 m wide — note: on viaduct
+  - track 'Jinghu High-speed Line' at (-286, -259): 72 m long, 3.4 m wide — note: on viaduct
+  - track '京南至动车段B线' at (-293, -256): 69 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-301, -253): 70 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-253, -176): 115 m long, 3.4 m wide
+  - track 'siding' at (-196, -224): 93 m long, 3.4 m wide
+  - track 'siding' at (-193, -228): 94 m long, 3.4 m wide
+  - track 'siding' at (-182, -239): 92 m long, 3.4 m wide
+  - track 'siding' at (-243, -293): 71 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-254, -283): 70 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-258, -280): 72 m long, 3.4 m wide — note: on viaduct
+  - track 'Jingjin Intercity Line' at (-156, -270): 94 m long, 3.4 m wide
+  - track 'siding' at (-142, -284): 92 m long, 3.4 m wide
+  - track 'siding' at (-168, -256): 93 m long, 3.4 m wide
+  - track 'siding' at (-165, -260): 93 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-153, -274): 95 m long, 3.4 m wide
+  - track 'siding' at (-139, -289): 95 m long, 3.4 m wide
+  - track 'siding' at (-265, -383): 80 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-276, -392): 52 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-314, -427): 50 m long, 3.4 m wide
+  - track 'siding' at (-206, -336): 68 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-209, -332): 73 m long, 3.4 m wide — note: on viaduct
+  - track 'Jingjin Intercity Line' at (-215, -327): 69 m long, 3.4 m wide — note: on viaduct
+  - track 'Jingjin Intercity Line' at (-218, -323): 70 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-221, -319): 70 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-224, -316): 72 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (-228, -311): 72 m long, 3.4 m wide — note: on viaduct
+  - track 'siding' at (+318, +315): 427 m long, 3.4 m wide
+  - track 'siding' at (+336, +296): 412 m long, 3.4 m wide
+  - track 'siding' at (-318, -149): 149 m long, 3.4 m wide
+  - track 'crossover' at (+668, +273): 67 m long, 3.4 m wide
+  - track 'siding' at (+339, +274): 411 m long, 3.4 m wide
+  - track 'siding' at (+368, +271): 466 m long, 3.4 m wide
+  - track 'siding' at (+366, +263): 442 m long, 3.4 m wide
+  - track '京南至动车段B线' at (+341, +256): 380 m long, 3.4 m wide
+  - track 'siding' at (+381, +236): 414 m long, 3.4 m wide
+  - track 'siding' at (+368, +224): 371 m long, 3.4 m wide
+  - track 'siding' at (+349, +213): 321 m long, 3.4 m wide
+  - track 'siding' at (+379, +193): 342 m long, 3.4 m wide
+  - track 'siding' at (+375, +181): 357 m long, 3.4 m wide
+  - track 'siding' at (+374, +173): 345 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+677, +237): 126 m long, 3.4 m wide
+  - track 'siding' at (+388, +151): 326 m long, 3.4 m wide
+  - track 'siding' at (+391, +147): 324 m long, 3.4 m wide
+  - track 'siding' at (+127, +35): 257 m long, 3.4 m wide
+  - track 'siding' at (+132, +31): 259 m long, 3.4 m wide
+  - track 'siding' at (+138, +9): 239 m long, 3.4 m wide
+  - track 'siding' at (+134, +13): 239 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+156, +4): 258 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+159, +0): 257 m long, 3.4 m wide
+  - track 'siding' at (+168, -21): 239 m long, 3.4 m wide
+  - track 'siding' at (+164, -17): 240 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+674, +241): 129 m long, 3.4 m wide
+  - track 'siding' at (+114, +51): 256 m long, 3.4 m wide
+  - track 'siding' at (+116, +47): 257 m long, 3.4 m wide
+  - track 'siding' at (+103, +62): 258 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-95, -87): 237 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-99, -83): 238 m long, 3.4 m wide
+  - track 'siding' at (+72, +97): 258 m long, 3.4 m wide
+  - track 'siding' at (+57, +112): 259 m long, 3.4 m wide
+  - track 'siding' at (+60, +107): 257 m long, 3.4 m wide
+  - track 'siding' at (+47, +131): 275 m long, 3.4 m wide
+  - track 'siding' at (+46, +122): 261 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-161, -26): 248 m long, 3.4 m wide
+  - track 'Jinghu Line' at (+35, +141): 269 m long, 3.4 m wide
+  - track 'siding' at (-175, -12): 249 m long, 3.4 m wide
+  - track 'siding' at (-172, -15): 249 m long, 3.4 m wide
+  - track 'Jinghu Line' at (+682, +292): 87 m long, 3.4 m wide
+  - track 'Jinghu Line' at (+682, +287): 90 m long, 3.4 m wide
+  - track 'siding' at (+334, +282): 420 m long, 3.4 m wide
+  - track 'yard' at (+568, +285): 58 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (+345, +248): 373 m long, 3.4 m wide
+  - track 'siding' at (+354, +206): 316 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (+346, +243): 367 m long, 3.4 m wide
+  - track '京南至动车段A线' at (+351, +235): 360 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-335, -338): 115 m long, 3.4 m wide
+  - track '京南至动车段B线' at (-312, -288): 6 m long, 3.4 m wide
+  - track 'siding' at (-396, -307): 57 m long, 3.4 m wide
+  - track 'siding' at (-395, -307): 58 m long, 3.4 m wide
+  - track 'siding' at (-412, -361): 57 m long, 3.4 m wide
+  - track 'siding' at (-348, -332): 113 m long, 3.4 m wide
+  - track 'siding' at (-381, -402): 42 m long, 3.4 m wide
+  - track 'siding' at (-339, -339): 109 m long, 3.4 m wide
+  - track 'siding' at (-329, -384): 180 m long, 3.4 m wide
+  - track 'siding' at (-313, -334): 86 m long, 3.4 m wide
+  - track 'siding' at (-311, -337): 84 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-347, -368): 179 m long, 3.4 m wide
+  - track 'yard' at (-346, -473): 16 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-404, -531): 226 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-310, -430): 50 m long, 3.4 m wide
+  - track 'crossover' at (-312, -429): 50 m long, 3.4 m wide
+  - track 'yard' at (-406, -554): 186 m long, 3.4 m wide
+  - track 'yard' at (-402, -557): 186 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-280, -391): 48 m long, 3.4 m wide
+  - track 'crossover' at (-312, -429): 50 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-249, -362): 29 m long, 3.4 m wide
+  - track 'siding' at (-254, -360): 34 m long, 3.4 m wide
+  - track 'siding' at (-257, -356): 35 m long, 3.4 m wide
+  - track 'yard' at (-282, -390): 48 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-253, -361): 33 m long, 3.4 m wide
+  - track 'siding' at (-256, -357): 34 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-380, -416): 65 m long, 3.4 m wide
+  - track '京南至动车段B线' at (-405, -446): 361 m long, 3.4 m wide
+  - track 'crossover' at (-418, -486): 95 m long, 3.4 m wide
+  - track '京南至动车段A线' at (-343, -372): 180 m long, 3.4 m wide
+  - track 'siding' at (-333, -380): 182 m long, 3.4 m wide
+  - track 'crossover' at (-411, -525): 227 m long, 3.4 m wide
+  - track 'yard' at (-410, -552): 185 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-413, -549): 185 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-444, -525): 188 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-464, -568): 94 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-454, -481): 197 m long, 3.4 m wide
+  - track 'crossover' at (-463, -526): 164 m long, 3.4 m wide
+  - track 'crossover' at (-439, -511): 80 m long, 3.4 m wide
+  - track 'Beijing-Shanghai High Speed Rail' at (-434, -483): 158 m long, 3.4 m wide
+  - track 'siding' at (+640, +243): 196 m long, 3.4 m wide
+  - track 'siding' at (+577, +217): 78 m long, 3.4 m wide
+  - track 'crossover' at (+574, +221): 75 m long, 3.4 m wide
+  - track 'crossover' at (+705, +245): 68 m long, 3.4 m wide
+  - track 'siding' at (+557, +315): 61 m long, 3.4 m wide
+  - track '京沪高铁' at (+717, +269): 31 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-395, -336): 116 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-499, -583): 26 m long, 3.4 m wide
+  - track 'Jinghu Line' at (+378, +308): 534 m long, 3.4 m wide
+  - track 'Jinghu Line' at (+379, +303): 528 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-401, -335): 115 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-449, -482): 196 m long, 3.4 m wide
+  - track '京沪高铁' at (+717, +275): 26 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+387, +170): 320 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+389, +165): 315 m long, 3.4 m wide
+  - track 'crossover' at (-428, -419): 63 m long, 3.4 m wide
+  - track 'crossover' at (-428, -419): 63 m long, 3.4 m wide
+  - track 'crossover' at (-367, -407): 92 m long, 3.4 m wide
+  - track 'siding' at (-252, -373): 50 m long, 3.4 m wide
+  - track 'crossover' at (-433, -521): 99 m long, 3.4 m wide
+  - track '京南至动车段A线' at (-468, -586): 61 m long, 3.4 m wide
+  - track 'siding' at (+19, +160): 269 m long, 3.4 m wide
+  - track 'siding' at (+22, +156): 268 m long, 3.4 m wide
+  - track 'Jinghu Line' at (+32, +145): 268 m long, 3.4 m wide
+  - track 'Jinghu Line' at (-158, -30): 248 m long, 3.4 m wide
+  - track 'siding' at (-147, -42): 247 m long, 3.4 m wide
+  - track 'siding' at (-138, -42): 234 m long, 3.4 m wide
+  - track 'siding' at (-128, -53): 236 m long, 3.4 m wide
+  - track 'siding' at (-124, -57): 236 m long, 3.4 m wide
+  - track 'siding' at (-113, -68): 238 m long, 3.4 m wide
+  - track '京南至动车段B线' at (+76, +93): 258 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (+87, +81): 257 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (+90, +77): 258 m long, 3.4 m wide
+  - track '京南至动车段A线' at (+100, +67): 258 m long, 3.4 m wide
+  - track 'siding' at (-84, -103): 240 m long, 3.4 m wide
+  - track 'siding' at (-72, -113): 240 m long, 3.4 m wide
+  - track 'siding' at (-69, -117): 238 m long, 3.4 m wide
+  - track 'siding' at (-58, -129): 238 m long, 3.4 m wide
+  - track 'siding' at (-54, -134): 238 m long, 3.4 m wide
+  - track 'siding' at (-44, -146): 239 m long, 3.4 m wide
+  - track 'siding' at (-41, -150): 239 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-30, -161): 239 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-26, -165): 239 m long, 3.4 m wide
+  - track 'siding' at (-15, -176): 240 m long, 3.4 m wide
+  - track 'siding' at (-11, -180): 240 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+576, +219): 79 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (+575, +223): 74 m long, 3.4 m wide
+  - track 'siding' at (-362, -410): 95 m long, 3.4 m wide
+  - track 'siding' at (-345, -333): 112 m long, 3.4 m wide
+  - track 'siding' at (-418, -507): 125 m long, 3.4 m wide
+  - track '京南至动车段A线' at (-421, -504): 128 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (-416, -487): 95 m long, 3.4 m wide
+  - track 'yard' at (+616, +279): 39 m long, 3.4 m wide
+  - track 'crossover' at (+669, +274): 70 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (+614, +277): 179 m long, 3.4 m wide
+  - track 'Jinghu High-speed Line' at (+613, +272): 178 m long, 3.4 m wide
+  - track 'siding' at (+567, +267): 134 m long, 3.4 m wide
+  - track 'Jingjin Intercity Line' at (-341, -463): 40 m long, 3.4 m wide
+  - track 'yard' at (-334, -458): 23 m long, 3.4 m wide
+  - driveway 'Ground driveway' at (+82, +277): 33 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-298, -32): 254 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+361, +45): 180 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-308, -30): 236 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-82, +276): 35 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-119, +225): 81 m long, 4.5 m wide
+  - driveway '北京南站路' at (-51, -307): 199 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-149, +191): 88 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-138, +131): 73 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-135, +153): 120 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-90, -331): 110 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-170, +190): 119 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-218, -402): 24 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-144, +161): 122 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-153, +171): 121 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-117, -319): 85 m long, 4.5 m wide
+  - driveway '北京南站路' at (+329, +12): 250 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-298, -5): 65 m long, 4.5 m wide
+  - driveway '北京南站路' at (+245, +11): 119 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+12, +275): 80 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+272, +2): 104 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+433, +88): 24 m long, 4.5 m wide
+  - driveway '北京南站路' at (+388, +109): 61 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-1, -237): 63 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+76, +274): 46 m long, 4.5 m wide
+  - driveway '北京南站路' at (-221, -398): 24 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-328, -29): 93 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-11, +255): 85 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-11, +214): 236 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+379, +80): 133 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+25, +304): 27 m long, 4.5 m wide
+  - driveway '北京南站路' at (+324, +76): 86 m long, 4.5 m wide
+  - driveway '北京南站路' at (+184, -61): 70 m long, 4.5 m wide
+  - driveway '北京南站路' at (+101, -148): 174 m long, 4.5 m wide
+  - driveway '北京南站路' at (+133, -145): 31 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-251, +118): 361 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-195, +113): 19 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-193, +150): 32 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-212, +133): 20 m long, 4.5 m wide
+  - driveway '北京南站路' at (+42, -224): 50 m long, 4.5 m wide
+  - driveway '北京南站路' at (-84, -273): 195 m long, 4.5 m wide
+  - driveway '洋桥南滨河路' at (-188, -434): 26 m long, 8.0 m wide
+  - driveway 'Ground driveway' at (+377, +111): 41 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+224, -42): 52 m long, 4.5 m wide
+  - driveway '北京南站路' at (+199, -88): 81 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-312, -122): 88 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-256, +170): 162 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-97, +168): 38 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-191, -430): 23 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-187, +105): 21 m long, 4.5 m wide
+  - driveway '南站幸福路' at (-29, +306): 72 m long, 8.0 m wide
+  - driveway 'Ground driveway' at (-221, +143): 20 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-204, +123): 19 m long, 4.5 m wide
+  - driveway '北京南站路' at (+162, -119): 16 m long, 4.5 m wide
+  - driveway '北京南站路' at (+150, -129): 16 m long, 4.5 m wide
+  - driveway '北京南站路' at (+115, -161): 16 m long, 4.5 m wide
+  - driveway '北京南站路' at (+103, -171): 16 m long, 4.5 m wide
+  - driveway '北京南站路' at (+11, -206): 42 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (-305, -14): 48 m long, 4.5 m wide
+  - driveway 'Ground driveway' at (+303, +24): 62 m long, 4.5 m wide
+  - driveway '北京南站路' at (+79, -192): 48 m long, 4.5 m wide
+  - dropoff 'Bus bay' at (-197, +157): 295 m²
+  - dropoff 'Bus bay' at (-188, +145): 295 m²
+  - dropoff 'Bus bay' at (-180, +136): 295 m²
+  - dropoff 'Bus bay' at (-172, +126): 295 m²
+  - note '网约车停车处' at (-305, -14):  — note: 网约车停车处
+  - note '网约车停车处' at (+313, +39):  — note: 网约车停车处
+
+L2 · Elevated departure hall (elevation +9.0 m)
+  - concourse 'Elevated departure / waiting hall' at (-1, -2): 44,312 m², station — note: APPROXIMATE outline. Real hall plan to be traced.
+  - driveway 'Elevated ring viaduct' at (-254, +65): 246 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-179, -370): 76 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-160, -391): 75 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-185, -364): 76 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-154, -398): 75 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-3, +236): 353 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (+207, +27): 125 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (+55, +204): 91 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-217, -55): 108 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-61, -213): 133 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (+279, +17): 321 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-287, +1): 394 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-1, -3): 895 m long, 9.0 m wide — note: one-way
+  - driveway 'Elevated ring viaduct' at (-63, +221): 101 m long, 9.0 m wide — note: one-way

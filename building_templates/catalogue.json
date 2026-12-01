@@ -1,0 +1,2429 @@
+{
+ "templates": [
+  {
+   "template_key": "office_center_core_tower",
+   "category": "office",
+   "display_name": "Office tower, centre core",
+   "japanese_name": "センターコア型 超高層オフィス",
+   "prototype": "High-rise tenant office with elevators, stairs and services in the middle and a column-free ring of office space; finned glass curtain wall, tall glazed lobby, rooftop plant behind a crown and a rescue heliport mark.",
+   "usd_file": "usd/office_center_core_tower.usdc",
+   "size_limits": {
+    "width_meters": [
+     36,
+     80
+    ],
+    "depth_meters": [
+     36,
+     70
+    ],
+    "floor_count": [
+     15,
+     60
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "センターコア型 超高層オフィス",
+    "width_meters": 48.0,
+    "depth_meters": 48.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 32,
+    "height_meters": 142.9,
+    "footprint_area_square_meters": 2304.0,
+    "gross_floor_area_square_meters": 73728.0,
+    "typical_floor_area_square_meters": 2304.0,
+    "core_area_ratio_of_typical_floor": 0.169,
+    "elevator_count": 18,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Above 20 floors the elevators would be split into low-rise and high-rise banks; the model shows them in one group."
+   ],
+   "triangle_count": 48944,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_center_core_tower__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "センターコア型 超高層オフィス",
+      "width_meters": 38.0,
+      "depth_meters": 38.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 18,
+      "height_meters": 84.1,
+      "footprint_area_square_meters": 1444.0,
+      "gross_floor_area_square_meters": 25992.0,
+      "typical_floor_area_square_meters": 1444.0,
+      "core_area_ratio_of_typical_floor": 0.156,
+      "elevator_count": 10,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_center_core_tower__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "センターコア型 超高層オフィス",
+      "width_meters": 64.0,
+      "depth_meters": 52.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 45,
+      "height_meters": 197.5,
+      "footprint_area_square_meters": 3328.0,
+      "gross_floor_area_square_meters": 149760.0,
+      "typical_floor_area_square_meters": 3328.0,
+      "core_area_ratio_of_typical_floor": 0.145,
+      "elevator_count": 24,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_side_core_midrise",
+   "category": "office",
+   "display_name": "Office mid-rise, side core",
+   "japanese_name": "片寄せコア型 中規模オフィス",
+   "prototype": "Mid-size tenant office on a street lot: core strip along the back, open office floor to the street, tiled piers with ribbon windows, shop or lobby glazing at ground level, penthouse and plant on the roof.",
+   "usd_file": "usd/office_side_core_midrise.usdc",
+   "size_limits": {
+    "width_meters": [
+     14,
+     60
+    ],
+    "depth_meters": [
+     16,
+     32
+    ],
+    "floor_count": [
+     4,
+     14
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "片寄せコア型 中規模オフィス",
+    "width_meters": 36.0,
+    "depth_meters": 24.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 10,
+    "height_meters": 44.1,
+    "footprint_area_square_meters": 864.0,
+    "gross_floor_area_square_meters": 8640.0,
+    "typical_floor_area_square_meters": 864.0,
+    "core_area_ratio_of_typical_floor": 0.147,
+    "elevator_count": 3,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 16364,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_side_core_midrise__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "片寄せコア型 中規模オフィス",
+      "width_meters": 18.0,
+      "depth_meters": 18.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 6,
+      "height_meters": 28.5,
+      "footprint_area_square_meters": 324.0,
+      "gross_floor_area_square_meters": 1944.0,
+      "typical_floor_area_square_meters": 324.0,
+      "core_area_ratio_of_typical_floor": 0.227,
+      "elevator_count": 1,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_side_core_midrise__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "片寄せコア型 中規模オフィス",
+      "width_meters": 54.0,
+      "depth_meters": 28.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 13,
+      "height_meters": 55.8,
+      "footprint_area_square_meters": 1512.0,
+      "gross_floor_area_square_meters": 19656.0,
+      "typical_floor_area_square_meters": 1512.0,
+      "core_area_ratio_of_typical_floor": 0.126,
+      "elevator_count": 6,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_double_core_slab",
+   "category": "office",
+   "display_name": "Office slab, double core",
+   "japanese_name": "ダブルコア型 板状オフィス",
+   "prototype": "Long office slab with a stone-faced core at each end and one wide column-free floor between them, glazed on both long sides.",
+   "usd_file": "usd/office_double_core_slab.usdc",
+   "size_limits": {
+    "width_meters": [
+     45,
+     120
+    ],
+    "depth_meters": [
+     20,
+     32
+    ],
+    "floor_count": [
+     8,
+     30
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "ダブルコア型 板状オフィス",
+    "width_meters": 72.0,
+    "depth_meters": 26.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 18,
+    "height_meters": 79.6,
+    "footprint_area_square_meters": 1872.0,
+    "gross_floor_area_square_meters": 33696.0,
+    "typical_floor_area_square_meters": 1872.0,
+    "core_area_ratio_of_typical_floor": 0.26,
+    "elevator_count": 12,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 27488,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_double_core_slab__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "ダブルコア型 板状オフィス",
+      "width_meters": 48.0,
+      "depth_meters": 22.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 10,
+      "height_meters": 46.8,
+      "footprint_area_square_meters": 1056.0,
+      "gross_floor_area_square_meters": 10560.0,
+      "typical_floor_area_square_meters": 1056.0,
+      "core_area_ratio_of_typical_floor": 0.354,
+      "elevator_count": 4,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_double_core_slab__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "ダブルコア型 板状オフィス",
+      "width_meters": 100.0,
+      "depth_meters": 30.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 26,
+      "height_meters": 112.4,
+      "footprint_area_square_meters": 3000.0,
+      "gross_floor_area_square_meters": 78000.0,
+      "typical_floor_area_square_meters": 3000.0,
+      "core_area_ratio_of_typical_floor": 0.24,
+      "elevator_count": 16,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_separated_core",
+   "category": "office",
+   "display_name": "Office block, separated core",
+   "japanese_name": "分離コア型 オフィス",
+   "prototype": "Fully open office block with the core in a detached tower reached over glazed bridges; deep concrete eaves at every floor and rainwater pipes standing outside the glass, in the manner of Japanese post-war modern offices.",
+   "usd_file": "usd/office_separated_core.usdc",
+   "size_limits": {
+    "width_meters": [
+     26,
+     80
+    ],
+    "depth_meters": [
+     28,
+     45
+    ],
+    "floor_count": [
+     5,
+     20
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "分離コア型 オフィス",
+    "width_meters": 42.0,
+    "depth_meters": 34.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 12,
+    "height_meters": 53.5,
+    "footprint_area_square_meters": 1113.5,
+    "gross_floor_area_square_meters": 13362.0,
+    "typical_floor_area_square_meters": 1113.5,
+    "core_area_ratio_of_typical_floor": 0.151,
+    "elevator_count": 4,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 28368,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_separated_core__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "分離コア型 オフィス",
+      "width_meters": 28.0,
+      "depth_meters": 28.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 7,
+      "height_meters": 33.5,
+      "footprint_area_square_meters": 601.7,
+      "gross_floor_area_square_meters": 4211.9,
+      "typical_floor_area_square_meters": 601.7,
+      "core_area_ratio_of_typical_floor": 0.232,
+      "elevator_count": 2,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_separated_core__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "分離コア型 オフィス",
+      "width_meters": 70.0,
+      "depth_meters": 40.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 18,
+      "height_meters": 77.5,
+      "footprint_area_square_meters": 2163.5,
+      "gross_floor_area_square_meters": 38943.0,
+      "typical_floor_area_square_meters": 2163.5,
+      "core_area_ratio_of_typical_floor": 0.078,
+      "elevator_count": 4,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_mixed_use_supertall",
+   "category": "office",
+   "display_name": "Mixed-use super-tall tower",
+   "japanese_name": "複合超高層タワー",
+   "prototype": "Mixed-use super-tall of a large redevelopment: planted retail podium, a rounded tower that swells and then tapers, a bronze-banded sky lobby, a darker upper zone for hotel or residences and a glass crown.",
+   "usd_file": "usd/office_mixed_use_supertall.usdc",
+   "size_limits": {
+    "width_meters": [
+     44,
+     80
+    ],
+    "depth_meters": [
+     40,
+     70
+    ],
+    "floor_count": [
+     30,
+     64
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "複合超高層タワー",
+    "width_meters": 58.0,
+    "depth_meters": 52.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 52,
+    "height_meters": 234.8,
+    "footprint_area_square_meters": 2979.5,
+    "gross_floor_area_square_meters": 81461.2,
+    "typical_floor_area_square_meters": 1583.6,
+    "core_area_ratio_of_typical_floor": 0.168,
+    "elevator_count": 14,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Zones from the ground: retail podium (3 floors) with roof terrace, offices, sky lobby, upper zone for hotel or residences."
+   ],
+   "triangle_count": 214452,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_mixed_use_supertall__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "複合超高層タワー",
+      "width_meters": 46.0,
+      "depth_meters": 42.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 34,
+      "height_meters": 157.4,
+      "footprint_area_square_meters": 1908.2,
+      "gross_floor_area_square_meters": 34971.3,
+      "typical_floor_area_square_meters": 1009.5,
+      "core_area_ratio_of_typical_floor": 0.155,
+      "elevator_count": 8,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_mixed_use_supertall__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "複合超高層タワー",
+      "width_meters": 72.0,
+      "depth_meters": 62.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 62,
+      "height_meters": 277.8,
+      "footprint_area_square_meters": 4412.0,
+      "gross_floor_area_square_meters": 142903.8,
+      "typical_floor_area_square_meters": 2351.9,
+      "core_area_ratio_of_typical_floor": 0.183,
+      "elevator_count": 20,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_setback_terrace_tower",
+   "category": "office",
+   "display_name": "Office tower on a stone podium with terraces",
+   "japanese_name": "基壇型セットバックタワー",
+   "prototype": "Stone-faced podium kept at the historic 31 m street line, a glass tower with stone piers set back behind a roof garden, a second setback near the top and a bronze-framed glass lantern.",
+   "usd_file": "usd/office_setback_terrace_tower.usdc",
+   "size_limits": {
+    "width_meters": [
+     50,
+     110
+    ],
+    "depth_meters": [
+     40,
+     70
+    ],
+    "floor_count": [
+     20,
+     50
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "基壇型セットバックタワー",
+    "width_meters": 70.0,
+    "depth_meters": 50.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 38,
+    "height_meters": 167.9,
+    "footprint_area_square_meters": 3500.0,
+    "gross_floor_area_square_meters": 85814.0,
+    "typical_floor_area_square_meters": 2042.8,
+    "core_area_ratio_of_typical_floor": 0.166,
+    "elevator_count": 20,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Podium of 7 floors (32 m), tower floors behind a roof garden, top 4 floors set back again."
+   ],
+   "triangle_count": 93804,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_setback_terrace_tower__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "基壇型セットバックタワー",
+      "width_meters": 52.0,
+      "depth_meters": 42.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 24,
+      "height_meters": 109.1,
+      "footprint_area_square_meters": 2184.0,
+      "gross_floor_area_square_meters": 32344.1,
+      "typical_floor_area_square_meters": 1237.4,
+      "core_area_ratio_of_typical_floor": 0.135,
+      "elevator_count": 8,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_setback_terrace_tower__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "基壇型セットバックタワー",
+      "width_meters": 100.0,
+      "depth_meters": 64.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 48,
+      "height_meters": 209.9,
+      "footprint_area_square_meters": 6400.0,
+      "gross_floor_area_square_meters": 198255.2,
+      "typical_floor_area_square_meters": 3847.0,
+      "core_area_ratio_of_typical_floor": 0.117,
+      "elevator_count": 22,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_polygon_curtain_tower",
+   "category": "office",
+   "display_name": "Office tower, shaped to the plot",
+   "japanese_name": "敷地形状型 超高層オフィス",
+   "prototype": "Glass office tower whose floor plate is the drawn outline: finned curtain wall on every edge, columns along the outline, a centre core in the largest rectangle inside the plan, tall glazed lobby and a louvred crown.",
+   "usd_file": "usd/office_polygon_curtain_tower.usdc",
+   "size_limits": {
+    "width_meters": [
+     8,
+     400
+    ],
+    "depth_meters": [
+     8,
+     400
+    ],
+    "floor_count": [
+     8,
+     60
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "敷地形状型 超高層オフィス",
+    "width_meters": 52.0,
+    "depth_meters": 46.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 28,
+    "height_meters": 126.1,
+    "footprint_area_square_meters": 2201.1,
+    "gross_floor_area_square_meters": 61631.3,
+    "typical_floor_area_square_meters": 2201.1,
+    "core_area_ratio_of_typical_floor": 0.136,
+    "elevator_count": 14,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Shown on a sample plot; in a scheme it takes the outline that is drawn."
+   ],
+   "triangle_count": 38720,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_polygon_curtain_tower__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 超高層オフィス",
+      "width_meters": 36.0,
+      "depth_meters": 30.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 14,
+      "height_meters": 67.3,
+      "footprint_area_square_meters": 993.8,
+      "gross_floor_area_square_meters": 13913.4,
+      "typical_floor_area_square_meters": 993.8,
+      "core_area_ratio_of_typical_floor": 0.071,
+      "elevator_count": 3,
+      "stair_count": 1,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_polygon_curtain_tower__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 超高層オフィス",
+      "width_meters": 80.0,
+      "depth_meters": 60.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 42,
+      "height_meters": 184.9,
+      "footprint_area_square_meters": 4417.0,
+      "gross_floor_area_square_meters": 185512.3,
+      "typical_floor_area_square_meters": 4417.0,
+      "core_area_ratio_of_typical_floor": 0.109,
+      "elevator_count": 24,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_polygon_ribbon_block",
+   "category": "office",
+   "display_name": "Office block with ribbon windows, shaped to the plot",
+   "japanese_name": "敷地形状型 中規模オフィス",
+   "prototype": "Tiled tenant office that fills the drawn outline: ribbon windows and piers on every edge, shop glazing on the front, the core toward the back, parapet and roof plant.",
+   "usd_file": "usd/office_polygon_ribbon_block.usdc",
+   "size_limits": {
+    "width_meters": [
+     8,
+     400
+    ],
+    "depth_meters": [
+     8,
+     400
+    ],
+    "floor_count": [
+     3,
+     14
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "敷地形状型 中規模オフィス",
+    "width_meters": 44.0,
+    "depth_meters": 30.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 9,
+    "height_meters": 37.0,
+    "footprint_area_square_meters": 1214.7,
+    "gross_floor_area_square_meters": 10932.0,
+    "typical_floor_area_square_meters": 1214.7,
+    "core_area_ratio_of_typical_floor": 0.086,
+    "elevator_count": 3,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Shown on a sample plot; in a scheme it takes the outline that is drawn."
+   ],
+   "triangle_count": 17096,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_polygon_ribbon_block__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 中規模オフィス",
+      "width_meters": 26.0,
+      "depth_meters": 20.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 21.4,
+      "footprint_area_square_meters": 478.5,
+      "gross_floor_area_square_meters": 2392.5,
+      "typical_floor_area_square_meters": 478.5,
+      "core_area_ratio_of_typical_floor": 0.111,
+      "elevator_count": 1,
+      "stair_count": 1,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_polygon_ribbon_block__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 中規模オフィス",
+      "width_meters": 70.0,
+      "depth_meters": 44.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 12,
+      "height_meters": 48.7,
+      "footprint_area_square_meters": 2834.2,
+      "gross_floor_area_square_meters": 34010.6,
+      "typical_floor_area_square_meters": 2834.2,
+      "core_area_ratio_of_typical_floor": 0.065,
+      "elevator_count": 8,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_polygon_setback_tower",
+   "category": "office",
+   "display_name": "Office tower on a podium, shaped to the plot",
+   "japanese_name": "敷地形状型 基壇付きタワー",
+   "prototype": "Stone podium on the full outline with shop glazing and punched windows; above it a glass tower set back on every side behind a planted roof terrace, so the tower keeps the shape of the plot at a smaller size.",
+   "usd_file": "usd/office_polygon_setback_tower.usdc",
+   "size_limits": {
+    "width_meters": [
+     8,
+     400
+    ],
+    "depth_meters": [
+     8,
+     400
+    ],
+    "floor_count": [
+     8,
+     55
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "敷地形状型 基壇付きタワー",
+    "width_meters": 70.0,
+    "depth_meters": 56.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 30,
+    "height_meters": 132.3,
+    "footprint_area_square_meters": 3607.2,
+    "gross_floor_area_square_meters": 69197.7,
+    "typical_floor_area_square_meters": 1981.4,
+    "core_area_ratio_of_typical_floor": 0.128,
+    "elevator_count": 12,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Shown on a sample plot; in a scheme it takes the outline that is drawn."
+   ],
+   "triangle_count": 54620,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_polygon_setback_tower__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 基壇付きタワー",
+      "width_meters": 50.0,
+      "depth_meters": 40.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 16,
+      "height_meters": 73.5,
+      "footprint_area_square_meters": 1840.4,
+      "gross_floor_area_square_meters": 18663.4,
+      "typical_floor_area_square_meters": 1010.9,
+      "core_area_ratio_of_typical_floor": 0.077,
+      "elevator_count": 3,
+      "stair_count": 1,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_polygon_setback_tower__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 基壇付きタワー",
+      "width_meters": 100.0,
+      "depth_meters": 76.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 44,
+      "height_meters": 191.1,
+      "footprint_area_square_meters": 6993.5,
+      "gross_floor_area_square_meters": 223416.6,
+      "typical_floor_area_square_meters": 4585.0,
+      "core_area_ratio_of_typical_floor": 0.105,
+      "elevator_count": 24,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "office_polygon_courtyard_block",
+   "category": "office",
+   "display_name": "Office block around a courtyard, shaped to the plot",
+   "japanese_name": "敷地形状型 中庭オフィス",
+   "prototype": "Office wings 15 m deep along every edge of the drawn outline around a planted courtyard: stone walls with punched windows to the street, glass to the courtyard, one core for about every 2,500 m2 of floor plate.",
+   "usd_file": "usd/office_polygon_courtyard_block.usdc",
+   "size_limits": {
+    "width_meters": [
+     8,
+     400
+    ],
+    "depth_meters": [
+     8,
+     400
+    ],
+    "floor_count": [
+     3,
+     14
+    ]
+   },
+   "parameters": {
+    "category": "office",
+    "japanese_name": "敷地形状型 中庭オフィス",
+    "width_meters": 84.0,
+    "depth_meters": 68.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 8,
+    "height_meters": 33.8,
+    "footprint_area_square_meters": 3433.7,
+    "gross_floor_area_square_meters": 27469.7,
+    "typical_floor_area_square_meters": 3433.7,
+    "core_area_ratio_of_typical_floor": 0.063,
+    "elevator_count": 10,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Shown on a sample plot; in a scheme it takes the outline that is drawn."
+   ],
+   "triangle_count": 43964,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/office_polygon_courtyard_block__small.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 中庭オフィス",
+      "width_meters": 60.0,
+      "depth_meters": 50.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 21.8,
+      "footprint_area_square_meters": 2246.5,
+      "gross_floor_area_square_meters": 11232.4,
+      "typical_floor_area_square_meters": 2246.5,
+      "core_area_ratio_of_typical_floor": 0.054,
+      "elevator_count": 4,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/office_polygon_courtyard_block__large.usdc",
+     "parameters": {
+      "category": "office",
+      "japanese_name": "敷地形状型 中庭オフィス",
+      "width_meters": 120.0,
+      "depth_meters": 90.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 11,
+      "height_meters": 45.8,
+      "footprint_area_square_meters": 5075.6,
+      "gross_floor_area_square_meters": 55831.4,
+      "typical_floor_area_square_meters": 5075.6,
+      "core_area_ratio_of_typical_floor": 0.073,
+      "elevator_count": 16,
+      "stair_count": 4,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "residential_tower_mansion",
+   "category": "residential",
+   "display_name": "Residential tower (tower mansion)",
+   "japanese_name": "タワーマンション",
+   "prototype": "Residential high-rise with a central core and inner corridor, flats around the perimeter, continuous balconies with glass balustrades and partition boards, expressed corner piers and a crown frame.",
+   "usd_file": "usd/residential_tower_mansion.usdc",
+   "size_limits": {
+    "width_meters": [
+     28,
+     48
+    ],
+    "depth_meters": [
+     28,
+     48
+    ],
+    "floor_count": [
+     20,
+     55
+    ]
+   },
+   "parameters": {
+    "category": "residential",
+    "japanese_name": "タワーマンション",
+    "width_meters": 36.0,
+    "depth_meters": 36.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 35,
+    "height_meters": 115.9,
+    "footprint_area_square_meters": 1296.0,
+    "gross_floor_area_square_meters": 45360.0,
+    "typical_floor_area_square_meters": 1296.0,
+    "core_area_ratio_of_typical_floor": 0.166,
+    "elevator_count": 4,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": 680,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "One of the elevators stands for the emergency elevator required above 31 m."
+   ],
+   "triangle_count": 158400,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/residential_tower_mansion__small.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "タワーマンション",
+      "width_meters": 30.0,
+      "depth_meters": 30.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 22,
+      "height_meters": 74.95,
+      "footprint_area_square_meters": 900.0,
+      "gross_floor_area_square_meters": 19800.0,
+      "typical_floor_area_square_meters": 900.0,
+      "core_area_ratio_of_typical_floor": 0.191,
+      "elevator_count": 2,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 336,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/residential_tower_mansion__large.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "タワーマンション",
+      "width_meters": 44.0,
+      "depth_meters": 40.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 50,
+      "height_meters": 163.15,
+      "footprint_area_square_meters": 1760.0,
+      "gross_floor_area_square_meters": 88000.0,
+      "typical_floor_area_square_meters": 1760.0,
+      "core_area_ratio_of_typical_floor": 0.154,
+      "elevator_count": 6,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 1176,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "residential_gallery_slab",
+   "category": "residential",
+   "display_name": "Residential slab block, gallery access",
+   "japanese_name": "片廊下型 板状マンション",
+   "prototype": "Slab block of flats with an open access gallery on the north side and balconies on the south, an elevator and stair tower at the gallery, an outside steel escape stair and an elevated water tank.",
+   "usd_file": "usd/residential_gallery_slab.usdc",
+   "size_limits": {
+    "width_meters": [
+     25,
+     110
+    ],
+    "depth_meters": [
+     10.5,
+     14
+    ],
+    "floor_count": [
+     5,
+     15
+    ]
+   },
+   "parameters": {
+    "category": "residential",
+    "japanese_name": "片廊下型 板状マンション",
+    "width_meters": 62.0,
+    "depth_meters": 12.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 11,
+    "height_meters": 35.8,
+    "footprint_area_square_meters": 699.4,
+    "gross_floor_area_square_meters": 7693.0,
+    "typical_floor_area_square_meters": 699.4,
+    "core_area_ratio_of_typical_floor": 0.229,
+    "elevator_count": 3,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": 110,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 50424,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/residential_gallery_slab__small.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "片廊下型 板状マンション",
+      "width_meters": 32.0,
+      "depth_meters": 11.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 6,
+      "height_meters": 21.3,
+      "footprint_area_square_meters": 330.4,
+      "gross_floor_area_square_meters": 1982.2,
+      "typical_floor_area_square_meters": 330.4,
+      "core_area_ratio_of_typical_floor": 0.254,
+      "elevator_count": 1,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 30,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/residential_gallery_slab__large.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "片廊下型 板状マンション",
+      "width_meters": 96.0,
+      "depth_meters": 13.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 14,
+      "height_meters": 44.5,
+      "footprint_area_square_meters": 1142.2,
+      "gross_floor_area_square_meters": 15990.2,
+      "typical_floor_area_square_meters": 1142.2,
+      "core_area_ratio_of_typical_floor": 0.185,
+      "elevator_count": 3,
+      "stair_count": 3,
+      "escalator_count": 0,
+      "dwelling_unit_count": 210,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "residential_danchi_walkup",
+   "category": "residential",
+   "display_name": "Residential walk-up block (danchi)",
+   "japanese_name": "階段室型 団地住棟",
+   "prototype": "Public-housing walk-up block: each staircase serves two flats per floor, half landings open to the north facade, balconies with steel railings to the south, block number painted on the gable.",
+   "usd_file": "usd/residential_danchi_walkup.usdc",
+   "size_limits": {
+    "width_meters": [
+     16,
+     96
+    ],
+    "depth_meters": [
+     8,
+     10.5
+    ],
+    "floor_count": [
+     3,
+     5
+    ]
+   },
+   "parameters": {
+    "category": "residential",
+    "japanese_name": "階段室型 団地住棟",
+    "width_meters": 64.0,
+    "depth_meters": 9.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 5,
+    "height_meters": 13.95,
+    "footprint_area_square_meters": 499.2,
+    "gross_floor_area_square_meters": 2496.0,
+    "typical_floor_area_square_meters": 499.2,
+    "core_area_ratio_of_typical_floor": 0.113,
+    "elevator_count": 0,
+    "stair_count": 4,
+    "escalator_count": 0,
+    "dwelling_unit_count": 40,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Walk-up type without elevator, limited to five floors."
+   ],
+   "triangle_count": 43320,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/residential_danchi_walkup__small.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "階段室型 団地住棟",
+      "width_meters": 32.0,
+      "depth_meters": 8.5,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 4,
+      "height_meters": 11.2,
+      "footprint_area_square_meters": 233.6,
+      "gross_floor_area_square_meters": 934.4,
+      "typical_floor_area_square_meters": 233.6,
+      "core_area_ratio_of_typical_floor": 0.12,
+      "elevator_count": 0,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 16,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/residential_danchi_walkup__large.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "階段室型 団地住棟",
+      "width_meters": 95.0,
+      "depth_meters": 9.5,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 13.95,
+      "footprint_area_square_meters": 788.5,
+      "gross_floor_area_square_meters": 3942.5,
+      "typical_floor_area_square_meters": 788.5,
+      "core_area_ratio_of_typical_floor": 0.107,
+      "elevator_count": 0,
+      "stair_count": 6,
+      "escalator_count": 0,
+      "dwelling_unit_count": 60,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "residential_luxury_tower",
+   "category": "residential",
+   "display_name": "Luxury residential tower with flowing balconies",
+   "japanese_name": "高級タワーレジデンス",
+   "prototype": "Premium residential tower with a rounded plan: white balcony bands whose depth flows around the tower and shifts floor by floor, a glazed sky lounge under a thin roof plate, and a round porte-cochere canopy.",
+   "usd_file": "usd/residential_luxury_tower.usdc",
+   "size_limits": {
+    "width_meters": [
+     30,
+     52
+    ],
+    "depth_meters": [
+     30,
+     52
+    ],
+    "floor_count": [
+     25,
+     58
+    ]
+   },
+   "parameters": {
+    "category": "residential",
+    "japanese_name": "高級タワーレジデンス",
+    "width_meters": 40.0,
+    "depth_meters": 40.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 44,
+    "height_meters": 148.9,
+    "footprint_area_square_meters": 1167.1,
+    "gross_floor_area_square_meters": 51354.6,
+    "typical_floor_area_square_meters": 1167.1,
+    "core_area_ratio_of_typical_floor": 0.227,
+    "elevator_count": 6,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": 287,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "width and depth include the balconies; the top two floors are a glazed sky lounge without balconies."
+   ],
+   "triangle_count": 233028,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/residential_luxury_tower__small.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "高級タワーレジデンス",
+      "width_meters": 32.0,
+      "depth_meters": 32.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 28,
+      "height_meters": 96.1,
+      "footprint_area_square_meters": 701.5,
+      "gross_floor_area_square_meters": 19642.8,
+      "typical_floor_area_square_meters": 701.5,
+      "core_area_ratio_of_typical_floor": 0.268,
+      "elevator_count": 4,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 100,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/residential_luxury_tower__large.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "高級タワーレジデンス",
+      "width_meters": 48.0,
+      "depth_meters": 46.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 56,
+      "height_meters": 188.5,
+      "footprint_area_square_meters": 1676.9,
+      "gross_floor_area_square_meters": 93907.8,
+      "typical_floor_area_square_meters": 1676.9,
+      "core_area_ratio_of_typical_floor": 0.208,
+      "elevator_count": 8,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 583,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "residential_terraced_court",
+   "category": "residential",
+   "display_name": "Low-rise courtyard residence with terraces",
+   "japanese_name": "低層テラスレジデンス",
+   "prototype": "Low-rise premium residence: three wings around a garden court open to the south, wings stepping back into planted terraces, deep white eaves, timber louver screens, stone base and green roofs.",
+   "usd_file": "usd/residential_terraced_court.usdc",
+   "size_limits": {
+    "width_meters": [
+     40,
+     90
+    ],
+    "depth_meters": [
+     34,
+     60
+    ],
+    "floor_count": [
+     3,
+     6
+    ]
+   },
+   "parameters": {
+    "category": "residential",
+    "japanese_name": "低層テラスレジデンス",
+    "width_meters": 56.0,
+    "depth_meters": 44.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 5,
+    "height_meters": 19.6,
+    "footprint_area_square_meters": 1470.5,
+    "gross_floor_area_square_meters": 6835.1,
+    "typical_floor_area_square_meters": 1384.3,
+    "core_area_ratio_of_typical_floor": 0.077,
+    "elevator_count": 2,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": 46,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 46252,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/residential_terraced_court__small.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "低層テラスレジデンス",
+      "width_meters": 42.0,
+      "depth_meters": 36.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 3,
+      "height_meters": 13.2,
+      "footprint_area_square_meters": 1012.0,
+      "gross_floor_area_square_meters": 2959.0,
+      "typical_floor_area_square_meters": 1012.0,
+      "core_area_ratio_of_typical_floor": 0.105,
+      "elevator_count": 2,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 20,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/residential_terraced_court__large.usdc",
+     "parameters": {
+      "category": "residential",
+      "japanese_name": "低層テラスレジデンス",
+      "width_meters": 84.0,
+      "depth_meters": 56.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 6,
+      "height_meters": 22.8,
+      "footprint_area_square_meters": 2490.0,
+      "gross_floor_area_square_meters": 13890.0,
+      "typical_floor_area_square_meters": 2280.0,
+      "core_area_ratio_of_typical_floor": 0.047,
+      "elevator_count": 2,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": 94,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "department_store_terminal",
+   "category": "department_store",
+   "display_name": "Terminal department store",
+   "japanese_name": "ターミナルデパート",
+   "prototype": "Railway-terminal department store: a public concourse passes through the ground floor, show windows on the second floor, blank tiled sales floors with hanging banners, restaurant floors with ribbon windows on top, roof garden.",
+   "usd_file": "usd/department_store_terminal.usdc",
+   "size_limits": {
+    "width_meters": [
+     60,
+     160
+    ],
+    "depth_meters": [
+     40,
+     90
+    ],
+    "floor_count": [
+     6,
+     14
+    ]
+   },
+   "parameters": {
+    "category": "department_store",
+    "japanese_name": "ターミナルデパート",
+    "width_meters": 90.0,
+    "depth_meters": 60.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 10,
+    "height_meters": 55.5,
+    "footprint_area_square_meters": 5400.0,
+    "gross_floor_area_square_meters": 54000.0,
+    "typical_floor_area_square_meters": 5400.0,
+    "core_area_ratio_of_typical_floor": 0.072,
+    "elevator_count": 6,
+    "stair_count": 4,
+    "escalator_count": 36,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "The concourse at ground level is a public passage toward the station, open at both ends."
+   ],
+   "triangle_count": 31036,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/department_store_terminal__small.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "ターミナルデパート",
+      "width_meters": 64.0,
+      "depth_meters": 44.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 7,
+      "height_meters": 40.5,
+      "footprint_area_square_meters": 2816.0,
+      "gross_floor_area_square_meters": 19712.0,
+      "typical_floor_area_square_meters": 2816.0,
+      "core_area_ratio_of_typical_floor": 0.105,
+      "elevator_count": 4,
+      "stair_count": 4,
+      "escalator_count": 12,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/department_store_terminal__large.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "ターミナルデパート",
+      "width_meters": 140.0,
+      "depth_meters": 75.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 13,
+      "height_meters": 70.5,
+      "footprint_area_square_meters": 10500.0,
+      "gross_floor_area_square_meters": 136500.0,
+      "typical_floor_area_square_meters": 10500.0,
+      "core_area_ratio_of_typical_floor": 0.046,
+      "elevator_count": 8,
+      "stair_count": 4,
+      "escalator_count": 72,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "department_store_classic",
+   "category": "department_store",
+   "display_name": "Classic city department store",
+   "japanese_name": "百貨店（近代建築型）",
+   "prototype": "Stone-faced city department store in the pre-war tradition: show-window base with awnings, pilasters and cornice, central atrium with grand stair under a roof lantern, rooftop tower and garden.",
+   "usd_file": "usd/department_store_classic.usdc",
+   "size_limits": {
+    "width_meters": [
+     50,
+     110
+    ],
+    "depth_meters": [
+     40,
+     80
+    ],
+    "floor_count": [
+     6,
+     10
+    ]
+   },
+   "parameters": {
+    "category": "department_store",
+    "japanese_name": "百貨店（近代建築型）",
+    "width_meters": 72.0,
+    "depth_meters": 52.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 8,
+    "height_meters": 47.3,
+    "footprint_area_square_meters": 3744.0,
+    "gross_floor_area_square_meters": 28972.0,
+    "typical_floor_area_square_meters": 3604.0,
+    "core_area_ratio_of_typical_floor": 0.081,
+    "elevator_count": 4,
+    "stair_count": 5,
+    "escalator_count": 14,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 31196,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/department_store_classic__small.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "百貨店（近代建築型）",
+      "width_meters": 54.0,
+      "depth_meters": 42.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 6,
+      "height_meters": 38.1,
+      "footprint_area_square_meters": 2268.0,
+      "gross_floor_area_square_meters": 13059.1,
+      "typical_floor_area_square_meters": 2158.2,
+      "core_area_ratio_of_typical_floor": 0.12,
+      "elevator_count": 2,
+      "stair_count": 5,
+      "escalator_count": 10,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/department_store_classic__large.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "百貨店（近代建築型）",
+      "width_meters": 100.0,
+      "depth_meters": 64.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 9,
+      "height_meters": 51.9,
+      "footprint_area_square_meters": 6400.0,
+      "gross_floor_area_square_meters": 56480.0,
+      "typical_floor_area_square_meters": 6260.0,
+      "core_area_ratio_of_typical_floor": 0.067,
+      "elevator_count": 8,
+      "stair_count": 5,
+      "escalator_count": 32,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "department_store_fashion_building",
+   "category": "department_store",
+   "display_name": "Fashion building with corner drum",
+   "japanese_name": "ファッションビル",
+   "prototype": "Fashion building of a shopping district: blank panel walls carrying tenant signs and a video screen, a glazed drum at the street corner, escalators shown behind a glass slot, see-through elevators on the side.",
+   "usd_file": "usd/department_store_fashion_building.usdc",
+   "size_limits": {
+    "width_meters": [
+     30,
+     70
+    ],
+    "depth_meters": [
+     26,
+     55
+    ],
+    "floor_count": [
+     6,
+     12
+    ]
+   },
+   "parameters": {
+    "category": "department_store",
+    "japanese_name": "ファッションビル",
+    "width_meters": 42.0,
+    "depth_meters": 36.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 9,
+    "height_meters": 45.5,
+    "footprint_area_square_meters": 1512.0,
+    "gross_floor_area_square_meters": 13608.0,
+    "typical_floor_area_square_meters": 1512.0,
+    "core_area_ratio_of_typical_floor": 0.116,
+    "elevator_count": 5,
+    "stair_count": 2,
+    "escalator_count": 16,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 21172,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/department_store_fashion_building__small.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "ファッションビル",
+      "width_meters": 32.0,
+      "depth_meters": 28.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 7,
+      "height_meters": 36.5,
+      "footprint_area_square_meters": 896.0,
+      "gross_floor_area_square_meters": 6272.0,
+      "typical_floor_area_square_meters": 896.0,
+      "core_area_ratio_of_typical_floor": 0.176,
+      "elevator_count": 4,
+      "stair_count": 2,
+      "escalator_count": 12,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/department_store_fashion_building__large.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "ファッションビル",
+      "width_meters": 62.0,
+      "depth_meters": 48.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 11,
+      "height_meters": 54.5,
+      "footprint_area_square_meters": 2976.0,
+      "gross_floor_area_square_meters": 32736.0,
+      "typical_floor_area_square_meters": 2976.0,
+      "core_area_ratio_of_typical_floor": 0.065,
+      "elevator_count": 6,
+      "stair_count": 2,
+      "escalator_count": 20,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "department_store_luxury_flagship",
+   "category": "department_store",
+   "display_name": "Luxury store with brand fronts and layered eaves",
+   "japanese_name": "ラグジュアリーモール型百貨店",
+   "prototype": "Luxury store of a main shopping street: the base is a row of individual brand fronts of different heights and materials, the upper floors sit behind stacked metal eaves, the roof is a garden.",
+   "usd_file": "usd/department_store_luxury_flagship.usdc",
+   "size_limits": {
+    "width_meters": [
+     60,
+     140
+    ],
+    "depth_meters": [
+     45,
+     90
+    ],
+    "floor_count": [
+     8,
+     13
+    ]
+   },
+   "parameters": {
+    "category": "department_store",
+    "japanese_name": "ラグジュアリーモール型百貨店",
+    "width_meters": 100.0,
+    "depth_meters": 70.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 11,
+    "height_meters": 60.5,
+    "footprint_area_square_meters": 7000.0,
+    "gross_floor_area_square_meters": 77000.0,
+    "typical_floor_area_square_meters": 7000.0,
+    "core_area_ratio_of_typical_floor": 0.061,
+    "elevator_count": 8,
+    "stair_count": 4,
+    "escalator_count": 40,
+    "dwelling_unit_count": null,
+    "shop_unit_count": 16
+   },
+   "notes": [],
+   "triangle_count": 29268,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/department_store_luxury_flagship__small.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "ラグジュアリーモール型百貨店",
+      "width_meters": 64.0,
+      "depth_meters": 48.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 8,
+      "height_meters": 45.5,
+      "footprint_area_square_meters": 3072.0,
+      "gross_floor_area_square_meters": 24576.0,
+      "typical_floor_area_square_meters": 3072.0,
+      "core_area_ratio_of_typical_floor": 0.096,
+      "elevator_count": 4,
+      "stair_count": 4,
+      "escalator_count": 14,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 10
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/department_store_luxury_flagship__large.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "ラグジュアリーモール型百貨店",
+      "width_meters": 132.0,
+      "depth_meters": 84.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 13,
+      "height_meters": 70.5,
+      "footprint_area_square_meters": 11088.0,
+      "gross_floor_area_square_meters": 144144.0,
+      "typical_floor_area_square_meters": 11088.0,
+      "core_area_ratio_of_typical_floor": 0.043,
+      "elevator_count": 8,
+      "stair_count": 4,
+      "escalator_count": 72,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 19
+     }
+    }
+   }
+  },
+  {
+   "template_key": "department_store_urban_core",
+   "category": "department_store",
+   "display_name": "Station complex with urban core and pedestrian deck",
+   "japanese_name": "駅前複合施設（アーバンコア）",
+   "prototype": "Station-front complex: shops on two levels along a pedestrian deck, a glazed drum with escalators that links street, deck and roof terrace, pleated glass floors above and an observation deck on the roof.",
+   "usd_file": "usd/department_store_urban_core.usdc",
+   "size_limits": {
+    "width_meters": [
+     60,
+     120
+    ],
+    "depth_meters": [
+     44,
+     80
+    ],
+    "floor_count": [
+     8,
+     16
+    ]
+   },
+   "parameters": {
+    "category": "department_store",
+    "japanese_name": "駅前複合施設（アーバンコア）",
+    "width_meters": 80.0,
+    "depth_meters": 56.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 12,
+    "height_meters": 63.0,
+    "footprint_area_square_meters": 4480.0,
+    "gross_floor_area_square_meters": 44160.0,
+    "typical_floor_area_square_meters": 3360.0,
+    "core_area_ratio_of_typical_floor": 0.109,
+    "elevator_count": 6,
+    "stair_count": 4,
+    "escalator_count": 34,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [
+    "Shops on floors 1-6 with the pedestrian deck at the second floor; offices or hotel above; roof observation deck."
+   ],
+   "triangle_count": 61752,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/department_store_urban_core__small.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "駅前複合施設（アーバンコア）",
+      "width_meters": 62.0,
+      "depth_meters": 46.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 9,
+      "height_meters": 48.6,
+      "footprint_area_square_meters": 2852.0,
+      "gross_floor_area_square_meters": 19840.0,
+      "typical_floor_area_square_meters": 1984.0,
+      "core_area_ratio_of_typical_floor": 0.167,
+      "elevator_count": 4,
+      "stair_count": 4,
+      "escalator_count": 24,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/department_store_urban_core__large.usdc",
+     "parameters": {
+      "category": "department_store",
+      "japanese_name": "駅前複合施設（アーバンコア）",
+      "width_meters": 112.0,
+      "depth_meters": 72.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 16,
+      "height_meters": 82.2,
+      "footprint_area_square_meters": 8064.0,
+      "gross_floor_area_square_meters": 109312.0,
+      "typical_floor_area_square_meters": 6496.0,
+      "core_area_ratio_of_typical_floor": 0.071,
+      "elevator_count": 8,
+      "stair_count": 4,
+      "escalator_count": 72,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "retail_zakkyo_building",
+   "category": "retail",
+   "display_name": "Multi-tenant pencil building (zakkyo)",
+   "japanese_name": "雑居ビル",
+   "prototype": "Narrow multi-tenant building on a small lot: one bar, clinic or shop per floor, a sign on every floor and a projecting sign column, glazed street stair with one elevator, rooftop billboard, water tank and outdoor units.",
+   "usd_file": "usd/retail_zakkyo_building.usdc",
+   "size_limits": {
+    "width_meters": [
+     6,
+     14
+    ],
+    "depth_meters": [
+     11,
+     28
+    ],
+    "floor_count": [
+     4,
+     11
+    ]
+   },
+   "parameters": {
+    "category": "retail",
+    "japanese_name": "雑居ビル",
+    "width_meters": 8.0,
+    "depth_meters": 16.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 8,
+    "height_meters": 33.0,
+    "footprint_area_square_meters": 128.0,
+    "gross_floor_area_square_meters": 1024.0,
+    "typical_floor_area_square_meters": 128.0,
+    "core_area_ratio_of_typical_floor": 0.21,
+    "elevator_count": 1,
+    "stair_count": 1,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": 8
+   },
+   "notes": [],
+   "triangle_count": 7632,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/retail_zakkyo_building__small.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "雑居ビル",
+      "width_meters": 6.5,
+      "depth_meters": 12.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 22.8,
+      "footprint_area_square_meters": 78.0,
+      "gross_floor_area_square_meters": 390.0,
+      "typical_floor_area_square_meters": 78.0,
+      "core_area_ratio_of_typical_floor": 0.345,
+      "elevator_count": 1,
+      "stair_count": 1,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 5
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/retail_zakkyo_building__large.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "雑居ビル",
+      "width_meters": 13.0,
+      "depth_meters": 24.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 10,
+      "height_meters": 39.8,
+      "footprint_area_square_meters": 312.0,
+      "gross_floor_area_square_meters": 3120.0,
+      "typical_floor_area_square_meters": 312.0,
+      "core_area_ratio_of_typical_floor": 0.107,
+      "elevator_count": 2,
+      "stair_count": 1,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 10
+     }
+    }
+   }
+  },
+  {
+   "template_key": "retail_shotengai_arcade",
+   "category": "retail",
+   "display_name": "Covered shopping street (shotengai arcade)",
+   "japanese_name": "アーケード商店街",
+   "prototype": "Shopping street under a translucent arched arcade roof: two rows of narrow two- and three-storey shophouses, each different, with awnings, noren, lanterns and entrance gates. width = street length.",
+   "usd_file": "usd/retail_shotengai_arcade.usdc",
+   "size_limits": {
+    "width_meters": [
+     40,
+     240
+    ],
+    "depth_meters": [
+     22,
+     40
+    ],
+    "floor_count": [
+     2,
+     3
+    ]
+   },
+   "parameters": {
+    "category": "retail",
+    "japanese_name": "アーケード商店街",
+    "width_meters": 96.0,
+    "depth_meters": 30.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 3,
+    "height_meters": 8.7,
+    "footprint_area_square_meters": 2623.3,
+    "gross_floor_area_square_meters": 4959.6,
+    "typical_floor_area_square_meters": 1951.3,
+    "core_area_ratio_of_typical_floor": 0.0,
+    "elevator_count": 0,
+    "stair_count": 32,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": 32
+   },
+   "notes": [
+    "width_meters is the length of the street; depth_meters spans both shop rows and the 7 m street between them."
+   ],
+   "triangle_count": 34828,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/retail_shotengai_arcade__small.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "アーケード商店街",
+      "width_meters": 48.0,
+      "depth_meters": 24.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 2,
+      "height_meters": 8.7,
+      "footprint_area_square_meters": 1049.2,
+      "gross_floor_area_square_meters": 1426.5,
+      "typical_floor_area_square_meters": 713.2,
+      "core_area_ratio_of_typical_floor": 0.0,
+      "elevator_count": 0,
+      "stair_count": 16,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 16
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/retail_shotengai_arcade__large.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "アーケード商店街",
+      "width_meters": 180.0,
+      "depth_meters": 34.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 3,
+      "height_meters": 8.7,
+      "footprint_area_square_meters": 5638.4,
+      "gross_floor_area_square_meters": 11069.8,
+      "typical_floor_area_square_meters": 4378.4,
+      "core_area_ratio_of_typical_floor": 0.0,
+      "elevator_count": 0,
+      "stair_count": 60,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 60
+     }
+    }
+   }
+  },
+  {
+   "template_key": "retail_terrace_mall",
+   "category": "retail",
+   "display_name": "Terraced open-air mall",
+   "japanese_name": "テラス型 低層商業施設",
+   "prototype": "Low-rise mall that steps back floor by floor: every level of shops opens onto a planted wooden deck, decks linked by outdoor stairs, a see-through elevator and inner escalators.",
+   "usd_file": "usd/retail_terrace_mall.usdc",
+   "size_limits": {
+    "width_meters": [
+     40,
+     120
+    ],
+    "depth_meters": [
+     30,
+     60
+    ],
+    "floor_count": [
+     2,
+     5
+    ]
+   },
+   "parameters": {
+    "category": "retail",
+    "japanese_name": "テラス型 低層商業施設",
+    "width_meters": 64.0,
+    "depth_meters": 40.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 4,
+    "height_meters": 20.9,
+    "footprint_area_square_meters": 2560.0,
+    "gross_floor_area_square_meters": 7808.0,
+    "typical_floor_area_square_meters": 1798.4,
+    "core_area_ratio_of_typical_floor": 0.055,
+    "elevator_count": 3,
+    "stair_count": 5,
+    "escalator_count": 6,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null
+   },
+   "notes": [],
+   "triangle_count": 13764,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/retail_terrace_mall__small.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "テラス型 低層商業施設",
+      "width_meters": 44.0,
+      "depth_meters": 32.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 3,
+      "height_meters": 16.7,
+      "footprint_area_square_meters": 1408.0,
+      "gross_floor_area_square_meters": 3413.5,
+      "typical_floor_area_square_meters": 1137.8,
+      "core_area_ratio_of_typical_floor": 0.087,
+      "elevator_count": 3,
+      "stair_count": 4,
+      "escalator_count": 4,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/retail_terrace_mall__large.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "テラス型 低層商業施設",
+      "width_meters": 104.0,
+      "depth_meters": 52.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 25.1,
+      "footprint_area_square_meters": 5408.0,
+      "gross_floor_area_square_meters": 19604.0,
+      "typical_floor_area_square_meters": 3920.8,
+      "core_area_ratio_of_typical_floor": 0.025,
+      "elevator_count": 3,
+      "stair_count": 6,
+      "escalator_count": 8,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null
+     }
+    }
+   }
+  },
+  {
+   "template_key": "retail_rooftop_park_mall",
+   "category": "retail",
+   "display_name": "Linear mall with rooftop park",
+   "japanese_name": "屋上公園型 低層モール",
+   "prototype": "Long low mall with open galleries to the street, outdoor stairs and escalators, a road passage through the ground floor and a public park with courts, lawns and pavilions on the roof under a row of steel arches. width = length.",
+   "usd_file": "usd/retail_rooftop_park_mall.usdc",
+   "size_limits": {
+    "width_meters": [
+     80,
+     330
+    ],
+    "depth_meters": [
+     22,
+     40
+    ],
+    "floor_count": [
+     2,
+     4
+    ]
+   },
+   "parameters": {
+    "category": "retail",
+    "japanese_name": "屋上公園型 低層モール",
+    "width_meters": 160.0,
+    "depth_meters": 30.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 3,
+    "height_meters": 20.8,
+    "footprint_area_square_meters": 4800.0,
+    "gross_floor_area_square_meters": 14400.0,
+    "typical_floor_area_square_meters": 4800.0,
+    "core_area_ratio_of_typical_floor": 0.051,
+    "elevator_count": 4,
+    "stair_count": 4,
+    "escalator_count": 6,
+    "dwelling_unit_count": null,
+    "shop_unit_count": 58
+   },
+   "notes": [
+    "width_meters is the length along the street. A road passage crosses the ground floor in the middle. The roof is a public park."
+   ],
+   "triangle_count": 27892,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/retail_rooftop_park_mall__small.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "屋上公園型 低層モール",
+      "width_meters": 90.0,
+      "depth_meters": 24.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 2,
+      "height_meters": 16.3,
+      "footprint_area_square_meters": 2160.0,
+      "gross_floor_area_square_meters": 4320.0,
+      "typical_floor_area_square_meters": 2160.0,
+      "core_area_ratio_of_typical_floor": 0.114,
+      "elevator_count": 4,
+      "stair_count": 4,
+      "escalator_count": 4,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 21
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/retail_rooftop_park_mall__large.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "屋上公園型 低層モール",
+      "width_meters": 300.0,
+      "depth_meters": 36.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 4,
+      "height_meters": 25.3,
+      "footprint_area_square_meters": 10800.0,
+      "gross_floor_area_square_meters": 43200.0,
+      "typical_floor_area_square_meters": 10800.0,
+      "core_area_ratio_of_typical_floor": 0.047,
+      "elevator_count": 8,
+      "stair_count": 6,
+      "escalator_count": 24,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 150
+     }
+    }
+   }
+  },
+  {
+   "template_key": "retail_flagship_boutique",
+   "category": "retail",
+   "display_name": "Flagship boutique with lattice glass facade",
+   "japanese_name": "旗艦店（ガラスファサード）",
+   "prototype": "Small flagship shop on a corner lot: clear glass on two sides behind a white diamond lattice, floors floating behind the glass, an open stair along the side wall and a sloped glass pavilion on the roof.",
+   "usd_file": "usd/retail_flagship_boutique.usdc",
+   "size_limits": {
+    "width_meters": [
+     9,
+     24
+    ],
+    "depth_meters": [
+     12,
+     36
+    ],
+    "floor_count": [
+     4,
+     9
+    ]
+   },
+   "parameters": {
+    "category": "retail",
+    "japanese_name": "旗艦店（ガラスファサード）",
+    "width_meters": 14.0,
+    "depth_meters": 22.0,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 7,
+    "height_meters": 33.8,
+    "footprint_area_square_meters": 308.0,
+    "gross_floor_area_square_meters": 2007.3,
+    "typical_floor_area_square_meters": 286.8,
+    "core_area_ratio_of_typical_floor": 0.303,
+    "elevator_count": 1,
+    "stair_count": 2,
+    "escalator_count": 0,
+    "dwelling_unit_count": null,
+    "shop_unit_count": 1
+   },
+   "notes": [],
+   "triangle_count": 5508,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/retail_flagship_boutique__small.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "旗艦店（ガラスファサード）",
+      "width_meters": 10.0,
+      "depth_meters": 16.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 25.4,
+      "footprint_area_square_meters": 160.0,
+      "gross_floor_area_square_meters": 723.8,
+      "typical_floor_area_square_meters": 144.8,
+      "core_area_ratio_of_typical_floor": 0.428,
+      "elevator_count": 1,
+      "stair_count": 1,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 1
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/retail_flagship_boutique__large.usdc",
+     "parameters": {
+      "category": "retail",
+      "japanese_name": "旗艦店（ガラスファサード）",
+      "width_meters": 22.0,
+      "depth_meters": 32.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 9,
+      "height_meters": 42.2,
+      "footprint_area_square_meters": 704.0,
+      "gross_floor_area_square_meters": 6047.6,
+      "typical_floor_area_square_meters": 672.0,
+      "core_area_ratio_of_typical_floor": 0.203,
+      "elevator_count": 2,
+      "stair_count": 2,
+      "escalator_count": 0,
+      "dwelling_unit_count": null,
+      "shop_unit_count": 1
+     }
+    }
+   }
+  },
+  {
+   "template_key": "stadium_round_arena",
+   "category": "stadium",
+   "display_name": "Round indoor arena (Madison Square Garden footprint)",
+   "japanese_name": "円形アリーナ",
+   "prototype": "Circular arena drum after Madison Square Garden in New York (about 130 m diameter, 46 m high): precast concrete panels with vertical ribs over a glazed base, two seating tiers around the event floor, ring concourses with escalators, stairs and elevators, a dished roof hung from a perimeter ring. The diameter is the smaller of width and depth.",
+   "usd_file": "usd/stadium_round_arena.usdc",
+   "size_limits": {
+    "width_meters": [
+     60,
+     260
+    ],
+    "depth_meters": [
+     60,
+     260
+    ],
+    "floor_count": [
+     3,
+     10
+    ]
+   },
+   "parameters": {
+    "category": "stadium",
+    "japanese_name": "円形アリーナ",
+    "width_meters": 129.5,
+    "depth_meters": 129.5,
+    "random_seed": 1
+   },
+   "metrics": {
+    "floor_count": 6,
+    "height_meters": 46.5,
+    "footprint_area_square_meters": 13171.3,
+    "gross_floor_area_square_meters": 36879.7,
+    "typical_floor_area_square_meters": 4741.7,
+    "core_area_ratio_of_typical_floor": 0.0,
+    "elevator_count": 4,
+    "stair_count": 4,
+    "escalator_count": 30,
+    "dwelling_unit_count": null,
+    "shop_unit_count": null,
+    "seat_count": 11645
+   },
+   "notes": [
+    "Round arena of 130 m diameter with about 11,600 seats in two tiers. The diameter is the smaller of width and depth. The front with the entrance canopy faces -Y."
+   ],
+   "triangle_count": 91200,
+   "size_variants": {
+    "small": {
+     "usd_file": "usd/size_variants/stadium_round_arena__small.usdc",
+     "parameters": {
+      "category": "stadium",
+      "japanese_name": "円形アリーナ",
+      "width_meters": 90.0,
+      "depth_meters": 90.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 5,
+      "height_meters": 39.5,
+      "footprint_area_square_meters": 6361.7,
+      "gross_floor_area_square_meters": 15522.6,
+      "typical_floor_area_square_meters": 2290.2,
+      "core_area_ratio_of_typical_floor": 0.0,
+      "elevator_count": 4,
+      "stair_count": 4,
+      "escalator_count": 24,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null,
+      "seat_count": 3904
+     }
+    },
+    "large": {
+     "usd_file": "usd/size_variants/stadium_round_arena__large.usdc",
+     "parameters": {
+      "category": "stadium",
+      "japanese_name": "円形アリーナ",
+      "width_meters": 200.0,
+      "depth_meters": 200.0,
+      "random_seed": 1
+     },
+     "metrics": {
+      "floor_count": 7,
+      "height_meters": 53.5,
+      "footprint_area_square_meters": 31415.9,
+      "gross_floor_area_square_meters": 99274.3,
+      "typical_floor_area_square_meters": 11309.7,
+      "core_area_ratio_of_typical_floor": 0.0,
+      "elevator_count": 4,
+      "stair_count": 4,
+      "escalator_count": 36,
+      "dwelling_unit_count": null,
+      "shop_unit_count": null,
+      "seat_count": 28849
+     }
+    }
+   }
+  }
+ ]
+}

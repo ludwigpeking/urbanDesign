@@ -1,0 +1,815 @@
+{
+ "jobs": [
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_center_core_tower__large.usdc",
+     "offset": [
+      32.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_center_core_tower.usdc",
+     "offset": [
+      110.4,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_center_core_tower__small.usdc",
+     "offset": [
+      170.2,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_center_core_tower_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_center_core_tower.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_center_core_tower_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_side_core_midrise__large.usdc",
+     "offset": [
+      27.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_side_core_midrise.usdc",
+     "offset": [
+      90.9,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_side_core_midrise__small.usdc",
+     "offset": [
+      130.5,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_side_core_midrise_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_side_core_midrise.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_side_core_midrise_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_double_core_slab__large.usdc",
+     "offset": [
+      0.0,
+      -15.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_double_core_slab.usdc",
+     "offset": [
+      0.0,
+      -55.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_double_core_slab__small.usdc",
+     "offset": [
+      0.0,
+      -91.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_double_core_slab_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_double_core_slab.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_double_core_slab_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_separated_core__large.usdc",
+     "offset": [
+      35.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_separated_core.usdc",
+     "offset": [
+      115.5,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_separated_core__small.usdc",
+     "offset": [
+      165.2,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_separated_core_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_separated_core.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_separated_core_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_mixed_use_supertall__large.usdc",
+     "offset": [
+      36.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_mixed_use_supertall.usdc",
+     "offset": [
+      126.2,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_mixed_use_supertall__small.usdc",
+     "offset": [
+      198.5,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_mixed_use_supertall_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_mixed_use_supertall.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_mixed_use_supertall_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_setback_terrace_tower__large.usdc",
+     "offset": [
+      50.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_setback_terrace_tower.usdc",
+     "offset": [
+      170.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\office_setback_terrace_tower__small.usdc",
+     "offset": [
+      255.5,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_setback_terrace_tower_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\office_setback_terrace_tower.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\office_setback_terrace_tower_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_tower_mansion__large.usdc",
+     "offset": [
+      22.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_tower_mansion.usdc",
+     "offset": [
+      77.4,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_tower_mansion__small.usdc",
+     "offset": [
+      123.0,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_tower_mansion_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_tower_mansion.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_tower_mansion_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_gallery_slab__large.usdc",
+     "offset": [
+      0.0,
+      -6.5
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_gallery_slab.usdc",
+     "offset": [
+      0.0,
+      -31.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_gallery_slab__small.usdc",
+     "offset": [
+      0.0,
+      -54.5
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_gallery_slab_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_gallery_slab.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_gallery_slab_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_danchi_walkup__large.usdc",
+     "offset": [
+      0.0,
+      -4.75
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_danchi_walkup.usdc",
+     "offset": [
+      0.0,
+      -26.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_danchi_walkup__small.usdc",
+     "offset": [
+      0.0,
+      -46.75
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_danchi_walkup_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_danchi_walkup.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_danchi_walkup_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_luxury_tower__large.usdc",
+     "offset": [
+      24.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_luxury_tower.usdc",
+     "offset": [
+      84.8,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_luxury_tower__small.usdc",
+     "offset": [
+      134.8,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_luxury_tower_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_luxury_tower.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_luxury_tower_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_terraced_court__large.usdc",
+     "offset": [
+      42.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_terraced_court.usdc",
+     "offset": [
+      141.4,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\residential_terraced_court__small.usdc",
+     "offset": [
+      210.0,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_terraced_court_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\residential_terraced_court.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\residential_terraced_court_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_terminal__large.usdc",
+     "offset": [
+      70.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_terminal.usdc",
+     "offset": [
+      234.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_terminal__small.usdc",
+     "offset": [
+      342.5,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_terminal_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_terminal.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_terminal_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_classic__large.usdc",
+     "offset": [
+      50.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_classic.usdc",
+     "offset": [
+      171.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_classic__small.usdc",
+     "offset": [
+      259.2,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_classic_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_classic.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_classic_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_fashion_building__large.usdc",
+     "offset": [
+      31.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_fashion_building.usdc",
+     "offset": [
+      104.7,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_fashion_building__small.usdc",
+     "offset": [
+      156.4,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_fashion_building_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_fashion_building.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_fashion_building_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_luxury_flagship__large.usdc",
+     "offset": [
+      66.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_luxury_flagship.usdc",
+     "offset": [
+      228.2,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_luxury_flagship__small.usdc",
+     "offset": [
+      345.2,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_luxury_flagship_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_luxury_flagship.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_luxury_flagship_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_urban_core__large.usdc",
+     "offset": [
+      56.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_urban_core.usdc",
+     "offset": [
+      191.2,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\department_store_urban_core__small.usdc",
+     "offset": [
+      290.2,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_urban_core_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\department_store_urban_core.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\department_store_urban_core_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_zakkyo_building__large.usdc",
+     "offset": [
+      6.5,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_zakkyo_building.usdc",
+     "offset": [
+      29.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_zakkyo_building__small.usdc",
+     "offset": [
+      48.25,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_zakkyo_building_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_zakkyo_building.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_zakkyo_building_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_shotengai_arcade__large.usdc",
+     "offset": [
+      0.0,
+      -17.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_shotengai_arcade.usdc",
+     "offset": [
+      0.0,
+      -61.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_shotengai_arcade__small.usdc",
+     "offset": [
+      0.0,
+      -100.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_shotengai_arcade_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_shotengai_arcade.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_shotengai_arcade_street.png",
+   "view": "street",
+   "samples": 64,
+   "camera": {
+    "position": [
+     -55.0,
+     -0.9,
+     1.7
+    ],
+    "target": [
+     -18.0,
+     0.4,
+     3.4
+    ],
+    "lens": 20
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_terrace_mall__large.usdc",
+     "offset": [
+      52.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_terrace_mall.usdc",
+     "offset": [
+      172.4,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_terrace_mall__small.usdc",
+     "offset": [
+      248.8,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_terrace_mall_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_terrace_mall.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_terrace_mall_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_rooftop_park_mall__large.usdc",
+     "offset": [
+      0.0,
+      -18.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_rooftop_park_mall.usdc",
+     "offset": [
+      0.0,
+      -63.6
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_rooftop_park_mall__small.usdc",
+     "offset": [
+      0.0,
+      -102.6
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_rooftop_park_mall_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_rooftop_park_mall.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_rooftop_park_mall_street.png",
+   "view": "street",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_flagship_boutique__large.usdc",
+     "offset": [
+      11.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_flagship_boutique.usdc",
+     "offset": [
+      41.0,
+      0.0
+     ]
+    },
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\size_variants\\retail_flagship_boutique__small.usdc",
+     "offset": [
+      65.0,
+      0.0
+     ]
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_flagship_boutique_sizes.png",
+   "view": "overview",
+   "samples": 64
+  },
+  {
+   "files": [
+    {
+     "path": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\usd\\retail_flagship_boutique.usdc"
+    }
+   ],
+   "output": "C:\\Users\\qli\\Desktop\\IT\\2607_BetterBeijing\\building_templates\\previews\\retail_flagship_boutique_street.png",
+   "view": "street",
+   "samples": 64
+  }
+ ]
+}

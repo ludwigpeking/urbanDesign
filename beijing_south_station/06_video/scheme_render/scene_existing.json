@@ -1,0 +1,354 @@
+{
+ "sketch_name": "existing",
+ "materials": [
+  {
+   "kind": "model",
+   "color": "#c3c7ca",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.9,
+   "emissive_strength": 0.0,
+   "name": "aluminium",
+   "triangle_count": 1936
+  },
+  {
+   "kind": "model",
+   "color": "#f2f2ea",
+   "opacity": 0.55,
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "arcade_roof_translucent",
+   "triangle_count": 48
+  },
+  {
+   "kind": "model",
+   "color": "#3d3f43",
+   "opacity": 1.0,
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "asphalt",
+   "triangle_count": 48
+  },
+  {
+   "kind": "block",
+   "color": "#3a86c8",
+   "opacity": 0.45,
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "block_3a86c8_045",
+   "triangle_count": 140
+  },
+  {
+   "kind": "block",
+   "color": "#3b2f5c",
+   "opacity": 1.0,
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "block_3b2f5c_100",
+   "triangle_count": 7440
+  },
+  {
+   "kind": "block",
+   "color": "#6c757d",
+   "opacity": 1.0,
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "block_6c757d_100",
+   "triangle_count": 2800
+  },
+  {
+   "kind": "block",
+   "color": "#8d99ae",
+   "opacity": 0.45,
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "block_8d99ae_045",
+   "triangle_count": 132
+  },
+  {
+   "kind": "model",
+   "color": "#1d1e21",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.6,
+   "emissive_strength": 0.0,
+   "name": "car_black",
+   "triangle_count": 24
+  },
+  {
+   "kind": "model",
+   "color": "#2c4f8a",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.6,
+   "emissive_strength": 0.0,
+   "name": "car_blue",
+   "triangle_count": 24
+  },
+  {
+   "kind": "model",
+   "color": "#a52a25",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.6,
+   "emissive_strength": 0.0,
+   "name": "car_red",
+   "triangle_count": 24
+  },
+  {
+   "kind": "model",
+   "color": "#a9adb1",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.8,
+   "emissive_strength": 0.0,
+   "name": "car_silver",
+   "triangle_count": 72
+  },
+  {
+   "kind": "model",
+   "color": "#e3b21a",
+   "opacity": 1.0,
+   "roughness": 0.35,
+   "metallic": 0.4,
+   "emissive_strength": 0.0,
+   "name": "car_taxi_yellow",
+   "triangle_count": 24
+  },
+  {
+   "kind": "model",
+   "color": "#f1f1ee",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.4,
+   "emissive_strength": 0.0,
+   "name": "car_white",
+   "triangle_count": 24
+  },
+  {
+   "kind": "model",
+   "color": "#b9b6ae",
+   "opacity": 1.0,
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "concrete",
+   "triangle_count": 184
+  },
+  {
+   "kind": "context",
+   "color": "#d9d5cc",
+   "opacity": 1.0,
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "context_buildings",
+   "triangle_count": 66742
+  },
+  {
+   "kind": "model",
+   "color": "#2b2d30",
+   "opacity": 1.0,
+   "roughness": 0.4,
+   "metallic": 0.8,
+   "emissive_strength": 0.0,
+   "name": "dark_metal",
+   "triangle_count": 384
+  },
+  {
+   "kind": "model",
+   "color": "#2f4148",
+   "opacity": 0.5,
+   "roughness": 0.05,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "glass_dark",
+   "triangle_count": 4416
+  },
+  {
+   "kind": "model",
+   "color": "#6f8f9c",
+   "opacity": 0.32,
+   "roughness": 0.04,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "glass_office",
+   "triangle_count": 1080
+  },
+  {
+   "kind": "model",
+   "color": "#141414",
+   "opacity": 1.0,
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "handrail_black",
+   "triangle_count": 384
+  },
+  {
+   "kind": "model",
+   "color": "#33373c",
+   "opacity": 1.0,
+   "roughness": 0.35,
+   "metallic": 0.6,
+   "emissive_strength": 0.0,
+   "name": "panel_dark",
+   "triangle_count": 5616
+  },
+  {
+   "kind": "model",
+   "color": "#eceded",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.1,
+   "emissive_strength": 0.0,
+   "name": "panel_white",
+   "triangle_count": 13008
+  },
+  {
+   "kind": "model",
+   "color": "#bdb7aa",
+   "opacity": 1.0,
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "paving",
+   "triangle_count": 232
+  },
+  {
+   "kind": "model",
+   "color": "#35506e",
+   "opacity": 1.0,
+   "roughness": 0.12,
+   "metallic": 0.5,
+   "emissive_strength": 0.0,
+   "name": "photovoltaic_glass",
+   "triangle_count": 2304
+  },
+  {
+   "kind": "model",
+   "color": "#f0f0ec",
+   "opacity": 1.0,
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "road_marking",
+   "triangle_count": 824
+  },
+  {
+   "kind": "model",
+   "color": "#d9d3c6",
+   "opacity": 1.0,
+   "roughness": 0.5,
+   "metallic": 0.3,
+   "emissive_strength": 0.0,
+   "name": "roof_metal_beige",
+   "triangle_count": 4608
+  },
+  {
+   "kind": "model",
+   "color": "#1f58a8",
+   "opacity": 1.0,
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissive_strength": 0.35,
+   "name": "sign_blue",
+   "triangle_count": 96
+  },
+  {
+   "kind": "model",
+   "color": "#f4f4f0",
+   "opacity": 1.0,
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissive_strength": 0.35,
+   "name": "sign_white",
+   "triangle_count": 12
+  },
+  {
+   "kind": "model",
+   "color": "#d0d2d4",
+   "opacity": 1.0,
+   "roughness": 0.18,
+   "metallic": 1.0,
+   "emissive_strength": 0.0,
+   "name": "stainless",
+   "triangle_count": 1904
+  },
+  {
+   "kind": "model",
+   "color": "#e6e6e3",
+   "opacity": 1.0,
+   "roughness": 0.45,
+   "metallic": 0.3,
+   "emissive_strength": 0.0,
+   "name": "steel_painted_white",
+   "triangle_count": 13616
+  },
+  {
+   "kind": "model",
+   "color": "#a8a39b",
+   "opacity": 1.0,
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "stone_granite",
+   "triangle_count": 128
+  },
+  {
+   "kind": "model",
+   "color": "#d8cfbd",
+   "opacity": 1.0,
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "stone_light",
+   "triangle_count": 88
+  },
+  {
+   "kind": "model",
+   "color": "#e9c21c",
+   "opacity": 1.0,
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "tactile_yellow",
+   "triangle_count": 488
+  },
+  {
+   "kind": "model",
+   "color": "#8a5f3c",
+   "opacity": 1.0,
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissive_strength": 0.0,
+   "name": "wood",
+   "triangle_count": 192
+  }
+ ],
+ "ground_extent_meters": {
+  "west": -1500,
+  "east": 1500,
+  "south": -1500,
+  "north": 1500
+ },
+ "ground_photo_file_name": "beijing_south.jpg",
+ "proposal_bounds_meters": {
+  "minimum": [
+   -515.5,
+   -420.8,
+   -11.3
+  ],
+  "maximum": [
+   337.4,
+   326.4,
+   180.0
+  ]
+ }
+}

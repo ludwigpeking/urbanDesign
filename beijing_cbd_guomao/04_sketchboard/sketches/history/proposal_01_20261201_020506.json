@@ -1,0 +1,1266 @@
+{
+ "protocol_version": 1,
+ "sketch_name": "proposal_01",
+ "sketch_role": "proposal",
+ "description": "",
+ "site_key": "beijing_cbd",
+ "coordinate_frame": "x = metres east, y = metres north of the Guomao interchange (UTM 50N minus origin, see site_config.json). Elevations are metres above street level.",
+ "levels": [
+  {
+   "key": "B2",
+   "label": "B2 · Metro platforms / basement",
+   "elevation_meters": -14,
+   "floor_height_meters": 7
+  },
+  {
+   "key": "B1",
+   "label": "B1 · Underground concourse",
+   "elevation_meters": -7,
+   "floor_height_meters": 7
+  },
+  {
+   "key": "G",
+   "label": "G · Street",
+   "elevation_meters": 0,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "L2",
+   "label": "L2 · Podium / skywalk",
+   "elevation_meters": 6,
+   "floor_height_meters": 6
+  }
+ ],
+ "elements": [
+  {
+   "id": "driveway_001",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -21.61,
+     -532.92
+    ],
+    [
+     -9.22,
+     1795.51
+    ]
+   ],
+   "width_meters": 21
+  },
+  {
+   "id": "driveway_002",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     1993.68,
+     -32.72
+    ],
+    [
+     -2007.93,
+     32.26
+    ]
+   ],
+   "width_meters": 21
+  },
+  {
+   "id": "driveway_003",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -1970.35,
+     67.28
+    ],
+    [
+     655.42,
+     41
+    ]
+   ],
+   "width_meters": 14
+  },
+  {
+   "id": "driveway_004",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -1817.45,
+     -18.06
+    ],
+    [
+     2043.78,
+     -73.49
+    ]
+   ],
+   "width_meters": 14
+  },
+  {
+   "id": "driveway_005",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -116.9,
+     -202.58
+    ],
+    [
+     -88.14,
+     314.65
+    ],
+    [
+     76.91,
+     314.65
+    ],
+    [
+     69.77,
+     -206.7
+    ],
+    [
+     -116.9,
+     -202.58
+    ]
+   ],
+   "width_meters": 14
+  },
+  {
+   "id": "building_006",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -91.45,
+     58.79
+    ],
+    [
+     -31.58,
+     57.57
+    ],
+    [
+     -30.97,
+     87.11
+    ],
+    [
+     -90.85,
+     88.33
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "department_store_luxury_flagship"
+  },
+  {
+   "id": "building_007",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -80.03,
+     305.31
+    ],
+    [
+     -29.65,
+     305.04
+    ],
+    [
+     -29.85,
+     267.97
+    ],
+    [
+     -80.23,
+     268.24
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_flagship_boutique"
+  },
+  {
+   "id": "building_008",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -89.09,
+     110.19
+    ],
+    [
+     -32.58,
+     108.32
+    ],
+    [
+     -31.23,
+     149.22
+    ],
+    [
+     -87.74,
+     151.09
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_zakkyo_building"
+  },
+  {
+   "id": "building_009",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -87.05,
+     154.68
+    ],
+    [
+     -80.54,
+     264.92
+    ],
+    [
+     -31.23,
+     264.22
+    ],
+    [
+     -32.39,
+     152.82
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_rooftop_park_mall"
+  },
+  {
+   "id": "building_010",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -1.87,
+     303.76
+    ],
+    [
+     -3.29,
+     57.26
+    ],
+    [
+     62.88,
+     56.93
+    ],
+    [
+     65.71,
+     304.21
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_rooftop_park_mall"
+  },
+  {
+   "id": "building_011",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -92.64,
+     38.59
+    ],
+    [
+     -32.4,
+     37.66
+    ],
+    [
+     -32.78,
+     13.44
+    ],
+    [
+     -93.01,
+     14.37
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_zakkyo_building"
+  },
+  {
+   "id": "building_012",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -94.73,
+     -13.04
+    ],
+    [
+     -32.63,
+     -13.97
+    ],
+    [
+     -32.94,
+     -34.24
+    ],
+    [
+     -95.04,
+     -33.31
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_zakkyo_building"
+  },
+  {
+   "id": "building_013",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -113.11,
+     37.89
+    ],
+    [
+     -178.69,
+     39.05
+    ],
+    [
+     -179.1,
+     16.28
+    ],
+    [
+     -113.51,
+     15.12
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_shotengai_arcade"
+  },
+  {
+   "id": "building_014",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -184.97,
+     38.59
+    ],
+    [
+     -264.51,
+     39.98
+    ],
+    [
+     -264.92,
+     16.55
+    ],
+    [
+     -185.38,
+     15.16
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_rooftop_park_mall"
+  },
+  {
+   "id": "building_015",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -271.72,
+     39.29
+    ],
+    [
+     -326.38,
+     40.45
+    ],
+    [
+     -326.83,
+     19.36
+    ],
+    [
+     -272.17,
+     18.2
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_rooftop_park_mall"
+  },
+  {
+   "id": "building_016",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -2.82,
+     36.57
+    ],
+    [
+     62.34,
+     36.57
+    ],
+    [
+     62.34,
+     13.02
+    ],
+    [
+     -2.82,
+     13.02
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_zakkyo_building"
+  },
+  {
+   "id": "building_017",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -4.41,
+     -14.25
+    ],
+    [
+     61.99,
+     -15.31
+    ],
+    [
+     61.67,
+     -35.34
+    ],
+    [
+     -4.73,
+     -34.28
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_zakkyo_building"
+  },
+  {
+   "id": "building_018",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -98.52,
+     -52.73
+    ],
+    [
+     -104.92,
+     -171.88
+    ],
+    [
+     -33.21,
+     -174.28
+    ],
+    [
+     -32.41,
+     -53.26
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "department_store_urban_core"
+  },
+  {
+   "id": "building_019",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -5.25,
+     -53.4
+    ],
+    [
+     -7.38,
+     -176.55
+    ],
+    [
+     60.33,
+     -177.35
+    ],
+    [
+     62.73,
+     -53.94
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_terrace_mall"
+  },
+  {
+   "id": "building_020",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -326.6,
+     -8.43
+    ],
+    [
+     -115.5,
+     -11.79
+    ],
+    [
+     -115.83,
+     -32.93
+    ],
+    [
+     -326.93,
+     -29.57
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_zakkyo_building"
+  },
+  {
+   "id": "building_021",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     86.11,
+     35.58
+    ],
+    [
+     217.33,
+     32.77
+    ],
+    [
+     216.86,
+     10.66
+    ],
+    [
+     85.64,
+     13.47
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_shotengai_arcade"
+  },
+  {
+   "id": "building_022",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     84.11,
+     -16.19
+    ],
+    [
+     214.52,
+     -17.79
+    ],
+    [
+     214.28,
+     -37.46
+    ],
+    [
+     83.86,
+     -35.85
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 5,
+   "building_template": "retail_shotengai_arcade"
+  },
+  {
+   "id": "building_023",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -325.66,
+     39.19
+    ],
+    [
+     -276.08,
+     38.93
+    ],
+    [
+     -276.19,
+     18.39
+    ],
+    [
+     -325.77,
+     18.66
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_double_core_slab"
+  },
+  {
+   "id": "building_024",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -326.65,
+     -8.6
+    ],
+    [
+     -277.07,
+     -8.86
+    ],
+    [
+     -277.18,
+     -29.4
+    ],
+    [
+     -326.76,
+     -29.13
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_polygon_setback_tower"
+  },
+  {
+   "id": "building_025",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -165.66,
+     -12.06
+    ],
+    [
+     -116.08,
+     -12.32
+    ],
+    [
+     -116.19,
+     -32.86
+    ],
+    [
+     -165.77,
+     -32.59
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_double_core_slab"
+  },
+  {
+   "id": "building_026",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -263.68,
+     38.51
+    ],
+    [
+     -214.1,
+     38.25
+    ],
+    [
+     -214.21,
+     17.71
+    ],
+    [
+     -263.79,
+     17.98
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_polygon_setback_tower"
+  },
+  {
+   "id": "building_027",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -244.22,
+     -10.53
+    ],
+    [
+     -194.64,
+     -10.79
+    ],
+    [
+     -194.75,
+     -31.33
+    ],
+    [
+     -244.33,
+     -31.06
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_double_core_slab"
+  },
+  {
+   "id": "building_028",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -163.38,
+     37.11
+    ],
+    [
+     -113.8,
+     36.85
+    ],
+    [
+     -113.91,
+     16.31
+    ],
+    [
+     -163.49,
+     16.58
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_polygon_curtain_tower"
+  },
+  {
+   "id": "building_029",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -83.87,
+     36.77
+    ],
+    [
+     -34.29,
+     36.51
+    ],
+    [
+     -34.4,
+     15.97
+    ],
+    [
+     -83.98,
+     16.24
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_032",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -82.58,
+     130.38
+    ],
+    [
+     -33,
+     130.12
+    ],
+    [
+     -33.11,
+     109.58
+    ],
+    [
+     -82.69,
+     109.85
+    ]
+   ],
+   "program": "office",
+   "floor_count": 50,
+   "building_template": "office_mixed_use_supertall"
+  },
+  {
+   "id": "building_033",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -82.99,
+     176.65
+    ],
+    [
+     -33.41,
+     176.39
+    ],
+    [
+     -33.52,
+     155.85
+    ],
+    [
+     -83.1,
+     156.12
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_035",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -80.66,
+     304.21
+    ],
+    [
+     -31.08,
+     303.95
+    ],
+    [
+     -31.19,
+     283.41
+    ],
+    [
+     -80.77,
+     283.68
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_center_core_tower"
+  },
+  {
+   "id": "building_036",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     1.21,
+     302.51
+    ],
+    [
+     50.79,
+     302.25
+    ],
+    [
+     50.68,
+     281.71
+    ],
+    [
+     1.1,
+     281.98
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_037",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     0.1,
+     174.76
+    ],
+    [
+     49.68,
+     174.5
+    ],
+    [
+     49.57,
+     153.96
+    ],
+    [
+     -0.01,
+     154.23
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_038",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -0.66,
+     237.14
+    ],
+    [
+     48.92,
+     236.88
+    ],
+    [
+     48.81,
+     216.34
+    ],
+    [
+     -0.77,
+     216.61
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_039",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     2.15,
+     124.4
+    ],
+    [
+     51.73,
+     124.14
+    ],
+    [
+     51.62,
+     103.6
+    ],
+    [
+     2.04,
+     103.87
+    ]
+   ],
+   "program": "office",
+   "floor_count": 60,
+   "building_template": "office_mixed_use_supertall"
+  },
+  {
+   "id": "building_041",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -0.42,
+     34.18
+    ],
+    [
+     49.16,
+     33.92
+    ],
+    [
+     49.05,
+     13.38
+    ],
+    [
+     -0.53,
+     13.65
+    ]
+   ],
+   "program": "office",
+   "floor_count": 40,
+   "building_template": "office_mixed_use_supertall"
+  },
+  {
+   "id": "building_042",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -1.88,
+     -13.73
+    ],
+    [
+     47.7,
+     -13.99
+    ],
+    [
+     47.59,
+     -34.53
+    ],
+    [
+     -1.99,
+     -34.26
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_043",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -83.52,
+     -54.64
+    ],
+    [
+     -33.94,
+     -54.9
+    ],
+    [
+     -34.05,
+     -75.44
+    ],
+    [
+     -83.63,
+     -75.17
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_044",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -2.7,
+     -55.29
+    ],
+    [
+     46.88,
+     -55.55
+    ],
+    [
+     46.77,
+     -76.09
+    ],
+    [
+     -2.81,
+     -75.82
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_045",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -83.98,
+     -149.06
+    ],
+    [
+     -34.4,
+     -149.32
+    ],
+    [
+     -34.51,
+     -169.86
+    ],
+    [
+     -84.09,
+     -169.59
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_center_core_tower"
+  },
+  {
+   "id": "building_046",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     88.97,
+     -14.27
+    ],
+    [
+     138.55,
+     -14.53
+    ],
+    [
+     138.44,
+     -35.07
+    ],
+    [
+     88.86,
+     -34.8
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_double_core_slab"
+  },
+  {
+   "id": "building_047",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     10.49,
+     -167.57
+    ],
+    [
+     60.07,
+     -167.83
+    ],
+    [
+     59.96,
+     -188.37
+    ],
+    [
+     10.38,
+     -188.1
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_center_core_tower"
+  },
+  {
+   "id": "building_048",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     86.81,
+     35.5
+    ],
+    [
+     136.39,
+     35.24
+    ],
+    [
+     136.28,
+     14.7
+    ],
+    [
+     86.7,
+     14.97
+    ]
+   ],
+   "program": "office",
+   "floor_count": 40,
+   "building_template": "office_setback_terrace_tower"
+  },
+  {
+   "id": "building_049",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     166.23,
+     32.75
+    ],
+    [
+     215.81,
+     32.49
+    ],
+    [
+     215.7,
+     11.95
+    ],
+    [
+     166.12,
+     12.22
+    ]
+   ],
+   "program": "office",
+   "floor_count": 15,
+   "building_template": "office_center_core_tower"
+  },
+  {
+   "id": "building_050",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     163.37,
+     -17.61
+    ],
+    [
+     212.95,
+     -17.87
+    ],
+    [
+     212.84,
+     -38.41
+    ],
+    [
+     163.26,
+     -38.14
+    ]
+   ],
+   "program": "office",
+   "floor_count": 25,
+   "building_template": "office_setback_terrace_tower"
+  }
+ ],
+ "layer_settings": {
+  "visibility": {
+   "aerial": true,
+   "sketch": true,
+   "existingStation": true,
+   "existingRail": true,
+   "contextBuildings": true,
+   "contextRoads": false,
+   "metro": true,
+   "otherLevels": true,
+   "labels": false,
+   "grid": true
+  },
+  "locks": {
+   "sketch": false,
+   "existingStation": false,
+   "existingRail": false
+  },
+  "hidden_element_types": {},
+  "locked_element_types": {},
+  "aerial_opacity": 0.75,
+  "other_levels_opacity": 0.3
+ },
+ "demolished_existing_element_ids": [],
+ "demolished_context_building_ids": [],
+ "modified_time": "2026-12-01T02:02:16"
+}

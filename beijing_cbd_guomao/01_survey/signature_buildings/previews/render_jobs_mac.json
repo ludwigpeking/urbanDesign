@@ -1,0 +1,510 @@
+{
+ "jobs": [
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/citic_tower.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/citic_tower.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     872.2881,
+     -1208.9607,
+     585.2193
+    ],
+    "target": [
+     0.0,
+     0.0,
+     263.85
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/china_world_trade_center_tower_3a.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/china_world_trade_center_tower_3a.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     545.49,
+     -756.0300000000001,
+     365.97
+    ],
+    "target": [
+     0.0,
+     0.0,
+     165.0
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/china_world_trade_center_tower_3b.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/china_world_trade_center_tower_3b.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     488.62679999999995,
+     -677.2196,
+     327.8204
+    ],
+    "target": [
+     0.0,
+     0.0,
+     147.8
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/cctv_headquarters.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/cctv_headquarters.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     -421.09159999999997,
+     -509.385,
+     266.51959999999997
+    ],
+    "target": [
+     0.0,
+     0.0,
+     117.1
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/tvcc_mandarin_oriental.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/tvcc_mandarin_oriental.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     262.82699999999994,
+     -364.269,
+     176.331
+    ],
+    "target": [
+     0.0,
+     0.0,
+     79.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/china_world_tower_1.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/china_world_tower_1.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     256.215,
+     -355.105,
+     171.89499999999998
+    ],
+    "target": [
+     0.0,
+     0.0,
+     77.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/china_world_tower_2.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/china_world_tower_2.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     256.215,
+     -355.105,
+     171.89499999999998
+    ],
+    "target": [
+     0.0,
+     0.0,
+     77.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/beijing_yintai_centre.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/beijing_yintai_centre.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     413.0847,
+     -572.5209000000001,
+     277.1391
+    ],
+    "target": [
+     0.0,
+     0.0,
+     124.95
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/fortune_financial_center.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/fortune_financial_center.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     438.04499999999996,
+     -607.115,
+     293.885
+    ],
+    "target": [
+     0.0,
+     0.0,
+     132.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/jing_guang_centre.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/jing_guang_centre.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     416.2079999999999,
+     -416.2079999999999,
+     230.67199999999997
+    ],
+    "target": [
+     0.0,
+     0.0,
+     104.0
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/beijing_tv_centre.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/beijing_tv_centre.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     395.067,
+     -547.5490000000001,
+     265.051
+    ],
+    "target": [
+     0.0,
+     0.0,
+     119.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/peoples_daily_new_headquarters.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/peoples_daily_new_headquarters.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     297.04409999999996,
+     -411.6927,
+     199.2873
+    ],
+    "target": [
+     0.0,
+     0.0,
+     89.85
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/samsung_china_headquarters.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/samsung_china_headquarters.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     429.78,
+     -595.6600000000001,
+     288.34000000000003
+    ],
+    "target": [
+     0.0,
+     0.0,
+     130.0
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/cp_center_zhengda.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/cp_center_zhengda.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     393.41399999999993,
+     -545.2579999999999,
+     263.942
+    ],
+    "target": [
+     0.0,
+     0.0,
+     119.0
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/sunshine_insurance_headquarters.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/sunshine_insurance_headquarters.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     338.86499999999995,
+     -469.65500000000003,
+     227.345
+    ],
+    "target": [
+     0.0,
+     0.0,
+     102.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/taikang_headquarters.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/taikang_headquarters.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     369.2802,
+     -511.80940000000004,
+     247.75060000000002
+    ],
+    "target": [
+     0.0,
+     0.0,
+     111.7
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/china_life_financial_center.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/china_life_financial_center.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     310.76399999999995,
+     -430.70799999999997,
+     208.49199999999996
+    ],
+    "target": [
+     0.0,
+     0.0,
+     94.0
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/zhongxiu_tower.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/zhongxiu_tower.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     381.84299999999996,
+     -529.221,
+     256.179
+    ],
+    "target": [
+     0.0,
+     0.0,
+     115.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/beijing_kerry_centre.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/beijing_kerry_centre.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     204.97199999999995,
+     -284.084,
+     137.516
+    ],
+    "target": [
+     0.0,
+     0.0,
+     62.0
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/sk_tower.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/sk_tower.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     219.84899999999996,
+     -304.70300000000003,
+     147.497
+    ],
+    "target": [
+     0.0,
+     0.0,
+     66.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/china_central_place.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/china_central_place.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     391.71141,
+     -542.8982700000001,
+     227.81473
+    ],
+    "target": [
+     0.0,
+     0.0,
+     83.5
+    ],
+    "lens": 50
+   }
+  },
+  {
+   "files": [
+    {
+     "path": "/Users/liq/BetterBeijing/beijing_cbd_guomao/usd/signature_buildings/jianwai_soho.usdc"
+    }
+   ],
+   "output": "/Users/liq/BetterBeijing/beijing_cbd_guomao/previews/jianwai_soho.png",
+   "samples": 48,
+   "resolution_percentage": 70,
+   "camera": {
+    "position": [
+     1042.28262,
+     -1444.5671400000003,
+     433.99886000000004
+    ],
+    "target": [
+     0.0,
+     0.0,
+     50.0
+    ],
+    "lens": 50
+   }
+  }
+ ]
+}

@@ -1,0 +1,3453 @@
+{
+ "protocol_version": 1,
+ "sketch_name": "03",
+ "sketch_role": "proposal",
+ "description": "",
+ "site_key": "beijing_south",
+ "coordinate_frame": {
+  "utm_epsg_code": 32650,
+  "origin_easting": 446358.42,
+  "origin_northing": 4412809.842,
+  "track_azimuth_degrees": 48.4
+ },
+ "levels": [
+  {
+   "key": "B3",
+   "label": "B3 · Metro Line 14",
+   "elevation_meters": -25,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "B2",
+   "label": "B2 · Metro Line 4",
+   "elevation_meters": -18,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "B1",
+   "label": "B1 · Transfer hall / arrivals / parking",
+   "elevation_meters": -11.5,
+   "floor_height_meters": 3.7
+  },
+  {
+   "key": "M",
+   "label": "M · Car-park mezzanine",
+   "elevation_meters": -7.8,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "G",
+   "label": "G · Platforms / street",
+   "elevation_meters": 0,
+   "floor_height_meters": 9
+  },
+  {
+   "key": "L2",
+   "label": "L2 · Elevated departure hall",
+   "elevation_meters": 9,
+   "floor_height_meters": 9
+  },
+  {
+   "key": "L3",
+   "label": "L3 · Mezzanine",
+   "elevation_meters": 18,
+   "floor_height_meters": 6
+  }
+ ],
+ "elements": [
+  {
+   "id": "concourse_001",
+   "element_type": "concourse",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -155.87,
+     28.93
+    ],
+    [
+     21.14,
+     -173.27
+    ],
+    [
+     160.37,
+     -51.39
+    ],
+    [
+     -16.65,
+     150.81
+    ]
+   ],
+   "program": "station"
+  },
+  {
+   "id": "vertical_circulation_002",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -152.62,
+     18.58
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_003",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -139.54,
+     1.71
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_004",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -126.46,
+     -14.47
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_005",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -109.93,
+     -29.96
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_006",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -97.19,
+     -44.08
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_007",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -82.73,
+     -59.57
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_008",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -68.96,
+     -75.75
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_009",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -56.91,
+     -89.52
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_010",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -43.83,
+     -106.05
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_011",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -29.71,
+     -120.85
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_012",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -15.6,
+     -136.34
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_013",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -0.79,
+     -152.52
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_014",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     12.63,
+     -167.67
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_015",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -12.15,
+     147
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_016",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     0.93,
+     132.54
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_017",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     16.08,
+     113.61
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_018",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     30.54,
+     97.77
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_019",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     42.93,
+     81.93
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_020",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     57.05,
+     67.47
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_021",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     71.51,
+     51.29
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_022",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     84.25,
+     37.18
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_023",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     96.98,
+     21.34
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_024",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     111.79,
+     5.85
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_025",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     126.59,
+     -13.09
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_026",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     140.71,
+     -28.93
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_027",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     154.14,
+     -44.76
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_028",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -25.58,
+     5.16
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_029",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     6.78,
+     29.26
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_030",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     12.29,
+     0.34
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_031",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -15.6,
+     -20.66
+    ]
+   ]
+  },
+  {
+   "id": "passage_032",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -132.75,
+     51.76
+    ],
+    [
+     59.21,
+     -171.36
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_033",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -42.3,
+     127.73
+    ],
+    [
+     149.07,
+     -91.49
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_034",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -95.67,
+     2.92
+    ],
+    [
+     -1.6,
+     83.42
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_035",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     12.42,
+     -116.47
+    ],
+    [
+     103.32,
+     -36.43
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_036",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -85.72,
+     91.1
+    ],
+    [
+     107.07,
+     -128.32
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_037",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -95.67,
+     2.92
+    ],
+    [
+     -108.01,
+     -8.44
+    ],
+    [
+     -141.4,
+     28.38
+    ],
+    [
+     -152.62,
+     18.58
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_038",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -126.46,
+     -14.47
+    ],
+    [
+     -113.5,
+     -2.95
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_039",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -139.54,
+     1.71
+    ],
+    [
+     -127.22,
+     12.37
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_040",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     12.42,
+     -116.47
+    ],
+    [
+     -10.66,
+     -137.71
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_041",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -0.49,
+     -128.53
+    ],
+    [
+     26.85,
+     -158.46
+    ],
+    [
+     14.48,
+     -169.83
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "building_042",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -21.64,
+     -82.43
+    ],
+    [
+     6.7,
+     -115.96
+    ],
+    [
+     0.33,
+     -121.34
+    ],
+    [
+     -28.01,
+     -87.82
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_043",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     12.16,
+     -123.62
+    ],
+    [
+     40.5,
+     -157.15
+    ],
+    [
+     34.13,
+     -162.53
+    ],
+    [
+     5.79,
+     -129.01
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_044",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -136.21,
+     47.46
+    ],
+    [
+     -99.13,
+     6.06
+    ],
+    [
+     -108.24,
+     -2.1
+    ],
+    [
+     -145.32,
+     39.3
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_045",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -92.84,
+     -1.63
+    ],
+    [
+     -60.93,
+     -38.7
+    ],
+    [
+     -69.82,
+     -46.34
+    ],
+    [
+     -101.72,
+     -9.27
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_046",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -56.15,
+     -43.49
+    ],
+    [
+     -26.61,
+     -77.61
+    ],
+    [
+     -35.29,
+     -85.11
+    ],
+    [
+     -64.82,
+     -50.99
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_047",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -127.34,
+     53.18
+    ],
+    [
+     -92.02,
+     11.88
+    ],
+    [
+     -51.95,
+     46.14
+    ],
+    [
+     -87.27,
+     87.44
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 1
+  },
+  {
+   "id": "building_048",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -81.44,
+     94.29
+    ],
+    [
+     -45.53,
+     52.19
+    ],
+    [
+     -9.92,
+     82.56
+    ],
+    [
+     -45.84,
+     124.66
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 1
+  },
+  {
+   "id": "building_049",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -39.12,
+     130.53
+    ],
+    [
+     -2.06,
+     87.84
+    ],
+    [
+     9.59,
+     97.96
+    ],
+    [
+     -27.47,
+     140.65
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_050",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     4.02,
+     81.01
+    ],
+    [
+     35.23,
+     45.23
+    ],
+    [
+     46.96,
+     55.45
+    ],
+    [
+     15.74,
+     91.23
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_051",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -86.02,
+     4.91
+    ],
+    [
+     -55.72,
+     -31.65
+    ],
+    [
+     -43.27,
+     -21.34
+    ],
+    [
+     -73.56,
+     15.23
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_052",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -45.8,
+     39.21
+    ],
+    [
+     -73.56,
+     15.23
+    ],
+    [
+     -54.67,
+     -6.64
+    ],
+    [
+     -26.91,
+     17.33
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_053",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -38.49,
+     44.6
+    ],
+    [
+     -2.79,
+     76.46
+    ],
+    [
+     14.8,
+     56.75
+    ],
+    [
+     -20.89,
+     24.89
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_054",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -46.84,
+     -40.01
+    ],
+    [
+     -20.93,
+     -71.47
+    ],
+    [
+     -7.94,
+     -60.77
+    ],
+    [
+     -33.85,
+     -29.31
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_055",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -14.71,
+     -78.31
+    ],
+    [
+     12.49,
+     -110.66
+    ],
+    [
+     54.22,
+     -75.59
+    ],
+    [
+     27.03,
+     -43.23
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_056",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     34.2,
+     -37.07
+    ],
+    [
+     60.34,
+     -67.6
+    ],
+    [
+     95.93,
+     -37.12
+    ],
+    [
+     69.8,
+     -6.59
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_057",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     14.8,
+     56.75
+    ],
+    [
+     29.42,
+     40.55
+    ],
+    [
+     19.4,
+     31.51
+    ],
+    [
+     4.78,
+     47.71
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_058",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     38.2,
+     28.18
+    ],
+    [
+     69.8,
+     -6.59
+    ],
+    [
+     50.92,
+     -23.75
+    ],
+    [
+     19.32,
+     11.02
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_059",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     45.58,
+     33.77
+    ],
+    [
+     75.91,
+     -1.15
+    ],
+    [
+     86,
+     7.61
+    ],
+    [
+     55.67,
+     42.53
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_060",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     79.3,
+     -6.54
+    ],
+    [
+     102.25,
+     -32.68
+    ],
+    [
+     112.34,
+     -23.82
+    ],
+    [
+     89.4,
+     2.32
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_061",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     109.83,
+     -40.46
+    ],
+    [
+     137.57,
+     -71.79
+    ],
+    [
+     146.67,
+     -63.73
+    ],
+    [
+     118.94,
+     -32.4
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_062",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     102.2,
+     -44.23
+    ],
+    [
+     131.93,
+     -78.08
+    ],
+    [
+     96.6,
+     -109.11
+    ],
+    [
+     66.87,
+     -75.26
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "building_063",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     59.66,
+     -81.74
+    ],
+    [
+     89.16,
+     -114.67
+    ],
+    [
+     48.65,
+     -150.96
+    ],
+    [
+     19.15,
+     -118.03
+    ]
+   ],
+   "program": "catering",
+   "floor_count": 1
+  },
+  {
+   "id": "driveway_064",
+   "element_type": "driveway",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -189.22,
+     10.1
+    ],
+    [
+     -0.32,
+     -201.38
+    ]
+   ],
+   "width_meters": 7
+  },
+  {
+   "id": "driveway_065",
+   "element_type": "driveway",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     1,
+     176.75
+    ],
+    [
+     186.34,
+     -35.91
+    ]
+   ],
+   "width_meters": 7
+  },
+  {
+   "id": "passage_068",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -108.01,
+     -8.44
+    ],
+    [
+     -133.84,
+     -30.75
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_069",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -10.66,
+     -137.71
+    ],
+    [
+     -26.04,
+     -151.04
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_070",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -1.6,
+     83.42
+    ],
+    [
+     34.04,
+     114.56
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_071",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     103.32,
+     -36.43
+    ],
+    [
+     139.04,
+     -5.79
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "dropoff_070",
+   "element_type": "dropoff",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -145.83,
+     -15.65
+    ],
+    [
+     -113.68,
+     -51.4
+    ],
+    [
+     -122.82,
+     -59.61
+    ],
+    [
+     -154.96,
+     -23.86
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_071",
+   "element_type": "dropoff",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     128.87,
+     23.55
+    ],
+    [
+     161.02,
+     -12.2
+    ],
+    [
+     151.88,
+     -20.41
+    ],
+    [
+     119.74,
+     15.34
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_072",
+   "element_type": "dropoff",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -40.01,
+     -134.28
+    ],
+    [
+     -7.86,
+     -170.03
+    ],
+    [
+     -17,
+     -178.24
+    ],
+    [
+     -49.14,
+     -142.49
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_073",
+   "element_type": "dropoff",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     26.28,
+     141.92
+    ],
+    [
+     58.43,
+     106.17
+    ],
+    [
+     49.29,
+     97.96
+    ],
+    [
+     17.15,
+     133.71
+    ]
+   ]
+  },
+  {
+   "id": "parking_074",
+   "element_type": "parking",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -167.52,
+     20.11
+    ],
+    [
+     12.9,
+     -185.49
+    ],
+    [
+     -88.44,
+     -274.42
+    ],
+    [
+     -268.86,
+     -68.81
+    ]
+   ],
+   "program": "parking",
+   "floor_count": 1
+  },
+  {
+   "id": "parking_075",
+   "element_type": "parking",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -9.55,
+     159.62
+    ],
+    [
+     169.08,
+     -43.89
+    ],
+    [
+     279.39,
+     52.94
+    ],
+    [
+     100.76,
+     256.45
+    ]
+   ],
+   "program": "parking",
+   "floor_count": 1
+  },
+  {
+   "id": "passage_076",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -132.75,
+     51.76
+    ],
+    [
+     -164.2,
+     87.28
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_077",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -85.72,
+     91.1
+    ],
+    [
+     -118.75,
+     126.88
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_078",
+   "element_type": "passage",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -42.3,
+     127.73
+    ],
+    [
+     -75.71,
+     162.34
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "vertical_circulation_079",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -153.72,
+     61.29
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_080",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -104.15,
+     100.34
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_081",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -60.29,
+     136.69
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_082",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -80.42,
+     155.62
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_083",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -111.66,
+     131.28
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_084",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -171.14,
+     82.02
+    ]
+   ]
+  },
+  {
+   "id": "building_085",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     -183.01,
+     7.64
+    ],
+    [
+     -16.65,
+     150.81
+    ],
+    [
+     -48.96,
+     188.36
+    ],
+    [
+     -215.33,
+     45.19
+    ]
+   ],
+   "program": "department_store",
+   "floor_count": 1
+  },
+  {
+   "id": "vertical_circulation_086",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     59.21,
+     -171.36
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_087",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     107.07,
+     -128.32
+    ]
+   ]
+  },
+  {
+   "id": "vertical_circulation_088",
+   "element_type": "vertical_circulation",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     149.07,
+     -91.49
+    ]
+   ]
+  },
+  {
+   "id": "building_089",
+   "element_type": "building",
+   "level_key": "B1",
+   "name": "",
+   "points": [
+    [
+     160.37,
+     -51.39
+    ],
+    [
+     21.14,
+     -173.27
+    ],
+    [
+     39.99,
+     -194.81
+    ],
+    [
+     179.22,
+     -72.93
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 1
+  },
+  {
+   "id": "building_090",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -248.35,
+     5.57
+    ],
+    [
+     -221.81,
+     -26.21
+    ],
+    [
+     -190.75,
+     -0.26
+    ],
+    [
+     -217.28,
+     31.5
+    ]
+   ],
+   "program": "office",
+   "floor_count": 25,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_091",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -192.99,
+     56.83
+    ],
+    [
+     -159.36,
+     19.6
+    ],
+    [
+     -119.52,
+     55.6
+    ],
+    [
+     -153.14,
+     92.82
+    ]
+   ],
+   "program": "office",
+   "floor_count": 40,
+   "building_template": "office_setback_terrace_tower"
+  },
+  {
+   "id": "building_092",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     62.37,
+     223.83
+    ],
+    [
+     88.36,
+     246.94
+    ],
+    [
+     75.03,
+     261.95
+    ],
+    [
+     49.04,
+     238.84
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "building_094",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -70.2,
+     166.39
+    ],
+    [
+     -37.26,
+     128.55
+    ],
+    [
+     3.23,
+     163.82
+    ],
+    [
+     -29.7,
+     201.65
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_polygon_curtain_tower"
+  },
+  {
+   "id": "building_095",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -128.74,
+     114.69
+    ],
+    [
+     -96.49,
+     76.27
+    ],
+    [
+     -55.37,
+     110.8
+    ],
+    [
+     -87.61,
+     149.21
+    ]
+   ],
+   "program": "office",
+   "floor_count": 40,
+   "building_template": "office_setback_terrace_tower"
+  },
+  {
+   "id": "building_097",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -297.27,
+     -43.85
+    ],
+    [
+     -268.28,
+     -73.41
+    ],
+    [
+     -239.39,
+     -45.07
+    ],
+    [
+     -268.37,
+     -15.52
+    ]
+   ],
+   "program": "hotel",
+   "floor_count": 50,
+   "building_template": "office_mixed_use_supertall"
+  },
+  {
+   "id": "building_098",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -15.44,
+     213.76
+    ],
+    [
+     11.1,
+     181.98
+    ],
+    [
+     42.16,
+     207.93
+    ],
+    [
+     15.63,
+     239.69
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_separated_core"
+  },
+  {
+   "id": "driveway_098",
+   "element_type": "driveway",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -411.2,
+     34.41
+    ],
+    [
+     -261.93,
+     6.94
+    ],
+    [
+     -38.42,
+     207.06
+    ],
+    [
+     -65.74,
+     303.29
+    ]
+   ],
+   "width_meters": 7
+  },
+  {
+   "id": "passage_100",
+   "element_type": "passage",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -161.4,
+     84.38
+    ],
+    [
+     -317.41,
+     269.42
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_101",
+   "element_type": "passage",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -72.77,
+     160.05
+    ],
+    [
+     -167.62,
+     283.93
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_102",
+   "element_type": "passage",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -118.9,
+     124.81
+    ],
+    [
+     -190.94,
+     281.34
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_103",
+   "element_type": "passage",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -412.76,
+     28.19
+    ],
+    [
+     -258.3,
+     -0.31
+    ],
+    [
+     -27.58,
+     207.59
+    ],
+    [
+     -57.17,
+     303.47
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_104",
+   "element_type": "passage",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -406.2,
+     125.54
+    ],
+    [
+     -326.84,
+     114.57
+    ],
+    [
+     -231.99,
+     18.68
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "green_105",
+   "element_type": "green",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -298.69,
+     -23.73
+    ],
+    [
+     -46.25,
+     207.59
+    ],
+    [
+     -59.27,
+     249.42
+    ],
+    [
+     -197.77,
+     206.02
+    ],
+    [
+     -339.19,
+     74.59
+    ],
+    [
+     -352.76,
+     -9.98
+    ],
+    [
+     -315.68,
+     -40.28
+    ]
+   ]
+  },
+  {
+   "id": "building_106",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -426.26,
+     -65.64
+    ],
+    [
+     -341.35,
+     -81.74
+    ],
+    [
+     -312.54,
+     -109.64
+    ],
+    [
+     -343.08,
+     -155.87
+    ],
+    [
+     -373.58,
+     -216.1
+    ],
+    [
+     -453.29,
+     -225.97
+    ],
+    [
+     -433.56,
+     -130.48
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 2,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_108",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -374.37,
+     253.54
+    ],
+    [
+     -391.93,
+     130.09
+    ],
+    [
+     -323.78,
+     121.44
+    ],
+    [
+     -307.79,
+     105.72
+    ],
+    [
+     -242.27,
+     168.36
+    ],
+    [
+     -317.49,
+     259.05
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 3,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_109",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -299.41,
+     261.14
+    ],
+    [
+     -231.26,
+     178.32
+    ],
+    [
+     -197.77,
+     206.02
+    ],
+    [
+     -169.14,
+     216.59
+    ],
+    [
+     -194.83,
+     271.37
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 3,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_110",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -155.5,
+     277.84
+    ],
+    [
+     -120.64,
+     231.71
+    ],
+    [
+     -59.27,
+     249.42
+    ],
+    [
+     -69.27,
+     289.9
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 3,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_111",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -49.83,
+     298.88
+    ],
+    [
+     -21.49,
+     205.22
+    ],
+    [
+     6.86,
+     172.51
+    ],
+    [
+     107.46,
+     262.46
+    ],
+    [
+     156.55,
+     284.51
+    ],
+    [
+     145.02,
+     326.44
+    ],
+    [
+     38.34,
+     314.39
+    ]
+   ],
+   "program": "culture",
+   "floor_count": 5,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_112",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -183.01,
+     7.64
+    ],
+    [
+     -16.65,
+     150.81
+    ],
+    [
+     -48.96,
+     188.36
+    ],
+    [
+     -215.33,
+     45.19
+    ]
+   ],
+   "program": "department_store",
+   "floor_count": 5,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_113",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -211.35,
+     34.78
+    ],
+    [
+     -184.32,
+     3.24
+    ],
+    [
+     -278.34,
+     -80.54
+    ],
+    [
+     -307.78,
+     -103.4
+    ],
+    [
+     -333.62,
+     -77.87
+    ],
+    [
+     -425.24,
+     -61.35
+    ],
+    [
+     -411.12,
+     21.56
+    ],
+    [
+     -256.71,
+     -8.18
+    ]
+   ],
+   "program": "department_store",
+   "floor_count": 5,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_114",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -394.05,
+     117.84
+    ],
+    [
+     -405.85,
+     39.47
+    ],
+    [
+     -349.5,
+     27.94
+    ],
+    [
+     -341.37,
+     78.79
+    ],
+    [
+     -318.57,
+     96.09
+    ],
+    [
+     -330.1,
+     109.19
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 3,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "dropoff_113",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -411.12,
+     21.56
+    ],
+    [
+     -425.24,
+     -61.35
+    ],
+    [
+     -394.4,
+     -66.6
+    ],
+    [
+     -380.28,
+     16.31
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_114",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -245.62,
+     271.03
+    ],
+    [
+     -196.68,
+     275.83
+    ],
+    [
+     -194.98,
+     258.48
+    ],
+    [
+     -243.92,
+     253.68
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_115",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -232.39,
+     28.64
+    ],
+    [
+     -168.54,
+     85.71
+    ],
+    [
+     -181.04,
+     99.71
+    ],
+    [
+     -244.89,
+     42.64
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_116",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -79.13,
+     177.08
+    ],
+    [
+     -42.21,
+     209.21
+    ],
+    [
+     -53.06,
+     221.67
+    ],
+    [
+     -89.97,
+     189.54
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_117",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     20.1,
+     -173.77
+    ],
+    [
+     39.65,
+     -196.12
+    ],
+    [
+     8.26,
+     -223.59
+    ],
+    [
+     -11.29,
+     -201.24
+    ]
+   ]
+  },
+  {
+   "id": "dropoff_118",
+   "element_type": "dropoff",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     160.77,
+     -51.44
+    ],
+    [
+     179.75,
+     -73.17
+    ],
+    [
+     206.6,
+     -49.72
+    ],
+    [
+     187.62,
+     -27.99
+    ]
+   ]
+  },
+  {
+   "id": "passage_119",
+   "element_type": "passage",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -377.41,
+     26.42
+    ],
+    [
+     -357.97,
+     121.39
+    ],
+    [
+     -231.34,
+     225.4
+    ],
+    [
+     -168.94,
+     237.16
+    ],
+    [
+     -45.48,
+     268.37
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_120",
+   "element_type": "passage",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -349.97,
+     18.73
+    ],
+    [
+     -337.73,
+     83.05
+    ],
+    [
+     -195.15,
+     209.09
+    ],
+    [
+     -39.88,
+     252.12
+    ],
+    [
+     -27.83,
+     207.37
+    ],
+    [
+     -259.19,
+     -0.58
+    ],
+    [
+     -350.96,
+     16.41
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_121",
+   "element_type": "passage",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -117.12,
+     122.38
+    ],
+    [
+     -190.71,
+     280.99
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_122",
+   "element_type": "passage",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -162.49,
+     86.22
+    ],
+    [
+     -315.19,
+     266.55
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "building_123",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -220.08,
+     145.46
+    ],
+    [
+     -253.11,
+     117.68
+    ],
+    [
+     -254.94,
+     87.54
+    ],
+    [
+     -235.02,
+     88.59
+    ],
+    [
+     -197.28,
+     120.83
+    ]
+   ],
+   "program": "retail",
+   "floor_count": 2,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_124",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -312.54,
+     -109.64
+    ],
+    [
+     -343.08,
+     -155.87
+    ],
+    [
+     -379.15,
+     -132.04
+    ],
+    [
+     -348.61,
+     -85.81
+    ]
+   ],
+   "program": "hotel",
+   "floor_count": 25,
+   "building_template": "office_side_core_midrise"
+  },
+  {
+   "id": "building_125",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -441.85,
+     -225.14
+    ],
+    [
+     -373.58,
+     -216.1
+    ],
+    [
+     -352.28,
+     -172.66
+    ],
+    [
+     -390.95,
+     -155.69
+    ],
+    [
+     -403.97,
+     -179.76
+    ],
+    [
+     -432.77,
+     -177.39
+    ]
+   ],
+   "program": "hotel",
+   "floor_count": 35,
+   "building_template": "office_center_core_tower"
+  },
+  {
+   "id": "building_126",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -426.26,
+     -65.64
+    ],
+    [
+     -432.55,
+     -121.74
+    ],
+    [
+     -396,
+     -125.84
+    ],
+    [
+     -389.71,
+     -69.74
+    ]
+   ],
+   "program": "hotel",
+   "floor_count": 15,
+   "building_template": "department_store_terminal"
+  },
+  {
+   "id": "building_128",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -394.05,
+     117.84
+    ],
+    [
+     -404.54,
+     51.09
+    ],
+    [
+     -356,
+     43.47
+    ],
+    [
+     -345.52,
+     110.22
+    ]
+   ],
+   "program": "office",
+   "floor_count": 15,
+   "building_template": "office_polygon_setback_tower"
+  },
+  {
+   "id": "building_129",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -264.22,
+     260.79
+    ],
+    [
+     -197.53,
+     267.99
+    ],
+    [
+     -192.32,
+     219.75
+    ],
+    [
+     -259,
+     212.54
+    ]
+   ],
+   "program": "office",
+   "floor_count": 15,
+   "building_template": "office_polygon_courtyard_block"
+  },
+  {
+   "id": "building_130",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -144.06,
+     277.01
+    ],
+    [
+     -69.27,
+     289.9
+    ],
+    [
+     -62.86,
+     252.73
+    ],
+    [
+     -137.65,
+     239.84
+    ]
+   ],
+   "program": "office",
+   "floor_count": 15,
+   "building_template": "office_center_core_tower"
+  },
+  {
+   "id": "building_131",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     107.46,
+     262.46
+    ],
+    [
+     156.55,
+     284.51
+    ],
+    [
+     147.81,
+     303.96
+    ],
+    [
+     98.72,
+     281.91
+    ]
+   ],
+   "program": "office",
+   "floor_count": 1
+  },
+  {
+   "id": "building_132",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -62.85,
+     -247.37
+    ],
+    [
+     -43.3,
+     -269.72
+    ],
+    [
+     -78.23,
+     -300.28
+    ],
+    [
+     -97.78,
+     -277.93
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_polygon_curtain_tower"
+  },
+  {
+   "id": "building_133",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     20.1,
+     -173.77
+    ],
+    [
+     39.65,
+     -196.12
+    ],
+    [
+     72.99,
+     -166.96
+    ],
+    [
+     53.44,
+     -144.61
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_mixed_use_supertall"
+  },
+  {
+   "id": "building_134",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     71.27,
+     -130.31
+    ],
+    [
+     90.71,
+     -151.57
+    ],
+    [
+     125.74,
+     -119.56
+    ],
+    [
+     106.3,
+     -98.29
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_polygon_curtain_tower"
+  },
+  {
+   "id": "building_135",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     135.53,
+     -73.82
+    ],
+    [
+     154.97,
+     -95.32
+    ],
+    [
+     179.62,
+     -73.03
+    ],
+    [
+     160.18,
+     -51.53
+    ]
+   ],
+   "program": "hotel",
+   "floor_count": 30,
+   "building_template": "office_polygon_curtain_tower"
+  },
+  {
+   "id": "building_136",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     187.62,
+     -27.99
+    ],
+    [
+     206.6,
+     -49.72
+    ],
+    [
+     237.27,
+     -22.93
+    ],
+    [
+     218.29,
+     -1.2
+    ]
+   ],
+   "program": "residential",
+   "floor_count": 30,
+   "building_template": "residential_luxury_tower"
+  },
+  {
+   "id": "building_138",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     236.6,
+     17.02
+    ],
+    [
+     255.58,
+     -4.71
+    ],
+    [
+     286.25,
+     22.08
+    ],
+    [
+     267.27,
+     43.81
+    ]
+   ],
+   "program": "residential",
+   "floor_count": 30,
+   "building_template": "residential_gallery_slab"
+  },
+  {
+   "id": "building_139",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     287.72,
+     63.68
+    ],
+    [
+     306.7,
+     41.95
+    ],
+    [
+     337.37,
+     68.74
+    ],
+    [
+     318.39,
+     90.47
+    ]
+   ],
+   "program": "residential",
+   "floor_count": 30,
+   "building_template": "residential_gallery_slab"
+  },
+  {
+   "id": "building_140",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -11.67,
+     -202.67
+    ],
+    [
+     7.88,
+     -225.02
+    ],
+    [
+     -27.05,
+     -255.58
+    ],
+    [
+     -46.6,
+     -233.23
+    ]
+   ],
+   "program": "office",
+   "floor_count": 20,
+   "building_template": "office_mixed_use_supertall"
+  },
+  {
+   "id": "building_141",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -125.18,
+     -299
+    ],
+    [
+     -105.63,
+     -321.35
+    ],
+    [
+     -140.56,
+     -351.91
+    ],
+    [
+     -160.11,
+     -329.56
+    ]
+   ],
+   "program": "hotel",
+   "floor_count": 30,
+   "building_template": "office_polygon_curtain_tower"
+  },
+  {
+   "id": "building_142",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -468.98,
+     -279.47
+    ],
+    [
+     -404.39,
+     -300.8
+    ],
+    [
+     -415.86,
+     -335.51
+    ],
+    [
+     -480.44,
+     -314.18
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_polygon_setback_tower"
+  },
+  {
+   "id": "building_143",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -498.42,
+     -350.36
+    ],
+    [
+     -427.82,
+     -379.8
+    ],
+    [
+     -444.93,
+     -420.82
+    ],
+    [
+     -515.52,
+     -391.38
+    ]
+   ],
+   "program": "office",
+   "floor_count": 30,
+   "building_template": "office_polygon_setback_tower"
+  },
+  {
+   "id": "building_144",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "",
+   "points": [
+    [
+     -374.37,
+     253.54
+    ],
+    [
+     -386.48,
+     165.87
+    ],
+    [
+     -342.45,
+     157.48
+    ],
+    [
+     -328.82,
+     198.37
+    ],
+    [
+     -285.84,
+     220.38
+    ],
+    [
+     -317.49,
+     259.05
+    ]
+   ],
+   "program": "office",
+   "floor_count": 15,
+   "building_template": "office_side_core_midrise"
+  },
+  {
+   "id": "building_145",
+   "element_type": "building",
+   "level_key": "G",
+   "name": "Round indoor arena (Madison Square Garden footprint)",
+   "points": [
+    [
+     111.25,
+     -62.62
+    ],
+    [
+     110.7,
+     -54.17
+    ],
+    [
+     109.05,
+     -45.87
+    ],
+    [
+     106.33,
+     -37.85
+    ],
+    [
+     102.58,
+     -30.25
+    ],
+    [
+     97.87,
+     -23.21
+    ],
+    [
+     92.29,
+     -16.84
+    ],
+    [
+     85.92,
+     -11.25
+    ],
+    [
+     78.88,
+     -6.55
+    ],
+    [
+     71.28,
+     -2.8
+    ],
+    [
+     63.26,
+     -0.08
+    ],
+    [
+     54.96,
+     1.57
+    ],
+    [
+     46.5,
+     2.13
+    ],
+    [
+     38.05,
+     1.57
+    ],
+    [
+     29.75,
+     -0.08
+    ],
+    [
+     21.73,
+     -2.8
+    ],
+    [
+     14.13,
+     -6.55
+    ],
+    [
+     7.09,
+     -11.25
+    ],
+    [
+     0.72,
+     -16.84
+    ],
+    [
+     -4.87,
+     -23.21
+    ],
+    [
+     -9.57,
+     -30.25
+    ],
+    [
+     -13.32,
+     -37.85
+    ],
+    [
+     -16.04,
+     -45.87
+    ],
+    [
+     -17.69,
+     -54.17
+    ],
+    [
+     -18.25,
+     -62.62
+    ],
+    [
+     -17.69,
+     -71.08
+    ],
+    [
+     -16.04,
+     -79.38
+    ],
+    [
+     -13.32,
+     -87.4
+    ],
+    [
+     -9.57,
+     -95
+    ],
+    [
+     -4.87,
+     -102.04
+    ],
+    [
+     0.72,
+     -108.41
+    ],
+    [
+     7.09,
+     -113.99
+    ],
+    [
+     14.13,
+     -118.7
+    ],
+    [
+     21.73,
+     -122.44
+    ],
+    [
+     29.75,
+     -125.17
+    ],
+    [
+     38.05,
+     -126.82
+    ],
+    [
+     46.5,
+     -127.37
+    ],
+    [
+     54.96,
+     -126.82
+    ],
+    [
+     63.26,
+     -125.17
+    ],
+    [
+     71.28,
+     -122.44
+    ],
+    [
+     78.88,
+     -118.7
+    ],
+    [
+     85.92,
+     -113.99
+    ],
+    [
+     92.29,
+     -108.41
+    ],
+    [
+     97.87,
+     -102.04
+    ],
+    [
+     102.58,
+     -95
+    ],
+    [
+     106.33,
+     -87.4
+    ],
+    [
+     109.05,
+     -79.38
+    ],
+    [
+     110.7,
+     -71.08
+    ]
+   ],
+   "program": "culture",
+   "floor_count": 6,
+   "building_template": "stadium_round_arena",
+   "building_template_rotation_degrees": 0
+  },
+  {
+   "id": "passage_143",
+   "element_type": "passage",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -162.49,
+     86.22
+    ],
+    [
+     58.17,
+     -170.66
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "passage_144",
+   "element_type": "passage",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -76.38,
+     164.09
+    ],
+    [
+     149.74,
+     -92.32
+    ]
+   ],
+   "program": "station",
+   "width_meters": 8
+  },
+  {
+   "id": "building_146",
+   "element_type": "building",
+   "level_key": "L2",
+   "name": "",
+   "points": [
+    [
+     -123.65,
+     -86.08
+    ],
+    [
+     -147.06,
+     -120.51
+    ],
+    [
+     -134.32,
+     -131.87
+    ],
+    [
+     -101.62,
+     -112.93
+    ],
+    [
+     109.6,
+     78.54
+    ],
+    [
+     126.33,
+     107.48
+    ],
+    [
+     118.64,
+     116.53
+    ],
+    [
+     81.56,
+     94.37
+    ]
+   ],
+   "program": "culture",
+   "floor_count": 5,
+   "building_template": "retail_rooftop_park_mall"
+  }
+ ],
+ "layer_settings": {
+  "visibility": {
+   "aerial": true,
+   "sketch": true,
+   "existingStation": false,
+   "existingRail": true,
+   "contextBuildings": true,
+   "contextRoads": false,
+   "metro": true,
+   "otherLevels": true,
+   "labels": false,
+   "grid": true
+  },
+  "locks": {
+   "sketch": false,
+   "existingStation": false,
+   "existingRail": false
+  },
+  "hidden_element_types": {},
+  "locked_element_types": {},
+  "aerial_opacity": 0.1,
+  "other_levels_opacity": 0.25
+ },
+ "modified_time": "2026-11-29T01:09:04",
+ "demolished_existing_element_ids": [],
+ "demolished_context_building_ids": [
+  "way/953937724",
+  "supplement/21704f66-d6a4-4d61-bf9b-",
+  "supplement/b18a9398-c0cc-4d56-bca6-",
+  "supplement/8452587e-78fd-4607-9371-",
+  "supplement/a188ccdb-8849-4dff-8ebf-",
+  "supplement/55a4033e-996f-4a69-851a-",
+  "supplement/9f194b88-195a-4d00-93b7-",
+  "supplement/7fabae97-b8d2-488f-b365-",
+  "supplement/157732c3-718a-476a-932c-",
+  "supplement/a539798c-29f6-41f5-aef1-",
+  "way/520617010",
+  "way/520616971",
+  "way/520617121",
+  "supplement/58ab5ff3-7b47-4149-816d-",
+  "supplement/b3fa4729-6dcc-4c5d-a709-",
+  "supplement/7951bcb1-a65e-460b-8aec-",
+  "supplement/c9d53031-7762-4169-a505-",
+  "supplement/a27a3f95-29c8-4494-a00c-",
+  "supplement/9078b202-48b2-47a9-8b72-",
+  "supplement/beba4ede-8f32-478c-bd15-",
+  "supplement/3a8c8f2a-2ed7-4259-a0e8-",
+  "way/520617018",
+  "supplement/d57fd65e-b942-4e07-b9f3-",
+  "supplement/19051c03-fff0-49e2-8ebf-",
+  "way/520616936",
+  "way/520616935",
+  "supplement/a1757844-1bb8-43f8-be4f-",
+  "supplement/af2caa3b-a8c6-4a0d-b948-",
+  "supplement/4cf5ad71-4eff-41c1-8d43-",
+  "way/1106131210",
+  "supplement/4d51679e-2ffb-41bb-94fe-",
+  "supplement/21a74f58-b328-4114-89d1-"
+ ]
+}

@@ -1,0 +1,523 @@
+[
+ {
+  "key": "citic_tower",
+  "name_english": "CITIC Tower (China Zun), plot Z15",
+  "name_chinese": "中信大厦（中国尊）",
+  "architectural_height_meters": 527.7,
+  "roof_height_meters": 522,
+  "floors_above_ground": 108,
+  "completion_year": 2018,
+  "unconfirmed": [
+   "roof_height_meters (English Wikipedia: top floor 522 m; Chinese Wikipedia: roof 515 m)",
+   "floors_above_ground (108 in Chinese sources, 109 in CTBUH / English Wikipedia)",
+   "floors_below_ground (7 in Chinese sources, 8 in English Wikipedia)",
+   "plan_dimensions: core size, corner radius, exact top width (69 vs 70 m)",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_world_trade_center_tower_3a",
+  "name_english": "China World Trade Center Tower 3A (China World Tower / Tower III)",
+  "name_chinese": "国贸三期A（国贸大厦A座）",
+  "architectural_height_meters": 330,
+  "roof_height_meters": 311.8,
+  "floors_above_ground": 74,
+  "completion_year": 2010,
+  "unconfirmed": [
+   "plan_dimensions: top plan size, crown height split, podium height and extent",
+   "roof_height_meters (this is the top floor level)",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_world_trade_center_tower_3b",
+  "name_english": "China World Trade Center Tower 3B (China World Tower B)",
+  "name_chinese": "国贸三期B（国贸大厦B座）",
+  "architectural_height_meters": 295.6,
+  "roof_height_meters": null,
+  "floors_above_ground": 59,
+  "completion_year": 2017,
+  "unconfirmed": [
+   "plan_dimensions (OSM footprint only; segment heights and podium estimated)",
+   "floors_above_ground (59 CTBUH / contractor; SOM 58; Wong Tung 60; Chinese Wikipedia 63)",
+   "gross_floor_area_square_meters (CTBUH 225,806; Arup about 230,000 for the phase)",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_world_tower_1",
+  "name_english": "China World Tower 1 (China World Office 1)",
+  "name_chinese": "国贸大厦1座（国贸写字楼1座）",
+  "architectural_height_meters": 155,
+  "roof_height_meters": null,
+  "floors_above_ground": 38,
+  "completion_year": 1990,
+  "unconfirmed": [
+   "floors_above_ground (38 in OSM, 39 in Wikipedia list)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "completion_year (opened 30 August 1990; some lists say 1989)",
+   "plan_dimensions (OSM footprint only)",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_world_tower_2",
+  "name_english": "China World Tower 2 (China World Office 2)",
+  "name_chinese": "国贸大厦2座（国贸写字楼2座）",
+  "architectural_height_meters": 155,
+  "roof_height_meters": null,
+  "floors_above_ground": 38,
+  "completion_year": 1999,
+  "unconfirmed": [
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "plan_dimensions (OSM footprint only)",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_world_hotel",
+  "name_english": "China World Hotel (Shangri-La)",
+  "name_chinese": "中国大饭店",
+  "architectural_height_meters": 80,
+  "roof_height_meters": null,
+  "floors_above_ground": 21,
+  "completion_year": 1990,
+  "unconfirmed": [
+   "architectural_height_meters (estimate)",
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "architect",
+   "plan_shape (curvature)",
+   "plan_dimensions (slab depth and podium height estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "cctv_headquarters",
+  "name_english": "CCTV Headquarters",
+  "name_chinese": "中央电视台总部大楼",
+  "architectural_height_meters": 234,
+  "roof_height_meters": 234,
+  "floors_above_ground": 51,
+  "completion_year": 2012,
+  "unconfirmed": [
+   "plan_dimensions: which corner carries Tower 1 (north-west) and which Tower 2 (south-east) is inferred from 'overhang extends 75 m to the west and 67 m to the south' plus the OSM building parts, not stated outright in a source",
+   "plan_dimensions: orientation of the long side of each tower (inferred from the cantilever arithmetic)",
+   "plan_dimensions: Tower 2 height (210 m vs 194 m) and the exact slope of the roof plane",
+   "plan_dimensions: tower plan sizes (43 x 58 / 43 x 50 vs 40 x 60 / 40 x 52)",
+   "plan_dimensions: base arm depth",
+   "floors_above_ground (51 Arup / Wikipedia, 54 CTBUH)",
+   "floors_below_ground (3 CTBUH, 4 other)",
+   "gross_floor_area_square_meters (473,000 design figure; Wikipedia infobox 389,079; CTBUH tower GFA 316,000)",
+   "latitude / longitude (centre of the OSM loop outline; Wikipedia gives 39.91347, 116.45805)"
+  ]
+ },
+ {
+  "key": "tvcc_mandarin_oriental",
+  "name_english": "Television Cultural Center (TVCC), former Mandarin Oriental hotel tower",
+  "name_chinese": "北京电视文化中心（央视电视文化中心 TVCC）",
+  "architectural_height_meters": 159,
+  "roof_height_meters": 159,
+  "floors_above_ground": 31,
+  "completion_year": 2012,
+  "unconfirmed": [
+   "latitude / longitude (Wikipedia point, not a measured tower centre)",
+   "plan_shape",
+   "plan_dimensions (all estimated)",
+   "floors_above_ground (31 CTBUH, 34 Wikipedia)",
+   "floors_below_ground",
+   "completion_year (structure 2009, burnt February 2009, restored about 2012; CTBUH lists 2016)",
+   "facade"
+  ]
+ },
+ {
+  "key": "beijing_yintai_centre_park_tower",
+  "name_english": "Beijing Yintai Centre Tower 2 (Park Tower / Park Hyatt)",
+  "name_chinese": "北京银泰中心主楼（柏悦酒店 / 柏悦府）",
+  "architectural_height_meters": 249.9,
+  "roof_height_meters": null,
+  "floors_above_ground": 63,
+  "completion_year": 2008,
+  "unconfirmed": [
+   "floors_below_ground",
+   "gross_floor_area_square_meters (whole complex, from memory)",
+   "completion_year (2007 or 2008)",
+   "plan_dimensions (OSM footprint; lantern and podium heights estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "beijing_yintai_centre_office_towers",
+  "name_english": "Beijing Yintai Centre Tower 1 and Tower 3 (Yintai Office Tower and PICC Office Tower)",
+  "name_chinese": "北京银泰中心写字楼（银泰写字楼、人保写字楼）",
+  "architectural_height_meters": 186,
+  "roof_height_meters": null,
+  "floors_above_ground": 42,
+  "completion_year": 2008,
+  "unconfirmed": [
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "plan_dimensions (OSM footprint only)",
+   "facade"
+  ]
+ },
+ {
+  "key": "fortune_financial_center",
+  "name_english": "Fortune Financial Center (Fortune Plaza Phase 3)",
+  "name_chinese": "财富金融中心（北京财富中心三期）",
+  "architectural_height_meters": 265,
+  "roof_height_meters": null,
+  "floors_above_ground": 63,
+  "completion_year": 2014,
+  "unconfirmed": [
+   "architectural_height_meters (265 m in the Wikipedia list and OSM, 267 m in the Fortune Plaza article)",
+   "floors_above_ground (63 Wikipedia list, 55 OSM)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters (from memory)",
+   "plan_dimensions (OSM footprint; crown geometry estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "fortune_heights",
+  "name_english": "Fortune Heights (Fortune Plaza Phase 2 residential tower)",
+  "name_chinese": "财富中心御金台",
+  "architectural_height_meters": 199.9,
+  "roof_height_meters": null,
+  "floors_above_ground": 60,
+  "completion_year": 2008,
+  "unconfirmed": [
+   "latitude / longitude (the OSM outline is unnamed; identification is a guess)",
+   "plan_shape",
+   "plan_dimensions",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "facade"
+  ]
+ },
+ {
+  "key": "jing_guang_centre",
+  "name_english": "Jing Guang Centre",
+  "name_chinese": "京广中心",
+  "architectural_height_meters": 208,
+  "roof_height_meters": null,
+  "floors_above_ground": 52,
+  "completion_year": 1990,
+  "unconfirmed": [
+   "architectural_height_meters (208 Wikipedia, 208.7 OSM, 209 press)",
+   "floors_above_ground (52 or 53)",
+   "gross_floor_area_square_meters (from memory; a press text prints 23,941 m2, which is clearly not the building GFA)",
+   "architect",
+   "completion_year (1989 or 1990)",
+   "use_mix (order of the three zones)",
+   "facade"
+  ]
+ },
+ {
+  "key": "beijing_tv_centre",
+  "name_english": "Beijing TV Centre",
+  "name_chinese": "北京电视中心",
+  "architectural_height_meters": 239,
+  "roof_height_meters": 200,
+  "floors_above_ground": 41,
+  "completion_year": 2006,
+  "unconfirmed": [
+   "roof_height_meters (estimate; 239 m is the antenna tip)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters (from memory)",
+   "plan_shape",
+   "plan_dimensions (OSM outline is unnamed; identified by position)",
+   "facade"
+  ]
+ },
+ {
+  "key": "peoples_daily_new_headquarters",
+  "name_english": "People's Daily New Headquarters",
+  "name_chinese": "人民日报社新楼（报刊综合业务楼 / 新媒体大厦）",
+  "architectural_height_meters": 179.7,
+  "roof_height_meters": null,
+  "floors_above_ground": 33,
+  "completion_year": 2015,
+  "unconfirmed": [
+   "plan_dimensions (OSM footprint; vertical profile estimated)",
+   "gross_floor_area_square_meters (88,856 in one source, 150,000 in China Daily)",
+   "facade"
+  ]
+ },
+ {
+  "key": "samsung_china_headquarters",
+  "name_english": "Samsung China Headquarters, plot Z2b",
+  "name_chinese": "三星大厦（三星中国总部）",
+  "architectural_height_meters": 260,
+  "roof_height_meters": null,
+  "floors_above_ground": 57,
+  "completion_year": 2018,
+  "unconfirmed": [
+   "plan_shape",
+   "plan_dimensions (OSM outline is the plot edge; tower size estimated)",
+   "completion_year (2018 CTBUH, 2019 Arcadis)",
+   "facade"
+  ]
+ },
+ {
+  "key": "cp_center_zhengda",
+  "name_english": "CP Center / Zhengda Center and World Chinese Entrepreneurs Center (twin towers), plot Z14",
+  "name_chinese": "正大中心 + 世界华商中心（Z14地块双塔）",
+  "architectural_height_meters": 238,
+  "roof_height_meters": null,
+  "floors_above_ground": 48,
+  "completion_year": 2018,
+  "unconfirmed": [
+   "floors_above_ground (48 in Wikipedia / SkyscraperPage, 45 in OSM)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "plan_shape (corner rounding)",
+   "plan_dimensions (OSM footprint; crown estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "sunshine_insurance_headquarters",
+  "name_english": "Sunshine Insurance Headquarters (Sunshine Financial Center), plot Z2a",
+  "name_chinese": "阳光金融中心（阳光保险总部）",
+  "architectural_height_meters": 205,
+  "roof_height_meters": 193.8,
+  "floors_above_ground": 42,
+  "completion_year": 2021,
+  "unconfirmed": [
+   "latitude / longitude (unnamed OSM outline, identified by position)",
+   "roof_height_meters (193.8 m appears in a second CTBUH record for the same tower)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "taikang_headquarters",
+  "name_english": "Taikang Headquarters Building, plot Z12",
+  "name_chinese": "泰康集团大厦",
+  "architectural_height_meters": 223.4,
+  "roof_height_meters": null,
+  "floors_above_ground": 45,
+  "completion_year": 2021,
+  "unconfirmed": [
+   "architectural_height_meters (from the Wikipedia list entry 'Taikang Headquarters Building'; not cross-checked)",
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "architect",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_life_financial_center",
+  "name_english": "China Life Financial Center, plot Z13",
+  "name_chinese": "中国人寿金融中心",
+  "architectural_height_meters": 188,
+  "roof_height_meters": null,
+  "floors_above_ground": 38,
+  "completion_year": 2019,
+  "unconfirmed": [
+   "architectural_height_meters (188 Wikipedia, 190 OSM)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters (planned figure from the land sale)",
+   "architect",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "zhongxiu_tower",
+  "name_english": "Zhongxiu Tower (Tsinghua University Guanghua Road campus), plot Z1b",
+  "name_chinese": "众秀大厦",
+  "architectural_height_meters": 231,
+  "roof_height_meters": 227.65,
+  "floors_above_ground": 50,
+  "completion_year": 2018,
+  "unconfirmed": [
+   "architectural_height_meters (231 Wikipedia, 227.65 OSM)",
+   "roof_height_meters",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "architect",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "beijing_kerry_centre",
+  "name_english": "Beijing Kerry Centre (two office towers, hotel and mall)",
+  "name_chinese": "北京嘉里中心",
+  "architectural_height_meters": 124,
+  "roof_height_meters": null,
+  "floors_above_ground": 28,
+  "completion_year": 1998,
+  "unconfirmed": [
+   "architectural_height_meters (from memory)",
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "completion_year",
+   "architect",
+   "plan_dimensions (heights of hotel and podium estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "world_financial_center",
+  "name_english": "Beijing World Financial Center (East and West towers)",
+  "name_chinese": "环球金融中心",
+  "architectural_height_meters": 100,
+  "roof_height_meters": null,
+  "floors_above_ground": 22,
+  "completion_year": 2009,
+  "unconfirmed": [
+   "floors_below_ground",
+   "gross_floor_area_square_meters (from memory)",
+   "completion_year",
+   "architect (from memory)",
+   "plan_shape",
+   "plan_dimensions (split of the OSM outline into two towers estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "jianwai_soho",
+  "name_english": "Jianwai SOHO",
+  "name_chinese": "建外SOHO",
+  "architectural_height_meters": 100,
+  "roof_height_meters": null,
+  "floors_above_ground": 31,
+  "completion_year": 2007,
+  "unconfirmed": [
+   "architectural_height_meters (OSM tag)",
+   "floors_below_ground",
+   "completion_year (phase 1 with 9 towers April 2004; later phases to about 2007)",
+   "plan_dimensions: the 27.3 m published tower size is from memory and matches the OSM measurement; individual tower heights not surveyed",
+   "facade"
+  ]
+ },
+ {
+  "key": "beijing_wanda_plaza",
+  "name_english": "Beijing CBD Wanda Plaza",
+  "name_chinese": "北京CBD万达广场",
+  "architectural_height_meters": 100,
+  "roof_height_meters": null,
+  "floors_above_ground": 28,
+  "completion_year": 2006,
+  "unconfirmed": [
+   "architectural_height_meters (estimate; OSM says 150 m)",
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "completion_year",
+   "architect",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "sk_tower",
+  "name_english": "SK Tower Beijing",
+  "name_chinese": "SK大厦",
+  "architectural_height_meters": 133,
+  "roof_height_meters": null,
+  "floors_above_ground": 35,
+  "completion_year": 2006,
+  "unconfirmed": [
+   "architectural_height_meters (OSM tag only)",
+   "floors_above_ground (OSM tag only)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "completion_year",
+   "architect",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "guanghua_soho",
+  "name_english": "Guanghua Road SOHO",
+  "name_chinese": "光华路SOHO",
+  "architectural_height_meters": 60,
+  "roof_height_meters": null,
+  "floors_above_ground": 15,
+  "completion_year": 2008,
+  "unconfirmed": [
+   "architectural_height_meters (CTBUH snippet, building not positively identified)",
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "completion_year",
+   "architect",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "china_central_place",
+  "name_english": "China Central Place office towers (Huamao Center)",
+  "name_chinese": "华贸中心写字楼",
+  "architectural_height_meters": 167,
+  "roof_height_meters": null,
+  "floors_above_ground": 36,
+  "completion_year": 2007,
+  "unconfirmed": [
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "architect (from memory)",
+   "plan_shape",
+   "plan_dimensions (Tower 3 height estimated)",
+   "facade"
+  ]
+ },
+ {
+  "key": "beijing_ifc",
+  "name_english": "Beijing International Finance Center (Beijing IFC, West Tower A/B)",
+  "name_chinese": "北京国际财源中心（IFC）",
+  "architectural_height_meters": 153,
+  "roof_height_meters": null,
+  "floors_above_ground": 36,
+  "completion_year": 2010,
+  "unconfirmed": [
+   "floors_above_ground (36 Wikipedia, 25 OSM)",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "architect",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ },
+ {
+  "key": "chaoyang_hopson_one",
+  "name_english": "Chaoyang Hopson One",
+  "name_chinese": "朝阳合生汇",
+  "architectural_height_meters": null,
+  "roof_height_meters": null,
+  "floors_above_ground": null,
+  "completion_year": null,
+  "unconfirmed": [
+   "architectural_height_meters",
+   "floors_above_ground",
+   "floors_below_ground",
+   "gross_floor_area_square_meters",
+   "completion_year",
+   "architect",
+   "plan_shape",
+   "plan_dimensions",
+   "facade"
+  ]
+ }
+]

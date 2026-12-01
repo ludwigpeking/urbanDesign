@@ -1,0 +1,260 @@
+{
+  "districts": [
+    {
+      "district_key": "beijing_cbd",
+      "name": "Beijing Central Business District (Guomao)",
+      "boundary_definition": "Beijing CBD core area of 7.04 km2 as stated by the Beijing municipal government (the original 3.99 km2 planned in 1993/2000 plus the eastern expansion toward the East 4th Ring Road). The 84 km2 'functional zone' is NOT used here.",
+      "land_area_square_kilometers": 7.04,
+      "office_floor_area_square_meters": null,
+      "total_floor_area_square_meters": null,
+      "workers": 400000,
+      "residents": null,
+      "tallest_building_name": "CITIC Tower (China Zun)",
+      "tallest_building_height_meters": 527.7,
+      "count_buildings_over_150_meters": 27,
+      "rail_and_metro_stations_count": 8,
+      "rail_lines_note": "Beijing Subway Lines 1, 6, 10 and 14 serve the core area (Guomao is the Line 1/10 interchange); the station count of 8 (Guomao, Yong'anli, Dawanglu, Jintaixizhao, Hujialou, Jintailu, Dongdaqiao, Hongmiao) is the researcher's own reading of the network, not taken from a published source, and several of these sit on the boundary.",
+      "typical_block_size_meters": "about 200 x 300 m superblocks in the original area (roughly 150-400 m between public streets); general knowledge, not from a cited source",
+      "street_pattern_note": "Orthogonal superblock grid organised on Chang'an Avenue/Jianguo Road (east-west) and the East 3rd Ring Road (north-south), both very wide arterials with grade-separated interchange at Guomao bridge; the 3rd Ring Road is an urban expressway cutting through the district. The CBD core Z-plots around CITIC Tower have a shared underground pedestrian and service level. (General knowledge, not from a cited source.)",
+      "prime_office_rent_note": "No CBD-specific rent confirmed. Citywide Beijing Grade A effective net rent was reported as 225 RMB per square metre per month in Q4 2024, with the CBD falling faster than the city average (chyxx.com summary of market data). CBD vacancy 11.77% in Q2 2026 (Cushman & Wakefield via bjd.com.cn).",
+      "facts_year_note": "Land area: Beijing government investment pages, read 2026. Workers: Beijing government article of September 2024 mentions talent services for '400,000 white-collar workers' in the CBD, and a 2023 36Kr article says 'more than 400,000 people work here each day in about 10 km2'; neither is a statistical count and the area basis is unclear. Tallest building: Wikipedia list (527.7 m, completed 2018). Count over 150 m: Wikipedia 'List of tallest buildings in Beijing', with CBD membership assigned by the researcher from building names (27 clearly inside; Taikang and Sunshine Insurance headquarters possibly also inside), so it is an estimate. No reliable published figure was found for office stock, total floor area or residents of the 7.04 km2 core.",
+      "sources": [
+        "https://japanese.beijing.gov.cn/investinginbeijing/hotspot/INV_BJ_CBD/",
+        "https://korean.beijing.gov.cn/investinginbeijing/hotspot/INV_BJ_CBD/",
+        "https://en.wikipedia.org/wiki/Beijing_central_business_district",
+        "https://english.beijing.gov.cn/investinginbeijing/Investmentnews/202409/t20240913_3865936.html",
+        "https://www.36kr.com/p/2500598990268424",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+        "https://www.chyxx.com/industry/1223066.html",
+        "https://news.bjd.com.cn/2026/07/10/11857524.shtml"
+      ],
+      "unconfirmed": [
+        "workers",
+        "count_buildings_over_150_meters",
+        "rail_and_metro_stations_count",
+        "rail_lines_note",
+        "typical_block_size_meters",
+        "street_pattern_note",
+        "prime_office_rent_note"
+      ]
+    },
+    {
+      "district_key": "city_of_london",
+      "name": "City of London (the Square Mile)",
+      "boundary_definition": "City of London Corporation local authority area",
+      "land_area_square_kilometers": 2.9,
+      "office_floor_area_square_meters": 9381955,
+      "total_floor_area_square_meters": null,
+      "workers": 676000,
+      "residents": 8583,
+      "tallest_building_name": "22 Bishopsgate",
+      "tallest_building_height_meters": 278.2,
+      "count_buildings_over_150_meters": 12,
+      "rail_and_metro_stations_count": 13,
+      "rail_lines_note": "Seven Underground lines plus the Elizabeth line, DLR (termini at Bank and Tower Gateway), Thameslink and national rail termini at Liverpool Street, Fenchurch Street, Cannon Street, Blackfriars and Moorgate; the count of 13 treats each station complex once (Aldgate, Bank-Monument, Barbican, Blackfriars, Cannon Street, Chancery Lane, Liverpool Street, Mansion House, Moorgate, St Paul's, Fenchurch Street, City Thameslink, Tower Gateway) and excludes Farringdon, Temple, Tower Hill and Aldgate East, which lie just outside the boundary.",
+      "typical_block_size_meters": "irregular, roughly 50-100 m across, no standard block (general knowledge, not from a cited source)",
+      "street_pattern_note": "Organic street pattern that is still largely medieval (the post-1666 replanning schemes were not adopted), with narrow streets and a dense web of alleys and courts; no urban motorway inside the boundary, the widest roads being the Thames-side Upper/Lower Thames Street and London Wall. Remnants of the 1960s elevated 'Pedway' survive around the Barbican and London Wall.",
+      "prime_office_rent_note": null,
+      "facts_year_note": "Workers: 2024 (ONS Business Register and Employment Survey, City Statistics factsheet November 2026). Office floorspace: about 9.38 million m2 gross internal area as of March 2024 (City Corporation development monitoring, quoted in the City Plan 2040 offices note); the June 2026 Offices SPD says 'over 9 million m2 GIA'. Residents: 2021 census. Land area: Wikipedia infobox (1.12 sq mi). Tall buildings: completed buildings of 150 m or more located in the City of London in Wikipedia's London list (read November 2026).",
+      "sources": [
+        "https://www.cityoflondon.gov.uk/supporting-businesses/economic-research/research-publications/city-statistics-briefing",
+        "https://www.cityoflondon.gov.uk/assets/Business/COL-City-Stats-Factsheet-November-2026.pdf",
+        "https://cityoflondon.gov.uk/assets/Services-Environment/City-Plan-2040-offices-explanatory-note.pdf",
+        "https://www.cityoflondon.gov.uk/assets/Services-Environment/offices-spd-2026.pdf",
+        "https://en.wikipedia.org/wiki/City_of_London",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_and_structures_in_London"
+      ],
+      "unconfirmed": [
+        "typical_block_size_meters"
+      ]
+    },
+    {
+      "district_key": "tokyo_marunouchi",
+      "name": "Otemachi-Marunouchi-Yurakucho (OMY), Tokyo",
+      "boundary_definition": "Otemachi-Marunouchi-Yurakucho (OMY) district as defined by the OMY Council for Area Development and Management: about 120 ha between Tokyo Station and the Imperial Palace, Chiyoda ward",
+      "land_area_square_kilometers": 1.2,
+      "office_floor_area_square_meters": null,
+      "total_floor_area_square_meters": 8800000,
+      "workers": 350000,
+      "residents": null,
+      "tallest_building_name": "Tokiwabashi Tower (Tokyo Torch); Torch Tower, 385 m, is under construction on the same site",
+      "tallest_building_height_meters": 212,
+      "count_buildings_over_150_meters": null,
+      "rail_and_metro_stations_count": 13,
+      "rail_lines_note": "28 lines and 13 stations according to the OMY Council (same-name stations on different subway lines are counted separately), including JR Tokyo Station with the Shinkansen, JR Yurakucho, and the Otemachi, Nijubashimae, Hibiya and Tokyo metro stations.",
+      "typical_block_size_meters": "about 100 x 100 m to 100 x 150 m (general knowledge, not from a cited source)",
+      "street_pattern_note": "Regular orthogonal grid laid out from the 1890s, with wide avenues and the pedestrian-priority Marunouchi Naka-dori (closed to vehicles from midday to evening) as the central north-south axis; no expressway inside the district apart from the Shuto Expressway on its northern and eastern edges. An extensive underground pedestrian network links Tokyo Station, the subway stations and most building basements.",
+      "prime_office_rent_note": null,
+      "facts_year_note": "Area 120 ha, site area about 66 ha, 103 buildings, 28 lines/13 stations: OMY Council data page (read November 2026). Workers about 350,000 and about 5,000 business establishments: OMY Council, calculated from the Economic Census using data through 2021 (an older MLIT brief gives about 4,300 offices; another brief gives 230,000 workers). Total floor area: the council lists 'approximately 880 ha including future projects', converted here to 8,800,000 m2; it is not office-only and includes projects not yet built. Tallest: Wikipedia Tokyo list, Tokiwabashi Tower completed 2021. Buildings over 150 m: not counted; at least 11 completed buildings of 170 m or more fall inside the Chiyoda-ward part of the district in the Wikipedia list, but that list is incomplete below about 180 m.",
+      "sources": [
+        "https://www.tokyo-omy-council.jp/en/area/data",
+        "https://www.tokyo-omy-council.jp/en/area/",
+        "https://www.mlit.go.jp/common/001222335.pdf",
+        "https://en.wikipedia.org/wiki/List_of_tallest_structures_in_Tokyo"
+      ],
+      "unconfirmed": [
+        "total_floor_area_square_meters",
+        "typical_block_size_meters"
+      ]
+    },
+    {
+      "district_key": "lower_manhattan",
+      "name": "Lower Manhattan (Financial District, New York)",
+      "boundary_definition": "Manhattan south of Chambers Street (Alliance for Downtown New York definition) for workers and residents; the office inventory figure is Cushman & Wakefield's, which covers Manhattan south of Canal Street",
+      "land_area_square_kilometers": 2.6,
+      "office_floor_area_square_meters": 7649158,
+      "total_floor_area_square_meters": null,
+      "workers": 282009,
+      "residents": 70000,
+      "tallest_building_name": "One World Trade Center",
+      "tallest_building_height_meters": 541.3,
+      "count_buildings_over_150_meters": null,
+      "rail_and_metro_stations_count": null,
+      "rail_lines_note": "The Downtown Alliance's transit report counts 13 subway lines and two PATH lines (to New Jersey) serving the district, plus ferries; the number of stations inside the boundary was not confirmed.",
+      "typical_block_size_meters": "irregular, roughly 40-80 m x 60-150 m (general knowledge, not from a cited source)",
+      "street_pattern_note": "Irregular colonial-era street pattern of narrow streets south of City Hall, changing to planned superblocks on the World Trade Center site and Battery Park City landfill; the district is edged by West Street (a wide surface arterial) and the elevated FDR Drive on the east. No district-wide grade-separated pedestrian network, though the World Trade Center and Fulton Center concourses link stations underground.",
+      "prime_office_rent_note": "Overall asking rent 56.66 USD per sq ft per year, Class A 63.60 USD (Q2 2026, Cushman & Wakefield via Downtown Alliance); overall vacancy 22.3%.",
+      "facts_year_note": "Office inventory 82,334,848 sq ft (Q2 2026, Cushman & Wakefield, south of Canal Street) converted to m2 at 0.09290304; CBRE's Downtown market gives 82.3 million sq ft (January 2026). Workers: 282,009 total employees, of which 230,978 private sector, Q1 2025 (NYS Department of Labor via Downtown Alliance, south of Chambers Street); the NY State Comptroller reports 253,861 private-sector jobs in 2025 for the larger area south of Canal Street. Residents: about 70,000 (Downtown Alliance estimate, 2025-2026). Land area: the Downtown Alliance describes the district as 'one square mile' (2.6 km2), a round figure, not a survey. Tallest: 1,776 ft, completed 2014 (Wikipedia New York list). Buildings over 150 m: not counted, Wikipedia's New York list starts at 650 ft (198 m).",
+      "sources": [
+        "https://downtownny.com/wp-content/uploads/2026/08/Q2-26-LM-Fact-Sheet-1-Page-External-Indicators.pdf",
+        "https://downtownny.com/research/2025-lower-manhattan-real-estate-year-in-review/",
+        "https://downtownny.com/news/what-is-lower-manhattan/",
+        "https://www.osc.ny.gov/files/reports/osdc/2026/pdf/lower-manhattan-econ-snapshot-final-9-8-2026.pdf",
+        "https://mktgdocs.cbre.com/2299/10bccc69-1308-489b-9f18-e620e368e0e9-95111702/2026_MN_Annual_Inventory_FINAL.pdf",
+        "https://www.slideshare.net/AlisonBaumann/transit-report-layout-2017-final-single-pages",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_York_City"
+      ],
+      "unconfirmed": [
+        "land_area_square_kilometers",
+        "rail_lines_note",
+        "typical_block_size_meters",
+        "street_pattern_note"
+      ]
+    },
+    {
+      "district_key": "midtown_manhattan",
+      "name": "Midtown Manhattan",
+      "boundary_definition": "Two boundaries are in play. Land area and tallest building: Midtown core as defined by The Encyclopedia of New York City, 34th to 59th Street and 3rd to 8th Avenue. Office inventory: CBRE's 'Midtown' office market (nine submarkets from Penn District/Hudson Yards and Grand Central up to Plaza, roughly 30th to 65th Street, river to river), which is larger than the core.",
+      "land_area_square_kilometers": 3.0,
+      "office_floor_area_square_meters": 23049244,
+      "total_floor_area_square_meters": null,
+      "workers": null,
+      "residents": null,
+      "tallest_building_name": "Central Park Tower (225 West 57th Street); tallest office building is One Vanderbilt, 427 m",
+      "tallest_building_height_meters": 472.4,
+      "count_buildings_over_150_meters": null,
+      "rail_and_metro_stations_count": null,
+      "rail_lines_note": "Served by Grand Central Terminal (Metro-North, and Long Island Rail Road at Grand Central Madison), Penn Station on the south-west edge (Amtrak, LIRR, NJ Transit), the PATH terminus at 33rd Street and most New York City Subway trunk lines; a station count for the core was not confirmed.",
+      "typical_block_size_meters": "about 61 x 244-280 m (200 ft north-south; 800 ft between avenues west of 6th Avenue and 920 ft between 3rd and 6th Avenues, the latter split by Lexington and Madison Avenues into blocks of about 130 m)",
+      "street_pattern_note": "Strict rectangular grid from the Commissioners' Plan of 1811: north-south avenues about 30 m wide, cross streets about 18 m wide with wider two-way streets at 34th, 42nd and 57th, and Broadway cutting diagonally. No urban motorway inside the core and no district-wide elevated or underground walkway system; underground concourses exist only locally (Rockefeller Center, Grand Central).",
+      "prime_office_rent_note": null,
+      "facts_year_note": "Office inventory: CBRE Manhattan 2026 Annual Inventory Adjustment, Midtown 248.1 million sq ft in 382 buildings (249.5 million sq ft in 2025), converted at 0.09290304; CBRE counts only modernised buildings of 150,000 sq ft or more, and CoStar-based sources give about 285 million sq ft. Land area: not published; computed by the researcher as about 2.0 km (34th to 59th Street) x 1.5 km (3rd to 8th Avenue) from the 1811 grid dimensions. Workers and residents: no figure found for this boundary (a Wikipedia mirror's 'over 700,000 daily employees' could not be traced). Tallest: 1,550 ft, completed 2021 (Wikipedia New York list). Buildings over 150 m: not counted, Wikipedia's list starts at 198 m.",
+      "sources": [
+        "https://mktgdocs.cbre.com/2299/10bccc69-1308-489b-9f18-e620e368e0e9-95111702/2026_MN_Annual_Inventory_FINAL.pdf",
+        "https://transwestern.com/Upload/MarketResearchFactsheet_PDF/639047956236255256.pdf",
+        "https://en.wikipedia.org/wiki/Midtown_Manhattan",
+        "https://en.wikipedia.org/wiki/Commissioners%27_Plan_of_1811",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_New_York_City"
+      ],
+      "unconfirmed": [
+        "land_area_square_kilometers",
+        "rail_lines_note",
+        "street_pattern_note"
+      ]
+    },
+    {
+      "district_key": "chicago_loop",
+      "name": "Chicago Loop",
+      "boundary_definition": "Chicago Loop community area (community area 32): Chicago River on the north and west, Lake Michigan on the east, Roosevelt Road on the south",
+      "land_area_square_kilometers": 4.09,
+      "office_floor_area_square_meters": null,
+      "total_floor_area_square_meters": null,
+      "workers": 464000,
+      "residents": 42550,
+      "tallest_building_name": "Willis Tower",
+      "tallest_building_height_meters": 442,
+      "count_buildings_over_150_meters": null,
+      "rail_and_metro_stations_count": null,
+      "rail_lines_note": "All Chicago 'L' lines except the Yellow Line serve the Loop, on the elevated Loop and in the State Street and Dearborn Street subways; Metra's Millennium, Van Buren Street, Museum Campus/11th Street and LaSalle Street stations are inside the community area (Union Station and Ogilvie are just west of the river).",
+      "typical_block_size_meters": "about 100 x 120 m (general knowledge, not from a cited source)",
+      "street_pattern_note": "Regular orthogonal grid with the address origin at State and Madison Streets, streets about 20-24 m wide, mid-block alleys, and the elevated 'L' tracks running above Lake, Wabash, Van Buren and Wells; multi-level Wacker Drive along the river and DuSable Lake Shore Drive on the lakefront, with the Eisenhower Expressway ending at the south-west corner. The underground Pedway links more than 40 downtown blocks.",
+      "prime_office_rent_note": null,
+      "facts_year_note": "Residents: 42,550 (2020-2024 American Community Survey five-year estimate, CMAP Community Data Snapshot); 42,298 at the 2020 census. Workers: about 464,000 jobs located in the Loop in 2023, derived by the researcher from the CMAP snapshot (115,633 professional-sector jobs stated as 24.9% of employment in the Loop; US Census LEHD 2023), not a figure printed in the source. Land area: 1.58 sq mi (Wikipedia infobox); CMAP's 2023 land-use inventory totals 1,059 acres (4.29 km2). Office stock: no reliable figure found for the community area (brokers report the larger downtown CBD). Tallest: 442 m, completed 1974. Buildings over 150 m: not counted; about 40 completed buildings of 169 m or more in Wikipedia's Chicago list fall inside the community area by coordinates.",
+      "sources": [
+        "https://cmap.illinois.gov/wp-content/uploads/dlm_uploads/The-Loop.pdf",
+        "https://en.wikipedia.org/wiki/Chicago_Loop",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Chicago",
+        "https://en.wikipedia.org/wiki/Chicago_Pedway"
+      ],
+      "unconfirmed": [
+        "workers",
+        "typical_block_size_meters"
+      ]
+    },
+    {
+      "district_key": "singapore_downtown",
+      "name": "Singapore Downtown Core",
+      "boundary_definition": "Downtown Core planning area (URA Master Plan 2019 boundary), which contains the CBD subzones (Raffles Place, Cecil, Phillip, Anson, Tanjong Pagar, Maxwell, Clifford Pier) plus Marina Bay/Bayfront, City Hall, Bugis, Marina Centre and Nicoll. The office figure is the brokers' 'core CBD' private office stock, a slightly different area.",
+      "land_area_square_kilometers": 5.08,
+      "office_floor_area_square_meters": 3836896,
+      "total_floor_area_square_meters": null,
+      "workers": 332600,
+      "residents": 6230,
+      "tallest_building_name": "Guoco Tower (Tanjong Pagar)",
+      "tallest_building_height_meters": 283.7,
+      "count_buildings_over_150_meters": 53,
+      "rail_and_metro_stations_count": null,
+      "rail_lines_note": "Served by the North South, East West, Circle, Downtown and Thomson-East Coast MRT lines, with interchanges at Raffles Place, City Hall, Marina Bay, Bayfront, Promenade and Bugis; a station count inside the planning area was not confirmed.",
+      "typical_block_size_meters": "irregular, roughly 60-150 m in the older CBD and about 100 x 150 m in the Marina Bay grid (general knowledge, not from a cited source)",
+      "street_pattern_note": "Irregular colonial street pattern around Raffles Place and Shenton Way, with a planned orthogonal grid on the Marina Bay reclamation; wide one-way arterial pairs, the elevated East Coast Parkway/Marina Coastal Expressway along the southern edge, and an underground pedestrian network linking Raffles Place, Marina Bay Link Mall and CityLink to the MRT stations, plus second-storey links at Marina Bay.",
+      "prime_office_rent_note": "Core CBD Grade A gross effective rent 12.75 SGD per sq ft per month in Q3 2026 (CBRE), up from 12.20 SGD in Q3 2025.",
+      "facts_year_note": "Land area 5.08 km2 and residents 6,230 (June 2026): Wikipedia infobox citing the URA Master Plan 2019 boundary and Singapore Department of Statistics (3,190 residents at the 2020 census). Workers: 332,600 employed residents whose workplace is in the Downtown Core (General Household Survey 2025); this excludes non-resident foreign workers, so it understates daytime employment. Office: 41.3 million sq ft of private office stock in the core CBD (Newmark, March 2025, from URA data; taken from a search summary, the PDF could not be opened), converted at 0.09290304. Buildings over 150 m: parsed from Wikipedia's Singapore list and assigned to the planning area by coordinates by the researcher; treat as approximate.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Downtown_Core",
+        "https://www.singstat.gov.sg/files/d34874ea-a7de-41f0-b3d8-d682fd6cd106.pdf",
+        "https://nmrk.com/storage-nmrk/uploads/documents/Singapore-Market-Office-Insights_Final.pdf",
+        "https://www.cbre.com/press-releases/commentary-on-ura-q3-2026-statistics",
+        "https://www.ura.gov.sg/Corporate/Guidelines/Urban-Design/Downtown-Core/Downtown-Core-Planning-Area",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Singapore"
+      ],
+      "unconfirmed": [
+        "office_floor_area_square_meters",
+        "workers",
+        "count_buildings_over_150_meters",
+        "rail_lines_note",
+        "typical_block_size_meters",
+        "street_pattern_note"
+      ]
+    },
+    {
+      "district_key": "hong_kong_central",
+      "name": "Central, Hong Kong",
+      "boundary_definition": "Central District on the north shore of Hong Kong Island (Central plus Admiralty), from Aberdeen Street on the west to Admiralty on the east, with no official boundary or published area. The office figure uses the Rating and Valuation Department's 'Central' sub-district.",
+      "land_area_square_kilometers": null,
+      "office_floor_area_square_meters": 2242100,
+      "total_floor_area_square_meters": null,
+      "workers": null,
+      "residents": null,
+      "tallest_building_name": "Two International Finance Centre",
+      "tallest_building_height_meters": 412,
+      "count_buildings_over_150_meters": null,
+      "rail_and_metro_stations_count": 3,
+      "rail_lines_note": "Central, Hong Kong and Admiralty MTR stations, served by the Island, Tsuen Wan, Tung Chung, Airport Express, South Island and East Rail lines (Sheung Wan station lies just west of the boundary).",
+      "typical_block_size_meters": "irregular, roughly 50 x 100 m (general knowledge, not from a cited source)",
+      "street_pattern_note": "Linear organic pattern of parallel east-west roads (Queen's Road, Des Voeux Road, Connaught Road) following successive reclamation shorelines, crossed by short streets and steep 'ladder streets' uphill; Connaught Road Central and Harcourt Road form a wide expressway-like corridor with flyovers. The Central Elevated Walkway footbridge network spans Admiralty, Central and part of Sheung Wan, and the Central-Mid-Levels escalator climbs the hillside.",
+      "prime_office_rent_note": null,
+      "facts_year_note": "Office: private office stock (all grades, internal floor area) in the Rating and Valuation Department's 'Central' sub-district at year-end 2024, with 13.9% vacant; the whole Central and Western district had 3,320,600 m2. Workers: no figure found for Central alone (a property agency quotes 321,853 employed for the whole Central and Western district, without a year). Tallest: 412 m, completed 2003 (Wikipedia Hong Kong list). Buildings over 150 m: not counted, the Wikipedia list starts at 180 m; about 19 completed buildings of 180 m or more fall inside Central and Admiralty by coordinates. Station count of 3 is the researcher's count from the Wikipedia article.",
+      "sources": [
+        "https://www.rvd.gov.hk/datagovhk/Off_Stock_Completions_and_Vacancy_by_District.xls",
+        "https://data.gov.hk/en-data/dataset/hk-rvd-tsinfo_rvd-property-market-statistics/resource/e4625fa7-ad53-4ab2-aaf9-74f107ee9002",
+        "https://en.wikipedia.org/wiki/Central,_Hong_Kong",
+        "https://en.wikipedia.org/wiki/Central_Elevated_Walkway",
+        "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Hong_Kong",
+        "https://www.midlandici.com.hk/en/district/Central And Western District-1"
+      ],
+      "unconfirmed": [
+        "typical_block_size_meters"
+      ]
+    }
+  ]
+}

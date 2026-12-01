@@ -1,0 +1,233 @@
+#usda 1.0
+(
+    defaultPrim = "BuildingTemplates"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "BuildingTemplates"
+{
+    def Xform "office"
+    {
+        def Xform "office_center_core_tower" (
+            prepend references = @./usd/office_center_core_tower.usdc@
+        )
+        {
+            double3 xformOp:translate = (24, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_side_core_midrise" (
+            prepend references = @./usd/office_side_core_midrise.usdc@
+        )
+        {
+            double3 xformOp:translate = (96, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_double_core_slab" (
+            prepend references = @./usd/office_double_core_slab.usdc@
+        )
+        {
+            double3 xformOp:translate = (180, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_separated_core" (
+            prepend references = @./usd/office_separated_core.usdc@
+        )
+        {
+            double3 xformOp:translate = (267, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_mixed_use_supertall" (
+            prepend references = @./usd/office_mixed_use_supertall.usdc@
+        )
+        {
+            double3 xformOp:translate = (347, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_setback_terrace_tower" (
+            prepend references = @./usd/office_setback_terrace_tower.usdc@
+        )
+        {
+            double3 xformOp:translate = (441, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_polygon_curtain_tower" (
+            prepend references = @./usd/office_polygon_curtain_tower.usdc@
+        )
+        {
+            double3 xformOp:translate = (532, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_polygon_ribbon_block" (
+            prepend references = @./usd/office_polygon_ribbon_block.usdc@
+        )
+        {
+            double3 xformOp:translate = (610, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_polygon_setback_tower" (
+            prepend references = @./usd/office_polygon_setback_tower.usdc@
+        )
+        {
+            double3 xformOp:translate = (697, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "office_polygon_courtyard_block" (
+            prepend references = @./usd/office_polygon_courtyard_block.usdc@
+        )
+        {
+            double3 xformOp:translate = (804, 34, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "residential"
+    {
+        def Xform "residential_tower_mansion" (
+            prepend references = @./usd/residential_tower_mansion.usdc@
+        )
+        {
+            double3 xformOp:translate = (18, 120, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "residential_gallery_slab" (
+            prepend references = @./usd/residential_gallery_slab.usdc@
+        )
+        {
+            double3 xformOp:translate = (97, 120, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "residential_danchi_walkup" (
+            prepend references = @./usd/residential_danchi_walkup.usdc@
+        )
+        {
+            double3 xformOp:translate = (190, 120, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "residential_luxury_tower" (
+            prepend references = @./usd/residential_luxury_tower.usdc@
+        )
+        {
+            double3 xformOp:translate = (272, 120, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "residential_terraced_court" (
+            prepend references = @./usd/residential_terraced_court.usdc@
+        )
+        {
+            double3 xformOp:translate = (350, 120, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "department_store"
+    {
+        def Xform "department_store_terminal" (
+            prepend references = @./usd/department_store_terminal.usdc@
+        )
+        {
+            double3 xformOp:translate = (45, 207, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "department_store_classic" (
+            prepend references = @./usd/department_store_classic.usdc@
+        )
+        {
+            double3 xformOp:translate = (156, 207, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "department_store_fashion_building" (
+            prepend references = @./usd/department_store_fashion_building.usdc@
+        )
+        {
+            double3 xformOp:translate = (243, 207, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "department_store_luxury_flagship" (
+            prepend references = @./usd/department_store_luxury_flagship.usdc@
+        )
+        {
+            double3 xformOp:translate = (344, 207, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "department_store_urban_core" (
+            prepend references = @./usd/department_store_urban_core.usdc@
+        )
+        {
+            double3 xformOp:translate = (464, 207, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "retail"
+    {
+        def Xform "retail_zakkyo_building" (
+            prepend references = @./usd/retail_zakkyo_building.usdc@
+        )
+        {
+            double3 xformOp:translate = (4, 292, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "retail_shotengai_arcade" (
+            prepend references = @./usd/retail_shotengai_arcade.usdc@
+        )
+        {
+            double3 xformOp:translate = (86, 292, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "retail_terrace_mall" (
+            prepend references = @./usd/retail_terrace_mall.usdc@
+        )
+        {
+            double3 xformOp:translate = (196, 292, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "retail_rooftop_park_mall" (
+            prepend references = @./usd/retail_rooftop_park_mall.usdc@
+        )
+        {
+            double3 xformOp:translate = (338, 292, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "retail_flagship_boutique" (
+            prepend references = @./usd/retail_flagship_boutique.usdc@
+        )
+        {
+            double3 xformOp:translate = (455, 292, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "stadium"
+    {
+        def Xform "stadium_round_arena" (
+            prepend references = @./usd/stadium_round_arena.usdc@
+        )
+        {
+            double3 xformOp:translate = (64.75, 406.75, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

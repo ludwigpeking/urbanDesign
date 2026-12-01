@@ -1,0 +1,64 @@
+{
+  "coordinate_note": "Every district is described in its own local frame: metres east (x) and north (y) of the centre below, Z up, Z = 0 at street level. Beijing uses UTM 50N (EPSG:32650) like the rest of the BetterBeijing basemap; the other districts use their own UTM zone so that distances stay true to scale. The Beijing centre is the Guomao interchange (East 3rd Ring Road x Jianguo Road), in WGS-84 as in OpenStreetMap; coordinates copied from Chinese map services (GCJ-02 / BD-09) lie about 500 m further east and must be converted first.",
+  "study_site_key": "beijing_cbd",
+  "sites": {
+    "beijing_cbd": {
+      "display_name": "Beijing CBD, Guomao / 北京CBD 国贸",
+      "center_latitude": 39.907,
+      "center_longitude": 116.4557,
+      "utm_epsg_code": 32650,
+      "window_half_size_meters": 1800,
+      "fit_view_width_meters": 3200,
+      "keep_context_inside_site_boundary": true
+    },
+    "city_of_london": {
+      "display_name": "City of London",
+      "center_latitude": 51.5138,
+      "center_longitude": -0.085,
+      "utm_epsg_code": 32630,
+      "window_half_size_meters": 1500
+    },
+    "tokyo_marunouchi": {
+      "display_name": "Marunouchi – Otemachi, Tokyo / 丸の内・大手町",
+      "center_latitude": 35.683,
+      "center_longitude": 139.765,
+      "utm_epsg_code": 32654,
+      "window_half_size_meters": 1500
+    },
+    "lower_manhattan": {
+      "display_name": "Lower Manhattan (Downtown), New York",
+      "center_latitude": 40.7075,
+      "center_longitude": -74.01,
+      "utm_epsg_code": 32618,
+      "window_half_size_meters": 1500
+    },
+    "midtown_manhattan": {
+      "display_name": "Midtown Manhattan, New York",
+      "center_latitude": 40.756,
+      "center_longitude": -73.98,
+      "utm_epsg_code": 32618,
+      "window_half_size_meters": 1500
+    },
+    "chicago_loop": {
+      "display_name": "The Loop, Chicago",
+      "center_latitude": 41.881,
+      "center_longitude": -87.631,
+      "utm_epsg_code": 32616,
+      "window_half_size_meters": 1500
+    },
+    "singapore_downtown": {
+      "display_name": "Raffles Place – Marina Bay, Singapore",
+      "center_latitude": 1.2825,
+      "center_longitude": 103.8525,
+      "utm_epsg_code": 32648,
+      "window_half_size_meters": 1500
+    },
+    "hong_kong_central": {
+      "display_name": "Central – Admiralty, Hong Kong / 中環",
+      "center_latitude": 22.2815,
+      "center_longitude": 114.16,
+      "utm_epsg_code": 32650,
+      "window_half_size_meters": 1500
+    }
+  }
+}

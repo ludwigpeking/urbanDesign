@@ -1,0 +1,1018 @@
+{
+ "buildings": [
+  {
+   "mesh_file": "citic_tower.mesh",
+   "replaced_context_building_ids": [
+    "way/599547918"
+   ],
+   "key": "citic_tower",
+   "display_name": "CITIC Tower (China Zun), plot Z15 中信大厦（中国尊）",
+   "usd_file": "signature_buildings/citic_tower.usdc",
+   "site_position_meters": [
+    390.71,
+    497.21
+   ],
+   "latitude": 39.911501,
+   "longitude": 116.460236,
+   "model_top_meters": 527.7,
+   "model_size_meters": [
+    79.3,
+    79.3
+   ],
+   "architectural_height_meters": 527.7,
+   "floors_above_ground": 108,
+   "completion_year": 2018,
+   "architect": "Kohn Pedersen Fox (design); TFP Farrells (land-bid concept); BIAD (architect of record); Arup (structure)",
+   "triangle_count": 41472,
+   "how_modelled": "Profile from published dimensions (78 / 54 / 69 m); corner radius and belt positions estimated.",
+   "unconfirmed_facts": [
+    "roof_height_meters (English Wikipedia: top floor 522 m; Chinese Wikipedia: roof 515 m)",
+    "floors_above_ground (108 in Chinese sources, 109 in CTBUH / English Wikipedia)",
+    "floors_below_ground (7 in Chinese sources, 8 in English Wikipedia)",
+    "plan_dimensions: core size, corner radius, exact top width (69 vs 70 m)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/China_Zun",
+    "https://zh.wikipedia.org/wiki/中国尊",
+    "https://koreascience.kr/article/JAKO201627038926390.page",
+    "https://www.archcollege.com/43119.html",
+    "https://www.sohu.com/a/971018494_121119353",
+    "https://www.sohu.com/a/493825955_121123912",
+    "https://www.openstreetmap.org/way/599547918"
+   ]
+  },
+  {
+   "mesh_file": "china_world_trade_center_tower_3a.mesh",
+   "replaced_context_building_ids": [
+    "way/116944490"
+   ],
+   "key": "china_world_trade_center_tower_3a",
+   "display_name": "China World Trade Center Tower 3A (China World Tower / Tower III) 国贸三期A（国贸大厦A座）",
+   "usd_file": "signature_buildings/china_world_trade_center_tower_3a.usdc",
+   "site_position_meters": [
+    -282.32,
+    442.97
+   ],
+   "latitude": 39.910975,
+   "longitude": 116.452365,
+   "model_top_meters": 330.0,
+   "model_size_meters": [
+    53.4,
+    53.4
+   ],
+   "architectural_height_meters": 330,
+   "floors_above_ground": 74,
+   "completion_year": 2010,
+   "architect": "Skidmore, Owings & Merrill (SOM) with Wong Tung & Partners; Arup (structure)",
+   "triangle_count": 5376,
+   "how_modelled": "Base 52.2 m published; top width (45 m), crown and belt positions estimated. Podium not modelled.",
+   "unconfirmed_facts": [
+    "plan_dimensions: top plan size, crown height split, podium height and extent",
+    "roof_height_meters (this is the top floor level)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/China_World_Trade_Center_Tower_III",
+    "https://www.sohu.com/a/493825955_121123912",
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://doaj.org/article/78b0b7ad82ed4ee1ad1164292af22028",
+    "https://www.arup.com/projects/china-world-trade-center-phase-three",
+    "https://www.openstreetmap.org/way/116944490"
+   ]
+  },
+  {
+   "mesh_file": "china_world_trade_center_tower_3b.mesh",
+   "replaced_context_building_ids": [
+    "way/916885302"
+   ],
+   "key": "china_world_trade_center_tower_3b",
+   "display_name": "China World Trade Center Tower 3B (China World Tower B) 国贸三期B（国贸大厦B座）",
+   "usd_file": "signature_buildings/china_world_trade_center_tower_3b.usdc",
+   "site_position_meters": [
+    -93.22,
+    502.28
+   ],
+   "latitude": 39.91152,
+   "longitude": 116.454574,
+   "model_top_meters": 295.6,
+   "model_size_meters": [
+    57.2,
+    62.1
+   ],
+   "architectural_height_meters": 295.6,
+   "floors_above_ground": 59,
+   "completion_year": 2017,
+   "architect": "Skidmore, Owings & Merrill (SOM) with Wong Tung & Partners; Arup (structure)",
+   "triangle_count": 8560,
+   "how_modelled": "Plan from the OpenStreetMap outline; segment height (6 storeys) estimated. Podium not modelled.",
+   "unconfirmed_facts": [
+    "plan_dimensions (OSM footprint only; segment heights and podium estimated)",
+    "floors_above_ground (59 CTBUH / contractor; SOM 58; Wong Tung 60; Chinese Wikipedia 63)",
+    "gross_floor_area_square_meters (CTBUH 225,806; Arup about 230,000 for the phase)",
+    "facade"
+   ],
+   "sources": [
+    "https://www.skyscrapercenter.com/building/china-world-trade-center-phase-3b/14251",
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "http://www.sasac.gov.cn/n2588025/n2588124/c3807942/content.html",
+    "https://www.archdaily.com/232677/soms-newest-building-at-beijings-china-world-trade-center-cwtc-complex",
+    "https://www.openstreetmap.org/way/916885302"
+   ]
+  },
+  {
+   "mesh_file": "cctv_headquarters.mesh",
+   "replaced_context_building_ids": [
+    "way/547523486",
+    "way/547523487",
+    "way/548126516",
+    "way/548126517",
+    "relation/7820447"
+   ],
+   "key": "cctv_headquarters",
+   "display_name": "CCTV Headquarters 中央电视台总部大楼",
+   "usd_file": "signature_buildings/cctv_headquarters.usdc",
+   "site_position_meters": [
+    198.04,
+    754.78
+   ],
+   "latitude": 39.913811,
+   "longitude": 116.457963,
+   "model_top_meters": 234.2,
+   "model_size_meters": [
+    161.5,
+    162.2
+   ],
+   "architectural_height_meters": 234,
+   "floors_above_ground": 54,
+   "completion_year": 2012,
+   "architect": "OMA (Rem Koolhaas, Ole Scheeren) with ECADI; Arup (structure)",
+   "triangle_count": 6220,
+   "how_modelled": "Envelope, lean (6 degrees), tower plans, overhang underside (162.2 m) and base height from published figures; Tower 2 height (210 m, also given as 194 m), the roof slope and the base arm depth are estimates. The real bracing is irregular; a regular diagonal grid stands in for it.",
+   "unconfirmed_facts": [
+    "plan_dimensions: which corner carries Tower 1 (north-west) and which Tower 2 (south-east) is inferred from 'overhang extends 75 m to the west and 67 m to the south' plus the OSM building parts, not stated outright in a source",
+    "plan_dimensions: orientation of the long side of each tower (inferred from the cantilever arithmetic)",
+    "plan_dimensions: Tower 2 height (210 m vs 194 m) and the exact slope of the roof plane",
+    "plan_dimensions: tower plan sizes (43 x 58 / 43 x 50 vs 40 x 60 / 40 x 52)",
+    "plan_dimensions: base arm depth",
+    "floors_above_ground (51 Arup / Wikipedia, 54 CTBUH)",
+    "floors_below_ground (3 CTBUH, 4 other)",
+    "gross_floor_area_square_meters (473,000 design figure; Wikipedia infobox 389,079; CTBUH tower GFA 316,000)",
+    "latitude / longitude (centre of the OSM loop outline; Wikipedia gives 39.91347, 116.45805)"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/CCTV_Headquarters",
+    "https://www.skyscrapercenter.com/building/cctv-headquarters/1068",
+    "https://bbs.co188.com/thread-9078807-1-1.html",
+    "https://en.wikiarquitectura.com/building/CCTV-Headquarters/",
+    "https://www.enr.com/articles/13282-looping-leaning-tube-in-beijing-is-an-antidote-to-the-skyscraper",
+    "https://www.slideshare.net/slideshow/d6-e6-ab4-d-19-bb-316-e-4017-a36-ecedce0-d6/3530220",
+    "https://www.istructe.org/structural-awards/projects/2013/china-central-television-new-headquarters/",
+    "https://www.arup.com/news-and-events/handover-ceremony-for-cctv-hq",
+    "https://www.sohu.com/a/971018494_121119353",
+    "https://www.openstreetmap.org/relation/7820447"
+   ]
+  },
+  {
+   "mesh_file": "tvcc_mandarin_oriental.mesh",
+   "replaced_context_building_ids": [
+    "way/116944495"
+   ],
+   "key": "tvcc_mandarin_oriental",
+   "display_name": "Television Cultural Center (TVCC), former Mandarin Oriental hotel tower 北京电视文化中心（央视电视文化中心 TVCC）",
+   "usd_file": "signature_buildings/tvcc_mandarin_oriental.usdc",
+   "site_position_meters": [
+    152.83,
+    971.16
+   ],
+   "latitude": 39.915758,
+   "longitude": 116.457419,
+   "model_top_meters": 159.0,
+   "model_size_meters": [
+    175.3,
+    79.9
+   ],
+   "architectural_height_meters": 159,
+   "floors_above_ground": 31,
+   "completion_year": 2012,
+   "architect": "OMA (Rem Koolhaas, Ole Scheeren) with ECADI; Arup (structure)",
+   "triangle_count": 1016,
+   "how_modelled": "ESTIMATED MASSING: no published plan was found; only the height (159 m) and the plot outline are real.",
+   "unconfirmed_facts": [
+    "latitude / longitude (Wikipedia point, not a measured tower centre)",
+    "plan_shape",
+    "plan_dimensions (all estimated)",
+    "floors_above_ground (31 CTBUH, 34 Wikipedia)",
+    "floors_below_ground",
+    "completion_year (structure 2009, burnt February 2009, restored about 2012; CTBUH lists 2016)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Television_Cultural_Center",
+    "https://www.skyscrapercenter.com/building/tvcc/3418",
+    "https://buro-os.com/projects/tvcc",
+    "https://www.openstreetmap.org/way/116944495"
+   ]
+  },
+  {
+   "mesh_file": "china_world_tower_1.mesh",
+   "replaced_context_building_ids": [
+    "way/233523270"
+   ],
+   "key": "china_world_tower_1",
+   "display_name": "China World Tower 1 (China World Office 1) 国贸写字楼1座（国贸大厦1座）",
+   "usd_file": "signature_buildings/china_world_tower_1.usdc",
+   "site_position_meters": [
+    -302.8,
+    124.96
+   ],
+   "latitude": 39.908109,
+   "longitude": 116.452149,
+   "model_top_meters": 155.0,
+   "model_size_meters": [
+    47.8,
+    45.1
+   ],
+   "architectural_height_meters": 155,
+   "floors_above_ground": 38,
+   "completion_year": 1990,
+   "architect": "Nikken Sekkei (with Sobel / Roth for the first-phase master plan)",
+   "triangle_count": 1572,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "floors_above_ground (38 in OSM, 39 in Wikipedia list)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year (opened 30 August 1990; some lists say 1989)",
+    "plan_dimensions (OSM footprint only)",
+    "facade"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/233523270"
+   ]
+  },
+  {
+   "mesh_file": "china_world_tower_2.mesh",
+   "replaced_context_building_ids": [
+    "way/33459526"
+   ],
+   "key": "china_world_tower_2",
+   "display_name": "China World Tower 2 (China World Office 2) 国贸大厦2座（国贸写字楼2座）",
+   "usd_file": "signature_buildings/china_world_tower_2.usdc",
+   "site_position_meters": [
+    -122.12,
+    280.32
+   ],
+   "latitude": 39.909519,
+   "longitude": 116.454251,
+   "model_top_meters": 155.0,
+   "model_size_meters": [
+    49.8,
+    50.3
+   ],
+   "architectural_height_meters": 155,
+   "floors_above_ground": 38,
+   "completion_year": 1999,
+   "architect": "Wong & Ouyang (HK)",
+   "triangle_count": 1730,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_dimensions (OSM footprint only)",
+    "facade"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/33459526"
+   ]
+  },
+  {
+   "mesh_file": "china_world_hotel.mesh",
+   "replaced_context_building_ids": [
+    "way/33459419"
+   ],
+   "key": "china_world_hotel",
+   "display_name": "China World Hotel (Shangri-La) 中国大饭店",
+   "usd_file": "signature_buildings/china_world_hotel.usdc",
+   "site_position_meters": [
+    -232.63,
+    201.61
+   ],
+   "latitude": 39.908804,
+   "longitude": 116.452964,
+   "model_top_meters": 80.0,
+   "model_size_meters": [
+    164.5,
+    80.9
+   ],
+   "architectural_height_meters": 80,
+   "floors_above_ground": 21,
+   "completion_year": 1990,
+   "architect": "Nikken Sekkei (first phase of the China World Trade Center)",
+   "triangle_count": 3720,
+   "how_modelled": "Arc slab (chord 115 m, 20 m deep, hollow side south) and its place read off the aerial photo; 21 storeys published; height 80 m and the 15 m podium are estimates.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (estimate)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape (curvature)",
+    "plan_dimensions (slab depth and podium height estimated)",
+    "facade"
+   ],
+   "sources": [
+    "https://zh.wikipedia.org/wiki/中国国际贸易中心",
+    "https://www.openstreetmap.org/way/33459419",
+    "https://www.cwtc.com/about.html (owner's master plan drawing)"
+   ]
+  },
+  {
+   "mesh_file": "china_world_apartments.mesh",
+   "replaced_context_building_ids": [
+    "way/33459557",
+    "way/233523277"
+   ],
+   "key": "china_world_apartments",
+   "display_name": "China World Apartments (North and South Lodge) 国贸公寓（南、北公寓）",
+   "usd_file": "signature_buildings/china_world_apartments.usdc",
+   "site_position_meters": [
+    -370.06,
+    277.27
+   ],
+   "latitude": 39.909478,
+   "longitude": 116.451351,
+   "model_top_meters": 100.0,
+   "model_size_meters": [
+    41.3,
+    105.6
+   ],
+   "architectural_height_meters": 100,
+   "floors_above_ground": 30,
+   "completion_year": 1990,
+   "architect": "Nikken Sekkei / Sobel-Emery Roth (sources disagree)",
+   "triangle_count": 2000,
+   "how_modelled": "North and South Lodge on their OpenStreetMap outlines; 30 storeys published, height 100 m estimated (SkyscraperPage: 106 m, unconfirmed).",
+   "unconfirmed_facts": [
+    "architectural_height_meters (no official figure; 30 storeys x 3.3 m)",
+    "facade"
+   ],
+   "sources": [
+    "https://www.cwtc.com/about.html",
+    "SkyscraperPage (106 m, marked unconfirmed)",
+    "see 01_survey/height_check/guomao_phase_1_massing.md"
+   ]
+  },
+  {
+   "mesh_file": "beijing_yintai_centre.mesh",
+   "replaced_context_building_ids": [
+    "way/226280808",
+    "way/226280809",
+    "way/916885301"
+   ],
+   "key": "beijing_yintai_centre",
+   "display_name": "Beijing Yintai Centre Tower 2 (Park Tower / Park Hyatt) 北京银泰中心主楼（柏悦酒店 / 柏悦府）",
+   "usd_file": "signature_buildings/beijing_yintai_centre.usdc",
+   "site_position_meters": [
+    -226.08,
+    -128.17
+   ],
+   "latitude": 39.905833,
+   "longitude": 116.453064,
+   "model_top_meters": 249.9,
+   "model_size_meters": [
+    204.3,
+    97.2
+   ],
+   "architectural_height_meters": 249.9,
+   "floors_above_ground": 63,
+   "completion_year": 2008,
+   "architect": "John Portman & Associates; LeMessurier (structure)",
+   "triangle_count": 3784,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "floors_below_ground",
+    "gross_floor_area_square_meters (whole complex, from memory)",
+    "completion_year (2007 or 2008)",
+    "plan_dimensions (OSM footprint; lantern and podium heights estimated)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_Yintai_Centre",
+    "https://en.wikipedia.org/wiki/Beijing_Yintai_Centre_Tower_2",
+    "https://www.openstreetmap.org/way/916885301",
+    "https://www.openstreetmap.org/way/226280805"
+   ]
+  },
+  {
+   "mesh_file": "fortune_financial_center.mesh",
+   "replaced_context_building_ids": [
+    "way/338085198"
+   ],
+   "key": "fortune_financial_center",
+   "display_name": "Fortune Financial Center (Fortune Plaza Phase 3) 财富金融中心（北京财富中心三期）",
+   "usd_file": "signature_buildings/fortune_financial_center.usdc",
+   "site_position_meters": [
+    -113.59,
+    1048.54
+   ],
+   "latitude": 39.916441,
+   "longitude": 116.454296,
+   "model_top_meters": 267.0,
+   "model_size_meters": [
+    43.7,
+    66.9
+   ],
+   "architectural_height_meters": 267,
+   "floors_above_ground": 60,
+   "completion_year": 2014,
+   "architect": "P&T Architects & Engineers",
+   "triangle_count": 20928,
+   "how_modelled": "Plan 41 x 64 m from the OpenStreetMap outline; the narrowing of the top 40 m is estimated.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (265 m in the Wikipedia list and OSM, 267 m in the Fortune Plaza article)",
+    "floors_above_ground (63 Wikipedia list, 55 OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters (from memory)",
+    "plan_dimensions (OSM footprint; crown geometry estimated)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fortune_Plaza",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/338085198"
+   ]
+  },
+  {
+   "mesh_file": "jing_guang_centre.mesh",
+   "replaced_context_building_ids": [
+    "way/156297781"
+   ],
+   "key": "jing_guang_centre",
+   "display_name": "Jing Guang Centre 京广中心",
+   "usd_file": "signature_buildings/jing_guang_centre.usdc",
+   "site_position_meters": [
+    -103.53,
+    1320.07
+   ],
+   "latitude": 39.918888,
+   "longitude": 116.454394,
+   "model_top_meters": 208.0,
+   "model_size_meters": [
+    53.4,
+    53.6
+   ],
+   "architectural_height_meters": 208,
+   "floors_above_ground": 52,
+   "completion_year": 1990,
+   "architect": "Nihon Sekkei",
+   "triangle_count": 2984,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (208 Wikipedia, 208.7 OSM, 209 press)",
+    "floors_above_ground (52 or 53)",
+    "gross_floor_area_square_meters (from memory; a press text prints 23,941 m2, which is clearly not the building GFA)",
+    "architect",
+    "completion_year (1989 or 1990)",
+    "use_mix (order of the three zones)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jing_Guang_Centre",
+    "https://www.sohu.com/a/971018494_121119353",
+    "https://www.openstreetmap.org/way/156297781"
+   ]
+  },
+  {
+   "mesh_file": "beijing_tv_centre.mesh",
+   "replaced_context_building_ids": [
+    "way/220881238"
+   ],
+   "key": "beijing_tv_centre",
+   "display_name": "Beijing TV Centre 北京电视中心",
+   "usd_file": "signature_buildings/beijing_tv_centre.usdc",
+   "site_position_meters": [
+    555.04,
+    -185.78
+   ],
+   "latitude": 39.905357,
+   "longitude": 116.462206,
+   "model_top_meters": 239.0,
+   "model_size_meters": [
+    63.1,
+    69.6
+   ],
+   "architectural_height_meters": 239.0,
+   "floors_above_ground": 41,
+   "completion_year": 2006,
+   "architect": "Nikken Sekkei with BIAD",
+   "triangle_count": 1008,
+   "how_modelled": "Outline identified by position; roof at about 200 m is an estimate, the mast reaches 239 m. The braced frame is not modelled.",
+   "unconfirmed_facts": [
+    "roof_height_meters (estimate; 239 m is the antenna tip)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters (from memory)",
+    "plan_shape",
+    "plan_dimensions (OSM outline is unnamed; identified by position)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Beijing_TV_Centre",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/220881238"
+   ]
+  },
+  {
+   "mesh_file": "peoples_daily_new_headquarters.mesh",
+   "replaced_context_building_ids": [
+    "way/786151472"
+   ],
+   "key": "peoples_daily_new_headquarters",
+   "display_name": "People's Daily New Headquarters 人民日报社新楼（报刊综合业务楼 / 新媒体大厦）",
+   "usd_file": "signature_buildings/peoples_daily_new_headquarters.usdc",
+   "site_position_meters": [
+    768.08,
+    1234.17
+   ],
+   "latitude": 39.918161,
+   "longitude": 116.464599,
+   "model_top_meters": 179.7,
+   "model_size_meters": [
+    101.3,
+    73.3
+   ],
+   "architectural_height_meters": 179.7,
+   "floors_above_ground": 33,
+   "completion_year": 2015,
+   "architect": "Zhou Qi, Architects & Engineers Co. of Southeast University",
+   "triangle_count": 14556,
+   "how_modelled": "Plan from the OpenStreetMap outline; the bulging profile is estimated and the entrance arches are not modelled.",
+   "unconfirmed_facts": [
+    "plan_dimensions (OSM footprint; vertical profile estimated)",
+    "gross_floor_area_square_meters (88,856 in one source, 150,000 in China Daily)",
+    "facade"
+   ],
+   "sources": [
+    "https://www.archdaily.com/781436/peoples-daily-hq-architects-and-engineers-associates-of-southeast-university",
+    "https://www.e-architect.com/beijing/peoples-daily-hq-office-beijing",
+    "https://www.openstreetmap.org/way/786151472"
+   ]
+  },
+  {
+   "mesh_file": "samsung_china_headquarters.mesh",
+   "replaced_context_building_ids": [
+    "way/764434414"
+   ],
+   "key": "samsung_china_headquarters",
+   "display_name": "Samsung China Headquarters, plot Z2b 三星大厦（三星中国总部）",
+   "usd_file": "signature_buildings/samsung_china_headquarters.usdc",
+   "site_position_meters": [
+    238.56,
+    425.04
+   ],
+   "latitude": 39.910842,
+   "longitude": 116.458461,
+   "model_top_meters": 260.0,
+   "model_size_meters": [
+    59.2,
+    51.2
+   ],
+   "architectural_height_meters": 260,
+   "floors_above_ground": 57,
+   "completion_year": 2018,
+   "architect": "SMDP (design) with Samoo Architects & Engineers; BIAD (local)",
+   "triangle_count": 9148,
+   "how_modelled": "The OpenStreetMap outline is the plot edge; tower plan 58 x 50 m is an estimate. The diagonal folds and the sloped crown are not modelled.",
+   "unconfirmed_facts": [
+    "plan_shape",
+    "plan_dimensions (OSM outline is the plot edge; tower size estimated)",
+    "completion_year (2018 CTBUH, 2019 Arcadis)",
+    "facade"
+   ],
+   "sources": [
+    "https://www.skyscrapercenter.com/building/samsung-china-headquarters/16367",
+    "https://www.arcadis.com/zh-cn/projects/asia/china/samsung-china-hq",
+    "https://www.openstreetmap.org/way/764434414"
+   ]
+  },
+  {
+   "mesh_file": "cp_center_zhengda.mesh",
+   "replaced_context_building_ids": [
+    "way/599547915",
+    "way/662019986"
+   ],
+   "key": "cp_center_zhengda",
+   "display_name": "CP Center / Zhengda Center and World Chinese Entrepreneurs Center (twin towers), plot Z14 正大中心 + 世界华商中心（Z14地块双塔）",
+   "usd_file": "signature_buildings/cp_center_zhengda.usdc",
+   "site_position_meters": [
+    531.3,
+    462.07
+   ],
+   "latitude": 39.911192,
+   "longitude": 116.461883,
+   "model_top_meters": 238.0,
+   "model_size_meters": [
+    52.2,
+    133.4
+   ],
+   "architectural_height_meters": 238,
+   "floors_above_ground": 48,
+   "completion_year": 2018,
+   "architect": "Gensler (design) with a local design institute",
+   "triangle_count": 35948,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "floors_above_ground (48 in Wikipedia / SkyscraperPage, 45 in OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_shape (corner rounding)",
+    "plan_dimensions (OSM footprint; crown estimated)",
+    "facade"
+   ],
+   "sources": [
+    "https://skyscrapercenter.com/building/z14-plot-tower-1/18475",
+    "https://skyscraperpage.com/b104064",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/662019986",
+    "https://www.openstreetmap.org/way/599547915"
+   ]
+  },
+  {
+   "mesh_file": "sunshine_insurance_headquarters.mesh",
+   "replaced_context_building_ids": [
+    "way/764434415"
+   ],
+   "key": "sunshine_insurance_headquarters",
+   "display_name": "Sunshine Insurance Headquarters (Sunshine Financial Center), plot Z2a 阳光金融中心（阳光保险总部）",
+   "usd_file": "signature_buildings/sunshine_insurance_headquarters.usdc",
+   "site_position_meters": [
+    140.99,
+    421.52
+   ],
+   "latitude": 39.910805,
+   "longitude": 116.457319,
+   "model_top_meters": 205.0,
+   "model_size_meters": [
+    61.2,
+    46.4
+   ],
+   "architectural_height_meters": 205,
+   "floors_above_ground": 43,
+   "completion_year": 2021,
+   "architect": "Woods Bagot",
+   "triangle_count": 7204,
+   "how_modelled": "Outline identified by position and it is the plot edge; tower plan 60 x 45 m is an estimate.",
+   "unconfirmed_facts": [
+    "latitude / longitude (unnamed OSM outline, identified by position)",
+    "roof_height_meters (193.8 m appears in a second CTBUH record for the same tower)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ],
+   "sources": [
+    "https://www.skyscrapercenter.com/building/sunshine-insurance-headquarters/26845",
+    "https://www.woodsbagot.com/projects/sunshine-insurance-beijing-headquarters",
+    "https://skyscraperpage.com/b107730",
+    "https://www.openstreetmap.org/way/764434415"
+   ]
+  },
+  {
+   "mesh_file": "taikang_headquarters.mesh",
+   "replaced_context_building_ids": [
+    "way/764434360"
+   ],
+   "key": "taikang_headquarters",
+   "display_name": "Taikang Headquarters Building, plot Z12 泰康集团大厦",
+   "usd_file": "signature_buildings/taikang_headquarters.usdc",
+   "site_position_meters": [
+    513.88,
+    322.52
+   ],
+   "latitude": 39.909934,
+   "longitude": 116.461689,
+   "model_top_meters": 223.4,
+   "model_size_meters": [
+    47.4,
+    55.3
+   ],
+   "architectural_height_meters": 223.4,
+   "floors_above_ground": 45,
+   "completion_year": 2021,
+   "architect": null,
+   "triangle_count": 7340,
+   "how_modelled": "The OpenStreetMap outline is the plot edge; tower plan 46 x 54 m is an estimate.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (from the Wikipedia list entry 'Taikang Headquarters Building'; not cross-checked)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://zh.wikipedia.org/wiki/北京商务中心区",
+    "https://www.openstreetmap.org/way/764434360"
+   ]
+  },
+  {
+   "mesh_file": "china_life_financial_center.mesh",
+   "replaced_context_building_ids": [
+    "way/764434361"
+   ],
+   "key": "china_life_financial_center",
+   "display_name": "China Life Financial Center, plot Z13 中国人寿金融中心",
+   "usd_file": "signature_buildings/china_life_financial_center.usdc",
+   "site_position_meters": [
+    614.45,
+    308.56
+   ],
+   "latitude": 39.909813,
+   "longitude": 116.462867,
+   "model_top_meters": 189.9,
+   "model_size_meters": [
+    37.3,
+    68.0
+   ],
+   "architectural_height_meters": 189.88,
+   "floors_above_ground": 39,
+   "completion_year": 2019,
+   "architect": null,
+   "triangle_count": 1456,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (188 Wikipedia, 190 OSM)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters (planned figure from the land sale)",
+    "architect",
+    "plan_dimensions",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://news.sina.com.cn/o/2011-01-21/110821852756.shtml",
+    "https://www.openstreetmap.org/way/764434361"
+   ]
+  },
+  {
+   "mesh_file": "zhongxiu_tower.mesh",
+   "replaced_context_building_ids": [
+    "way/764434416"
+   ],
+   "key": "zhongxiu_tower",
+   "display_name": "Zhongxiu Tower (Tsinghua University Guanghua Road campus), plot Z1b 众秀大厦",
+   "usd_file": "signature_buildings/zhongxiu_tower.usdc",
+   "site_position_meters": [
+    236.74,
+    507.92
+   ],
+   "latitude": 39.911589,
+   "longitude": 116.458434,
+   "model_top_meters": 230.9,
+   "model_size_meters": [
+    55.7,
+    59.7
+   ],
+   "architectural_height_meters": 230.9,
+   "floors_above_ground": 48,
+   "completion_year": 2018,
+   "architect": null,
+   "triangle_count": 7652,
+   "how_modelled": "The OpenStreetMap outline is the plot edge; tower plan 54 x 58 m is an estimate.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (231 Wikipedia, 227.65 OSM)",
+    "roof_height_meters",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect",
+    "plan_shape",
+    "plan_dimensions",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://skyscraperpage.com/b109456",
+    "https://www.openstreetmap.org/way/764434416"
+   ]
+  },
+  {
+   "mesh_file": "beijing_kerry_centre.mesh",
+   "replaced_context_building_ids": [
+    "way/241504665",
+    "way/241504700"
+   ],
+   "key": "beijing_kerry_centre",
+   "display_name": "Beijing Kerry Centre (two office towers, hotel and mall) 北京嘉里中心",
+   "usd_file": "signature_buildings/beijing_kerry_centre.usdc",
+   "site_position_meters": [
+    -122.14,
+    635.8
+   ],
+   "latitude": 39.912722,
+   "longitude": 116.454226,
+   "model_top_meters": 123.5,
+   "model_size_meters": [
+    56.2,
+    79.0
+   ],
+   "architectural_height_meters": 123.5,
+   "floors_above_ground": 31,
+   "completion_year": 1998,
+   "architect": null,
+   "triangle_count": 2880,
+   "how_modelled": "The two office towers only, 123.5 m / 31 floors (CTBUH); the hotel and the apartment block are plain blocks.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (from memory)",
+    "floors_above_ground",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_dimensions (heights of hotel and podium estimated)",
+    "facade"
+   ],
+   "sources": [
+    "https://www.skyscrapercenter.com/building/beijing-kerry-centre-office-building/18980",
+    "https://www.openstreetmap.org/way/241504665",
+    "https://www.openstreetmap.org/way/241504700",
+    "https://www.openstreetmap.org/way/156297782"
+   ]
+  },
+  {
+   "mesh_file": "sk_tower.mesh",
+   "replaced_context_building_ids": [
+    "way/33459296"
+   ],
+   "key": "sk_tower",
+   "display_name": "SK Tower Beijing SK大厦",
+   "usd_file": "signature_buildings/sk_tower.usdc",
+   "site_position_meters": [
+    -427.63,
+    -93.47
+   ],
+   "latitude": 39.906134,
+   "longitude": 116.450704,
+   "model_top_meters": 133.0,
+   "model_size_meters": [
+    87.5,
+    44.9
+   ],
+   "architectural_height_meters": 133,
+   "floors_above_ground": 35,
+   "completion_year": 2006,
+   "architect": null,
+   "triangle_count": 1160,
+   "how_modelled": "Plan outline from OpenStreetMap, extruded to the published height; facade pattern simplified.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (OSM tag only)",
+    "floors_above_ground (OSM tag only)",
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "completion_year",
+    "architect",
+    "plan_dimensions",
+    "facade"
+   ],
+   "sources": [
+    "https://www.openstreetmap.org/way/33459296"
+   ]
+  },
+  {
+   "mesh_file": "china_central_place.mesh",
+   "replaced_context_building_ids": [
+    "way/289331433",
+    "way/289331434",
+    "way/289331435"
+   ],
+   "key": "china_central_place",
+   "display_name": "China Central Place office towers (Huamao Center) 华贸中心写字楼",
+   "usd_file": "signature_buildings/china_central_place.usdc",
+   "site_position_meters": [
+    1629.33,
+    99.95
+   ],
+   "latitude": 39.907988,
+   "longitude": 116.474754,
+   "model_top_meters": 167.0,
+   "model_size_meters": [
+    263.3,
+    74.2
+   ],
+   "architectural_height_meters": 167.0,
+   "floors_above_ground": 36,
+   "completion_year": 2007,
+   "architect": "Kohn Pedersen Fox",
+   "triangle_count": 3168,
+   "how_modelled": "Heights rise from west to east: 135, 151, 167 m (CTBUH; storeys 28, 32, 36). The sloping tops are not modelled.",
+   "unconfirmed_facts": [
+    "floors_below_ground",
+    "gross_floor_area_square_meters",
+    "architect (from memory)",
+    "plan_shape",
+    "plan_dimensions (Tower 3 height estimated)",
+    "facade"
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.openstreetmap.org/way/289331433",
+    "https://www.openstreetmap.org/way/289331434",
+    "https://www.openstreetmap.org/way/289331435"
+   ]
+  },
+  {
+   "mesh_file": "core_zone_towers_2026.mesh",
+   "replaced_context_building_ids": [
+    "way/971902535",
+    "way/1559046231",
+    "way/1559046232",
+    "way/1559046233"
+   ],
+   "key": "core_zone_towers_2026",
+   "display_name": "Core zone towers Z3, Z4, Z5, Z6 核心区Z3金通港中心、Z4民生银行、Z5大家未来中心、Z6维晟中心",
+   "usd_file": "signature_buildings/core_zone_towers_2026.usdc",
+   "site_position_meters": [
+    198.06,
+    270.58
+   ],
+   "latitude": 39.909449,
+   "longitude": 116.457998,
+   "model_top_meters": 160.0,
+   "model_size_meters": [
+    176.0,
+    151.3
+   ],
+   "architectural_height_meters": 160.0,
+   "floors_above_ground": 33,
+   "completion_year": 2026,
+   "architect": null,
+   "triangle_count": 20648,
+   "how_modelled": "Plots Z3 (140 m), Z4 (140 m), Z5 and Z6 (160 m each), completed 2026. Heights published; the map has only the plot outlines, so the tower plans (46 to 48 m square) and the facade are estimates, and which of the three inner plots is Z4, Z5 or Z6 is read from their position, not confirmed.",
+   "unconfirmed_facts": [
+    "plan and facade of every tower",
+    "which plot outline is Z4, Z5 or Z6"
+   ],
+   "sources": [
+    "01_survey/height_check/heights_east.json (core_zone_plots)"
+   ]
+  },
+  {
+   "mesh_file": "jianwai_soho.mesh",
+   "replaced_context_building_ids": [
+    "way/233513055",
+    "way/233513056",
+    "way/233513057",
+    "way/233513058",
+    "way/233513059",
+    "way/233513060",
+    "way/233513061",
+    "way/233513063",
+    "way/233513064",
+    "way/233513065",
+    "way/481646128",
+    "way/1016685335"
+   ],
+   "key": "jianwai_soho",
+   "display_name": "Jianwai SOHO 建外SOHO",
+   "usd_file": "signature_buildings/jianwai_soho.usdc",
+   "site_position_meters": [
+    -240.94,
+    -293.23
+   ],
+   "latitude": 39.904345,
+   "longitude": 116.452902,
+   "model_top_meters": 112.0,
+   "model_size_meters": [
+    700.6,
+    188.6
+   ],
+   "architectural_height_meters": 112.0,
+   "floors_above_ground": 31,
+   "completion_year": 2007,
+   "architect": "Riken Yamamoto & Field Shop (with C+A and Mikan for parts)",
+   "triangle_count": 9694,
+   "how_modelled": "All towers of the estate taken from OpenStreetMap with their tagged heights; white grid facade.",
+   "unconfirmed_facts": [
+    "architectural_height_meters (OSM tag)",
+    "floors_below_ground",
+    "completion_year (phase 1 with 9 towers April 2004; later phases to about 2007)",
+    "plan_dimensions: the 27.3 m published tower size is from memory and matches the OSM measurement; individual tower heights not surveyed",
+    "facade"
+   ],
+   "sources": [
+    "https://www.archdaily.com/1014058/jian-wai-soho-riken-yamamoto",
+    "https://classic.sohochina.com/en/news-media/41755",
+    "https://www.openstreetmap.org/way/233513059",
+    "https://www.openstreetmap.org/relation/13612805"
+   ]
+  }
+ ]
+}

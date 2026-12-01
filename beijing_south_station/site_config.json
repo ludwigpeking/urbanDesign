@@ -1,0 +1,63 @@
+{
+  "coordinate_note": "Every station is described in its own local frame: metres east (x) and north (y) of the station centre below, Z up, Z = 0 at platform / street level. Beijing South uses UTM 50N (EPSG:32650) like the rest of the BetterBeijing basemap; the other stations use their own UTM zone so that distances stay true to scale.",
+  "study_site_key": "beijing_south",
+  "sites": {
+    "beijing_south": {
+      "display_name": "Beijing South / 北京南站",
+      "center_latitude": 39.86363,
+      "center_longitude": 116.37283,
+      "track_azimuth_degrees": 48.4,
+      "utm_epsg_code": 32650,
+      "window_half_size_meters": 1500
+    },
+    "grand_central": {
+      "display_name": "Grand Central Terminal, New York",
+      "center_latitude": 40.7527,
+      "center_longitude": -73.9772,
+      "utm_epsg_code": 32618,
+      "window_half_size_meters": 700
+    },
+    "penn_station": {
+      "display_name": "Penn Station, New York",
+      "center_latitude": 40.7506,
+      "center_longitude": -73.9935,
+      "utm_epsg_code": 32618,
+      "window_half_size_meters": 700
+    },
+    "tokyo_station": {
+      "display_name": "Tokyo Station / 東京駅",
+      "center_latitude": 35.6812,
+      "center_longitude": 139.7671,
+      "utm_epsg_code": 32654,
+      "window_half_size_meters": 700
+    },
+    "kyoto_station": {
+      "display_name": "Kyoto Station / 京都駅",
+      "center_latitude": 34.9858,
+      "center_longitude": 135.7588,
+      "utm_epsg_code": 32653,
+      "window_half_size_meters": 700
+    },
+    "umeda": {
+      "display_name": "Osaka–Umeda / 大阪・梅田",
+      "center_latitude": 34.7025,
+      "center_longitude": 135.4959,
+      "utm_epsg_code": 32653,
+      "window_half_size_meters": 700
+    },
+    "namba": {
+      "display_name": "Namba / 難波",
+      "center_latitude": 34.6646,
+      "center_longitude": 135.5010,
+      "utm_epsg_code": 32653,
+      "window_half_size_meters": 700
+    },
+    "nagoya": {
+      "display_name": "Nagoya Station / 名古屋駅",
+      "center_latitude": 35.1709,
+      "center_longitude": 136.8815,
+      "utm_epsg_code": 32653,
+      "window_half_size_meters": 700
+    }
+  }
+}

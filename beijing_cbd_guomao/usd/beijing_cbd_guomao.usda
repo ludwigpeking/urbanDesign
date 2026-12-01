@@ -1,0 +1,319 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    doc = "Beijing CBD around Guomao: city context with the signature buildings in place of their plain blocks."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Context" (
+        prepend references = @./beijing_cbd_context.usdc@
+    )
+    {
+        over "Buildings"
+        {
+            over "building_way_33459296" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_33459419" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_33459526" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_33459557" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_116944490" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_116944495" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_156297781" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_220881238" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_226280808" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_226280809" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513055" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513056" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513057" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513058" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513059" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513060" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513061" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513063" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513064" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233513065" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233523270" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_233523277" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_241504665" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_241504700" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_289331433" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_289331434" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_289331435" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_338085198" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_481646128" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_547523486" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_547523487" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_548126516" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_548126517" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_599547915" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_599547918" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_662019986" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_764434360" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_764434361" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_764434414" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_764434415" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_764434416" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_786151472" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_916885301" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_916885302" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_971902535" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_1016685335" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_1559046231" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_1559046232" (
+                active = false
+            )
+            {
+            }
+
+            over "building_way_1559046233" (
+                active = false
+            )
+            {
+            }
+        }
+    }
+
+    def Xform "SignatureBuildings" (
+        prepend references = @./signature_buildings.usda@
+    )
+    {
+    }
+}
+

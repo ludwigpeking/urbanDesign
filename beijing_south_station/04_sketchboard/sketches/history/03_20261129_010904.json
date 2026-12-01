@@ -1,0 +1,82 @@
+{
+ "protocol_version": 1,
+ "sketch_name": "03",
+ "sketch_role": "proposal",
+ "description": "",
+ "site_key": "beijing_south",
+ "coordinate_frame": {
+  "utm_epsg_code": 32650,
+  "origin_easting": 446358.42,
+  "origin_northing": 4412809.842,
+  "track_azimuth_degrees": 48.4
+ },
+ "levels": [
+  {
+   "key": "B3",
+   "label": "B3 · Metro Line 14",
+   "elevation_meters": -25,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "B2",
+   "label": "B2 · Metro Line 4",
+   "elevation_meters": -18,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "B1",
+   "label": "B1 · Transfer hall / arrivals / parking",
+   "elevation_meters": -11.5,
+   "floor_height_meters": 3.7
+  },
+  {
+   "key": "M",
+   "label": "M · Car-park mezzanine",
+   "elevation_meters": -7.8,
+   "floor_height_meters": 6
+  },
+  {
+   "key": "G",
+   "label": "G · Platforms / street",
+   "elevation_meters": 0,
+   "floor_height_meters": 9
+  },
+  {
+   "key": "L2",
+   "label": "L2 · Elevated departure hall",
+   "elevation_meters": 9,
+   "floor_height_meters": 9
+  },
+  {
+   "key": "L3",
+   "label": "L3 · Mezzanine",
+   "elevation_meters": 18,
+   "floor_height_meters": 6
+  }
+ ],
+ "elements": [],
+ "layer_settings": {
+  "visibility": {
+   "aerial": true,
+   "sketch": true,
+   "existingStation": true,
+   "existingRail": true,
+   "contextBuildings": true,
+   "contextRoads": true,
+   "metro": true,
+   "otherLevels": false,
+   "labels": false,
+   "grid": true
+  },
+  "locks": {
+   "sketch": false,
+   "existingStation": false,
+   "existingRail": false
+  },
+  "hidden_element_types": {},
+  "locked_element_types": {},
+  "aerial_opacity": 0.1,
+  "other_levels_opacity": 0.3
+ },
+ "modified_time": "2026-11-28T23:54:18"
+}

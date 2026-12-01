@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station App</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.min.js" } }
+  </script>
+</head>
+<body>
+  <header id="top-bar">
+    <button id="toggle-left-panel-button" class="active" title="Show / hide the tools panel ( [ ) · both panels ( ~ )">Tools panel</button>
+    <select id="project-select" title="Project"></select>
+    <select id="sketch-select" title="Sketch"></select>
+    <button id="save-button" class="primary" title="Save this sketch under its own name (Ctrl+S). The previous version is kept in sketches/history.">Save</button>
+    <input id="new-sketch-name" type="text" placeholder="new sketch name" size="13">
+    <button id="save-as-button" title="Save the open sketch as a new scheme with the typed name, and continue working on the new one">Save as</button>
+    <button id="new-sketch-button" title="Start an empty proposal sketch with the typed name">New empty</button>
+    <span id="save-status">–</span>
+    <span class="spacer"></span>
+    <button id="undo-button" title="Ctrl+Z">Undo</button>
+    <button id="redo-button" title="Ctrl+Y">Redo</button>
+    <button id="fit-button" title="Zoom to the station">Fit</button>
+    <button id="orientation-button" title="Turn the drawing so that the tracks run left–right">Track-aligned</button>
+    <div class="segmented">
+      <button id="view-2d-button" class="active">Plan</button>
+      <button id="view-3d-button">3D</button>
+      <button id="view-comparison-button" title="Same-scale drawings and measured table of the reference stations">Scale comparison</button>
+    </div>
+    <button id="build-button" class="primary" title="Write USD, specification sheet and plan drawings">Build USD + specs</button>
+    <button id="toggle-right-panel-button" class="active" title="Show / hide the properties, layers and specs panel ( ] ) · both panels ( ~ )">Info panel</button>
+  </header>
+
+  <main id="workspace">
+    <aside id="left-panel">
+      <section>
+        <h2>Tools</h2>
+        <div id="general-tools"></div>
+        <div class="shape-mode">
+          <span>Outline</span>
+          <div class="segmented">
+            <button id="shape-polygon-button" class="active" title="Click every corner">Polygon</button>
+            <button id="shape-rectangle-button" title="Three clicks: first edge, then depth (R)">Rectangle</button>
+          </div>
+        </div>
+        <div class="shape-mode">
+          <span>Drawn elements: tick = shown</span>
+          <button id="show-all-element-types-button" title="Show and unlock the drawn elements of every type">Show all</button>
+        </div>
+        <div id="element-tools"></div>
+      </section>
+    </aside>
+
+    <div id="stage">
+      <canvas id="plan-canvas"></canvas>
+      <div id="three-container" hidden></div>
+      <div id="comparison-view" hidden></div>
+      <div id="level-switcher"></div>
+      <div id="three-controls" hidden>
+        <div class="segmented">
+          <button id="three-diagram-button" title="Massing: every element as a block in the colour of its type or use">Diagram</button>
+          <button id="three-literal-button" title="Buildings as their templates; platforms with canopies, drop-offs, passages and parks with their details">Literal</button>
+        </div>
+        <label><input id="three-show-roof" type="checkbox" checked> roofs / canopies</label>
+        <label title="Sun shadows, drawn once and kept until the model changes"><input id="three-show-shadows" type="checkbox" checked> sun shadows</label>
+        <span class="muted">Click selects (Shift adds, Alt removes) · the Layers panel and the per-type ticks apply here too</span>
+      </div>
+      <div id="status-bar">
+        <span id="status-position">x –, y –</span>
+        <span id="status-measure"></span>
+        <span id="status-hint"></span>
+      </div>
+    </div>
+
+    <aside id="right-panel">
+      <section id="properties-section">
+        <h2>Selected element</h2>
+        <div id="properties-panel" class="muted">Nothing selected. Pick the Select tool (S) and click an element.</div>
+      </section>
+      <section>
+        <h2>Layers</h2>
+        <div id="layers-panel"></div>
+      </section>
+      <section>
+        <h2>Overlay a reference station</h2>
+        <div id="comparison-panel"></div>
+      </section>
+      <section>
+        <h2>Tech specs <span id="specs-status" class="muted"></span></h2>
+        <div id="specs-panel" class="muted">–</div>
+      </section>
+      <section>
+        <h2>How the sketch is read</h2>
+        <pre id="reading-panel" class="muted">–</pre>
+      </section>
+    </aside>
+  </main>
+
+  <div id="message-box" hidden></div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

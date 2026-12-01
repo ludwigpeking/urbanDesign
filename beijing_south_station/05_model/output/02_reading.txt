@@ -1,0 +1,125 @@
+Sketch '02' — 115 drawn elements.
+Site 358,125 m², resulting GFA 2,224,716 m², FAR 5.09.
+
+B1 · Transfer hall / arrivals / parking (elevation -11.5 m)
+  - passage 'Passage' at (-66, -47): 359 m long, 8 m wide, station
+  - passage 'Passage' at (-31, -12): 361 m long, 8 m wide, station
+  - passage 'Passage' at (+4, +17): 362 m long, 8 m wide, station
+  - passage 'Passage' at (+37, +45): 369 m long, 8 m wide, station
+  - floor_zone 'Floor-plan zone' at (-112, +107): 7,796 m², retail
+  - floor_zone 'Floor-plan zone' at (+106, -134): 3,905 m², retail
+  - passage 'Passage' at (-83, +74): 134 m long, 8 m wide, station
+  - passage 'Passage' at (+76, -99): 144 m long, 8 m wide, station
+  - concourse 'Concourse / hall' at (-7, -7): 31,393 m², station
+  - vertical_circulation 'Stairs / escalator / lift' at (-145, +27): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-129, +9): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-117, -6): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-102, -21): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-89, -38): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+21, -162): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+7, -146): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-7, -131): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-20, -115): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-37, -98): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-49, -84): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-63, -69): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-76, -51): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-29, +130): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-14, +115): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+1, +100): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+15, +84): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+28, +71): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+58, +38): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+43, +56): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+70, +22): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-5, +5): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-3, -16): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+84, +5): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+97, -9): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+111, -22): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+128, -41): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+144, -56): 
+  - floor_zone 'Floor-plan zone' at (-85, +14): 2,871 m², retail
+  - floor_zone 'Floor-plan zone' at (-50, +43): 2,534 m², retail
+  - floor_zone 'Floor-plan zone' at (-16, +71): 2,349 m², retail
+  - floor_zone 'Floor-plan zone' at (+6, -91): 3,626 m², retail
+  - floor_zone 'Floor-plan zone' at (+42, -60): 3,574 m², retail
+  - floor_zone 'Floor-plan zone' at (+76, -31): 3,189 m², retail
+  - floor_zone 'Floor-plan zone' at (-85, -82): 15,675 m², retail
+  - floor_zone 'Floor-plan zone' at (+77, +55): 13,264 m², retail
+  - vertical_circulation 'Stairs / escalator / lift' at (-150, +124): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-117, +152): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+108, -99): 
+  - vertical_circulation 'Stairs / escalator / lift' at (+71, -130): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-76, +105): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-108, +77): 
+  - floor_zone 'Floor-plan zone' at (-295, +113): 26,574 m², retail
+  - floor_zone 'Floor-plan zone' at (-232, +201): 13,993 m², retail
+  - floor_zone 'Floor-plan zone' at (-120, +230): 6,715 m², retail
+  - floor_zone 'Floor-plan zone' at (-53, +259): 3,546 m², retail
+  - passage 'Passage' at (-159, +190): 185 m long, 8 m wide, station
+  - passage 'Passage' at (-282, +183): 212 m long, 8 m wide, station
+  - floor_zone 'Floor-plan zone' at (-34, +182): 3,690 m², retail
+  - vertical_circulation 'Stairs / escalator / lift' at (-300, +185): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-320, +243): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-160, +201): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-90, +238): 
+  - vertical_circulation 'Stairs / escalator / lift' at (-239, +159): 
+  - passage 'Passage' at (-273, +176): 250 m long, 8 m wide, station
+  - passage 'Passage' at (-174, +201): 162 m long, 8 m wide, station
+  - passage 'Passage' at (-154, +216): 149 m long, 8 m wide, station
+  - passage 'Passage' at (-84, +247): 89 m long, 8 m wide, station
+  - passage 'Passage' at (-151, +127): 243 m long, 8 m wide, station
+  - parking 'Parking' at (-233, -84): 57,204 m², parking, 1 floors = 57,204 m² GFA
+  - parking 'Parking' at (+105, +158): 41,821 m², parking, 1 floors = 41,821 m² GFA
+
+M · Car-park mezzanine (elevation -7.8 m)
+  - driveway 'Driveway' at (-182, +119): 523 m long, 7 m wide
+  - driveway 'Driveway' at (+155, -111): 767 m long, 7 m wide
+
+G · Platforms / street (elevation +0.0 m)
+  - dropoff 'Drop-off / pick-up' at (-199, +108): 1,073 m²
+  - dropoff 'Drop-off / pick-up' at (-98, +194): 1,210 m²
+  - dropoff 'Drop-off / pick-up' at (-41, +283): 545 m²
+  - dropoff 'Drop-off / pick-up' at (-388, -19): 1,172 m²
+  - green 'Green / park' at (-227, +137): 33,452 m²
+  - building 'Building' at (-298, -36): 24,310 m², department_store, 6 floors = 145,859 m² GFA
+  - building 'Building' at (-354, +149): 9,760 m², retail, 2 floors = 19,521 m² GFA
+  - building 'Building' at (-265, +238): 5,737 m², retail, 2 floors = 11,474 m² GFA
+  - building 'Building' at (-116, +109): 7,776 m², department_store, 6 floors = 46,658 m² GFA
+  - building 'Building' at (-393, -188): 3,110 m², hotel, 30 floors = 93,309 m² GFA
+  - building 'Building' at (-436, -298): 2,039 m², hotel, 30 floors = 61,174 m² GFA
+  - building 'Building' at (-468, -376): 3,484 m², hotel, 30 floors = 104,511 m² GFA
+  - building 'Building' at (-54, -257): 9,485 m², retail, 2 floors = 18,970 m² GFA
+  - building 'Building' at (+106, -134): 3,905 m², retail, 2 floors = 7,810 m² GFA
+  - building 'Building' at (+221, -21): 4,610 m², retail, 2 floors = 9,220 m² GFA
+  - building 'Building' at (+1, +242): 19,833 m², culture, 3 floors = 59,498 m² GFA
+  - building 'Building' at (-135, +269): 1,380 m², retail, 2 floors = 2,760 m² GFA
+
+L2 · Elevated departure hall (elevation +9.0 m)
+  - floor_zone 'Floor-plan zone' at (+15, +228): 15,809 m², retail
+  - floor_zone 'Floor-plan zone' at (-288, +201): 22,248 m², retail
+  - building 'Building' at (-194, +39): 3,900 m², office, 20 floors = 77,997 m² GFA
+  - building 'Building' at (+92, +255): 2,950 m², office, 20 floors = 58,994 m² GFA
+  - building 'Building' at (-131, +254): 2,742 m², office, 15 floors = 41,137 m² GFA
+  - building 'Building' at (-382, +49): 2,096 m², office, 15 floors = 31,440 m² GFA
+  - building 'Building' at (-382, -77): 3,310 m², hotel, 25 floors = 82,744 m² GFA
+  - passage 'Passage' at (-208, +146): 971 m long, 8 m wide, station
+  - passage 'Passage' at (+94, -113): 164 m long, 8 m wide, station
+  - building 'Building' at (-347, +174): 5,127 m², office, 15 floors = 76,900 m² GFA
+  - building 'Building' at (-294, +238): 2,232 m², office, 15 floors = 33,484 m² GFA
+  - building 'Building' at (-235, +246): 1,958 m², office, 15 floors = 29,374 m² GFA
+  - building 'Building' at (-251, -12): 4,084 m², hotel, 25 floors = 102,090 m² GFA
+  - building 'Building' at (+32, +211): 2,275 m², office, 20 floors = 45,509 m² GFA
+  - building 'Building' at (+13, -199): 2,530 m², office, 20 floors = 50,597 m² GFA
+  - building 'Building' at (+180, -62): 1,244 m², office, 20 floors = 24,881 m² GFA
+  - building 'Building' at (+235, -7): 961 m², office, 22 floors = 21,145 m² GFA
+  - building 'Building' at (+279, +35): 1,252 m², office, 22 floors = 27,545 m² GFA
+  - building 'Building' at (-53, -255): 2,141 m², office, 22 floors = 47,093 m² GFA
+  - building 'Building' at (-118, -312): 2,366 m², office, 22 floors = 52,051 m² GFA
+  - building 'Building' at (-324, -92): 3,048 m², hotel, 25 floors = 76,207 m² GFA
+  - building 'Building' at (-143, +83): 2,238 m², office, 35 floors = 78,338 m² GFA
+  - building 'Building' at (-75, +142): 1,872 m², office, 50 floors = 93,618 m² GFA
+  - building 'Building' at (+72, -165): 1,133 m², office, 25 floors = 28,326 m² GFA
+  - building 'Building' at (+141, -101): 1,054 m², office, 25 floors = 26,358 m² GFA
+  - building 'Building' at (-22, +168): 2,275 m², office, 20 floors = 45,509 m² GFA

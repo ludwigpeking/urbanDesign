@@ -1,0 +1,64 @@
+#usda 1.0
+(
+    customLayerData = {
+        string generated = "2026-11-27T15:16:32"
+        double originEasting = 446358.42
+        double originNorthing = 4412809.842
+        string proposalSketch = "02"
+        string siteKey = "beijing_south"
+        int utmEpsgCode = 32650
+    }
+    defaultPrim = "World"
+    doc = "Beijing South Station study. Select the 'scheme' variant on /World: 'existing' shows the survey, 'proposal' shows the sketch with demolished prims deactivated."
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World" (
+    variants = {
+        string scheme = "proposal"
+    }
+    prepend variantSets = "scheme"
+)
+{
+    def Xform "Context" (
+        prepend payload = @./context.usdc@
+    )
+    {
+    }
+
+    def Xform "Station"
+    {
+    }
+    variantSet "scheme" = {
+        "existing" {
+            over "Station"
+            {
+                def Xform "Existing" (
+                    prepend references = @./existing.usda@
+                )
+                {
+                }
+            }
+
+        }
+        "proposal" {
+            over "Station"
+            {
+                def Xform "Existing" (
+                    prepend references = @./existing.usda@
+                )
+                {
+                }
+
+                def Xform "Proposal" (
+                    prepend references = @./proposal__02.usda@
+                )
+                {
+                }
+            }
+
+        }
+    }
+}
+

@@ -1,0 +1,1719 @@
+{
+ "buildings": [
+  {
+   "osm_id": "way/116944490",
+   "name_chinese": "国贸大厦A座（国贸三期A）",
+   "name_english": "China World Tower (CWTC Tower 3A)",
+   "height_meters": 330,
+   "storeys_above_ground": 74,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/685",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://cwtc.com/about.html"
+   ],
+   "note": "CTBUH: 330 m architectural, 311.8 m highest occupied floor, 74 floors above ground, 5 below. Owner and Baidu Baike count 81 floors (owner's floor numbering). Map value 330 m / 74 is correct."
+  },
+  {
+   "osm_id": "way/916885302",
+   "name_chinese": "国贸大厦B座（国贸三期B）",
+   "name_english": "China World Trade Center Phase 3B",
+   "height_meters": 295.6,
+   "storeys_above_ground": 59,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/685",
+    "http://cwtc.com/about.html",
+    "http://ccnews.people.com.cn/n1/2017/0809/c141677-29459712.html",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ],
+   "note": "CTBUH 295.6 m / 59 floors; owner site and People's Daily say 296 m. Disagreements: Baidu Baike table gives 269 m and 63 floors above ground (63 is the owner's top floor number; the 269 m is not explained, probably a roof or occupied level); English Wikipedia list gives 70 floors. Map value 296 m is fine; map levels 60 is close to CTBUH 59."
+  },
+  {
+   "osm_id": "way/33459526",
+   "name_chinese": "国贸写字楼1座（国贸大厦1座）",
+   "name_english": "China World Office 1 (CWTC Tower 1)",
+   "height_meters": 155,
+   "storeys_above_ground": 38,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/685",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ],
+   "note": "CTBUH: Tower I (1989) and Tower II (1999) both 155 m / 38 floors. Baidu Baike (citing owner site): 156 m, 39 floors above ground, 2 below. Beijing CBD directory: 37 floors for Office 1. English Wikipedia: 39. Naming this unnamed way Tower 1 is my inference from its position (nearest the interchange); Towers 1 and 2 are twins so the height is the same either way. Map value 155 / 38 is correct."
+  },
+  {
+   "osm_id": "way/481646089",
+   "name_chinese": "国贸写字楼2座（国贸大厦2座）",
+   "name_english": "China World Office 2 (CWTC Tower 2)",
+   "height_meters": 155,
+   "storeys_above_ground": 38,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/685",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "MAP VALUE LIKELY WRONG: map gives 128 m / 32 levels. No 128 m building is published for the CWTC complex. By position (about 90 m north-west of the other 155 m tower, between it and Tower 3A) this footprint is most likely Tower 2 = 155 m / 38 floors (CTBUH); Baike 156 m, 39 above / 4 below; CBD directory 38. The identification is an inference - check on imagery before changing."
+  },
+  {
+   "osm_id": "way/233523270",
+   "name_chinese": "中国大厦（地图名）",
+   "name_english": "'China Tower' as named in the map",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "MAP VALUE DOUBTFUL: map gives 155 m / 38 levels, but the complex has only two 155 m towers (Office 1 and 2) and this footprint sits south-west of the China World Hotel beside Jianguomenwai Avenue. The owner's building list has only: Office 1, Office 2, Tower A, Tower B, China World Hotel (21 floors), West Wing 国贸西楼 (6 floors), two apartment towers (30 floors each), former Traders Hotel (8 floors). If this footprint is the West Wing it is 6 floors; if it really is Tower 1 then 155 m. Check imagery; do not trust 155 m here without checking."
+  },
+  {
+   "osm_id": "way/33459419",
+   "name_chinese": "中国大饭店",
+   "name_english": "China World Hotel",
+   "height_meters": null,
+   "storeys_above_ground": 21,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "https://www.long-range.com.cn/apartment/beijing/gm_13.html"
+   ],
+   "note": "21 floors above ground, 2 below (Baidu Baike table citing the owner site). No published height in metres found; the 80 m in use stays an estimate."
+  },
+  {
+   "osm_id": "way/33459557",
+   "name_chinese": "国贸公寓南楼",
+   "name_english": "China World Apartments South Lodge",
+   "height_meters": null,
+   "storeys_above_ground": 30,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=6133598&stockid=600007",
+    "https://finance.sina.com.cn/roll/2019-10-31/doc-iicezzrr6118196.shtml",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://cwtc.com/about.html"
+   ],
+   "note": "MAP VALUE WRONG: map says 20 levels / 64 m. China World Trade Center Co. 2019 annual report: the apartments consist of two 30-storey towers, south and north, about 80,000 m2. Baike table: 30 floors above ground, built 1990. Renovation: whole-building refit began April 2018 (planning approval 13 April 2018), completed September 2020, 412 units afterwards; no source says the storey count or height changed. Height in metres not published."
+  },
+  {
+   "osm_id": "way/233523277",
+   "name_chinese": "国贸公寓北楼",
+   "name_english": "China World Apartments North Lodge",
+   "height_meters": null,
+   "storeys_above_ground": 30,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=6133598&stockid=600007",
+    "https://finance.sina.com.cn/roll/2019-10-31/doc-iicezzrr6118196.shtml",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://cwtc.com/about.html"
+   ],
+   "note": "MAP VALUE WRONG: map says 20 levels / 64 m; both towers are 30 storeys (see South Lodge). Height in metres not published."
+  },
+  {
+   "osm_id": "way/916885301",
+   "name_chinese": "北京银泰中心主楼（柏悦酒店）",
+   "name_english": "Beijing Yintai Centre - Park Tower",
+   "height_meters": 249.9,
+   "storeys_above_ground": 63,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.skyscrapercenter.com/city/beijing"
+   ],
+   "note": "249.9 m in Chinese sources, 250 m rounded in CTBUH; 63 floors. Map value correct."
+  },
+  {
+   "osm_id": "way/226280808",
+   "name_chinese": "银泰写字楼",
+   "name_english": "Beijing Yintai Centre office tower (west)",
+   "height_meters": 186,
+   "storeys_above_ground": 42,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "186 m / 42 floors (Wikipedia zh and en, from CTBUH). Beijing CBD directory says 44 floors for the Yintai office tower. Map value correct."
+  },
+  {
+   "osm_id": "way/226280809",
+   "name_chinese": "银泰写字楼",
+   "name_english": "Beijing Yintai Centre office tower (east)",
+   "height_meters": 186,
+   "storeys_above_ground": 42,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "186 m / 42 floors (Wikipedia zh and en, from CTBUH). Beijing CBD directory says 44 floors for the Yintai office tower. Map value correct."
+  },
+  {
+   "osm_id": "way/226280805",
+   "name_chinese": "北京银泰中心（裙房）",
+   "name_english": "Beijing Yintai Centre podium",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E9%93%B6%E6%B3%B0%E4%B8%AD%E5%BF%83"
+   ],
+   "note": "The large footprint is the shared podium (in01 mall), not a tower; no published height."
+  },
+  {
+   "osm_id": "way/338085198",
+   "name_chinese": "财富金融中心（北京财富中心三期，FFC）",
+   "name_english": "Fortune Financial Center",
+   "height_meters": 267,
+   "storeys_above_ground": 60,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/881",
+    "https://www.skyscrapercenter.com/city/beijing",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ],
+   "note": "CTBUH: 267 m, 60 floors, completed 2014. Disagreements: Baidu Baike 265 m, 61 above / 4 below; Chinese Wikipedia 265.3 m, 63 floors; English Wikipedia list 265 m / 63. Lift floor numbers run to 68 (marketing numbering). Map height 265 m is within 2 m; MAP LEVELS 55 IS WRONG (60 to 63)."
+  },
+  {
+   "osm_id": "way/116939989",
+   "name_chinese": "北京财富中心写字楼A座（一期办公楼）",
+   "name_english": "Fortune Plaza Office Building (Tower A)",
+   "height_meters": 165.9,
+   "storeys_above_ground": 40,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://www.skyscrapercenter.com/complex/881",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://skyscraperpage.com/cities/?buildingID=20756",
+    "https://en.wikipedia.org/wiki/Fortune_Plaza"
+   ],
+   "note": "Beijing construction acceptance certificate (quoted in Baidu Baike): office building 40 floors above ground, 3 below, building height 165.9 m, storey height 3.7 m. CTBUH: 166 m, 46 floors, 2006. SkyscraperPage: roof 545 ft (166 m), 46 floors. '46 floors' is the marketed floor numbering. Outliers: CBD directory 'about 155 m, 46 floors'; English Wikipedia 'Phase 1: 150 m, 34 floors'. Use 166 m."
+  },
+  {
+   "osm_id": "way/338147228",
+   "name_chinese": "财富中心公寓（一期公寓楼）",
+   "name_english": "Fortune Plaza Apartments I",
+   "height_meters": 128.65,
+   "storeys_above_ground": 40,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://www.skyscrapercenter.com/complex/881",
+    "https://baike.baidu.com/item/%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83%E5%85%AC%E5%AF%93/12793055"
+   ],
+   "note": "The map names this footprint 'Office Tower A' a second time. By position (west of the real office tower; the acceptance certificate says the office and apartment buildings face each other east-west, joined by a steel bridge) it is most likely the Phase 1 apartment building - an inference, check on imagery. Acceptance certificate: apartment building 40 floors above ground, 3 below, about 128.65 m, storey height 2.9 m. CTBUH 'Fortune Plaza Apartments I': 123 m, 40 floors, 2005. Baidu Baike 财富中心公寓: south tower 45 floors, north tower 42 floors, about 506 units (two joined slabs; marketed floor numbers; listings show 40 / 42 / 45)."
+  },
+  {
+   "osm_id": "way/116939990",
+   "name_chinese": "财富中心公寓翼楼",
+   "name_english": "Fortune Plaza apartment wing",
+   "height_meters": null,
+   "storeys_above_ground": 9,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571"
+   ],
+   "note": "Baidu Baike building parameters: wing building 9 floors. Height not published (below 40 m)."
+  },
+  {
+   "osm_id": "way/338084085",
+   "name_chinese": "北京千禧大酒店",
+   "name_english": "Grand Millennium Beijing",
+   "height_meters": null,
+   "storeys_above_ground": 27,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/grand-millennium-beijing/18979",
+    "https://www.skyscrapercenter.com/complex/881"
+   ],
+   "note": "CTBUH: 27 floors, 2008; its 104 m is flagged by CTBUH as an ESTIMATE from the floor count, not a published height. Hotel press text: executive lounge on the 27th floor, 521 rooms. One leasing site claims 46 floors - not credible."
+  },
+  {
+   "osm_id": null,
+   "name_chinese": "御金台（北京财富中心二期，原千禧公寓）",
+   "name_english": "Fortune Heights",
+   "height_meters": 199,
+   "storeys_above_ground": 60,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/881",
+    "https://skyscraperpage.com/cities/?buildingID=107728",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83%C2%B7%E5%BE%A1%E9%87%91%E5%8F%B0/5619684",
+    "https://www.fortuneheights.cn/article/214.cshtml",
+    "https://www.forent.cn/"
+   ],
+   "note": "Not in the candidate list (no named footprint). CTBUH: 199 m, 55 floors, 2008. SkyscraperPage: roof 656 ft (199.9 m), 60 floors, 4 basements. Operator sites: 199 m, 60 floors, 'tallest pure apartment tower in China'; serviced apartments (329 units) on floors 3-31, 御金台 residences (180 units) above. Disagreement: 55 (CTBUH) vs 60 floors; 199 vs 199.9 m."
+  },
+  {
+   "osm_id": null,
+   "name_chinese": "财富中心公寓二期（CTBUH条目）",
+   "name_english": "Fortune Plaza Apartments II (CTBUH entry)",
+   "height_meters": 180,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/881"
+   ],
+   "note": "CTBUH lists a 180 m residential 'Fortune Plaza Apartments II' with no floor count and no completion year. I could not match it to a built tower in Chinese sources (Baike: the complex has five super-high-rise buildings). Treat as unconfirmed; do not model without checking imagery."
+  },
+  {
+   "osm_id": "way/156297794",
+   "name_chinese": "财富购物中心",
+   "name_english": "Fortune Mall",
+   "height_meters": null,
+   "storeys_above_ground": 4,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://www.beijingmillennium.com/aboutus/"
+   ],
+   "note": "Mall podium, about 38,000 m2, four floors. Low building."
+  },
+  {
+   "osm_id": "way/156297781",
+   "name_chinese": "京广中心",
+   "name_english": "Jing Guang Centre",
+   "height_meters": 208,
+   "storeys_above_ground": 52,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://zh.wikipedia.org/zh-hans/%E4%BA%AC%E5%B9%BF%E4%B8%AD%E5%BF%83",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Chinese Wikipedia: 208.7 m, 52 floors above ground plus a 2-floor rooftop tower, 3 below. CTBUH / English Wikipedia: 208 m, 53 floors. Leasing sites say 209 m. Map value 208.7 / 52 is fine."
+  },
+  {
+   "osm_id": "way/241504665",
+   "name_chinese": "北京嘉里中心北楼",
+   "name_english": "Beijing Kerry Centre North Tower",
+   "height_meters": 123.5,
+   "storeys_above_ground": 31,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/beijing/beijing-kerry-centre-office-building/18980",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%98%89%E9%87%8C%E4%B8%AD%E5%BF%83/16075815"
+   ],
+   "note": "CTBUH 'Beijing Kerry Centre Office Building': 123.5 m, 31 floors. CBD directory and Baike: two 31-storey octagonal towers, 31 above / 3 below. The 124 m in use is confirmed."
+  },
+  {
+   "osm_id": "way/241504700",
+   "name_chinese": "北京嘉里中心南楼",
+   "name_english": "Beijing Kerry Centre South Tower",
+   "height_meters": 123.5,
+   "storeys_above_ground": 31,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/beijing/beijing-kerry-centre-office-building/18980",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%98%89%E9%87%8C%E4%B8%AD%E5%BF%83/16075815"
+   ],
+   "note": "CTBUH 'Beijing Kerry Centre Office Building': 123.5 m, 31 floors. CBD directory and Baike: two 31-storey octagonal towers, 31 above / 3 below. The 124 m in use is confirmed."
+  },
+  {
+   "osm_id": null,
+   "name_chinese": "北京嘉里大酒店",
+   "name_english": "Kerry Hotel Beijing",
+   "height_meters": null,
+   "storeys_above_ground": 22,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/kerry-hotel/27220"
+   ],
+   "note": "CTBUH: 22 floors; its 84 m is an ESTIMATE from the floor count. Not a separate named footprint in the candidate list (it stands on the Kerry podium, map name 嘉里商场 way/156297782)."
+  },
+  {
+   "osm_id": "way/156297782",
+   "name_chinese": "嘉里商场（嘉里中心裙房）",
+   "name_english": "Kerry Centre mall / podium",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Podium of the Kerry Centre; the hotel (22 floors) and serviced apartments (192 units, storey count not found) rise from it."
+  },
+  {
+   "osm_id": "way/156298332",
+   "name_chinese": "富尔大厦",
+   "name_english": "Full Tower",
+   "height_meters": null,
+   "storeys_above_ground": 29,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Beijing CBD directory: 29 floors, 9 East 3rd Ring Middle Road. Height not published. One listing says 42 floors in total but seems to mix it with Fortune Plaza."
+  },
+  {
+   "osm_id": "way/156297789",
+   "name_chinese": "环球金融中心（东塔、西塔）",
+   "name_english": "World Financial Centre (East and West Towers)",
+   "height_meters": 100,
+   "storeys_above_ground": 22,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/complex/6678",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "CTBUH: East Tower and West Tower each 100 m, 22 floors, 2009. CBD directory says 24 floors. One footprint covers both towers and the link."
+  },
+  {
+   "osm_id": "way/33459296",
+   "name_chinese": "SK大厦（原中环世贸中心D座、凯德大厦）",
+   "name_english": "SK Tower",
+   "height_meters": null,
+   "storeys_above_ground": 35,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://baike.baidu.com/item/SK%E5%A4%A7%E5%8E%A6/7511711",
+    "https://finance.sina.com.cn/tech/2021-06-09/doc-ikqcfnca0094909.shtml",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "35 floors above ground, 5 below (Baike, Sina 2021, several leasing sites); CBD directory says 40 above / 5 below. No published height in metres found - the map's 133 m is unverified; map levels 35 is right."
+  },
+  {
+   "osm_id": "way/371402277",
+   "name_chinese": "北京国际财源中心（北京IFC）",
+   "name_english": "Beijing IFC (International Finance Center)",
+   "height_meters": 152.95,
+   "storeys_above_ground": 35,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://sbzszx.com/productinfo/2518660.html",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E5%9B%BD%E9%99%85%E8%B4%A2%E6%BA%90%E4%B8%AD%E5%BF%83/61305761",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing",
+    "https://www.ifctower.cn/"
+   ],
+   "note": "MAP VALUE WRONG (80 m / 25 levels). West tower (blocks A/B, 146,385 m2): 152.95 m. English Wikipedia / CTBUH: 'Beijing IFC West Tower A/B' 153 m, 36 floors, 2010. Baike: about 151.2 m, 40 above / 5 below. CBD directory: 35 above / 5 below. Disagreement: ifctower.cn says 'south tower 25 floors, north tower 22 floors, about 100 m', which conflicts with all the others and may describe a lower block or the east tower. The IFC 'East Tower' (93,218 m2) is a separate building."
+  },
+  {
+   "osm_id": "way/33459349",
+   "name_chinese": "大家保险大厦（原安邦保险大厦）",
+   "name_english": "Dajia Insurance Tower (former Anbang)",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://djbx.com/col/col86/index.html"
+   ],
+   "note": "Map says 19 levels / 60.8 m. The company's registered address is on the 18th floor, so at least 18 floors; no published storey count or height found."
+  },
+  {
+   "osm_id": "way/337129533",
+   "name_chinese": "华彬中心（华彬国际大厦）",
+   "name_english": "Reignwood Center",
+   "height_meters": null,
+   "storeys_above_ground": 23,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8D%8E%E5%BD%AC%E5%9B%BD%E9%99%85%E5%A4%A7%E5%8E%A6/12790490",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "23 floors above ground, 5 below; two square blocks forming an arch. Height not published."
+  },
+  {
+   "osm_id": "way/337648655",
+   "name_chinese": "英皇集团中心",
+   "name_english": "Emperor Group Centre",
+   "height_meters": 120,
+   "storeys_above_ground": 20,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.skyscrapercenter.com/building/emperor-group-centre/18852",
+    "https://baike.baidu.com/item/%E8%8B%B1%E7%9A%87%E9%9B%86%E5%9B%A2%E4%B8%AD%E5%BF%83"
+   ],
+   "note": "CTBUH: 120 m, completed 2016, floor count not given. Baike (from owner site): 120 m tall, 20 floors."
+  },
+  {
+   "osm_id": "way/338042824",
+   "name_chinese": "新华保险大厦",
+   "name_english": "New China Insurance Tower",
+   "height_meters": null,
+   "storeys_above_ground": 21,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.xinhuabaoxian.cc/",
+    "https://m.11467.com/product/d22958237.htm"
+   ],
+   "note": "21 floors above ground, 4 below (leasing sites). Height not published."
+  },
+  {
+   "osm_id": "way/481646249",
+   "name_chinese": "LG双子座大厦（汇京双子座）",
+   "name_english": "LG Twin Towers",
+   "height_meters": 140,
+   "storeys_above_ground": 30,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "http://style.sina.com.cn/42/2008/0801/36.html",
+    "https://iimedia.cn/c1040/65272.html",
+    "https://lgshuangzizuo.cn"
+   ],
+   "note": "MAP VALUE LIKELY WRONG (unnamed, 22 levels / 70.4 m). By position (two matching footprints 100 m apart on the south side of Jianguomenwai Avenue just east of New China Insurance Tower; address 乙12号) these are most likely the LG Twin Towers: each 140 m, 30 floors above ground, 4 below, topped out 2004. The identification is an inference - confirm on imagery."
+  },
+  {
+   "osm_id": "way/481646248",
+   "name_chinese": "LG双子座大厦（汇京双子座）",
+   "name_english": "LG Twin Towers",
+   "height_meters": 140,
+   "storeys_above_ground": 30,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "http://style.sina.com.cn/42/2008/0801/36.html",
+    "https://iimedia.cn/c1040/65272.html",
+    "https://lgshuangzizuo.cn"
+   ],
+   "note": "MAP VALUE LIKELY WRONG (unnamed, 22 levels / 70.4 m). By position (two matching footprints 100 m apart on the south side of Jianguomenwai Avenue just east of New China Insurance Tower; address 乙12号) these are most likely the LG Twin Towers: each 140 m, 30 floors above ground, 4 below, topped out 2004. The identification is an inference - confirm on imagery."
+  },
+  {
+   "osm_id": "way/336870196",
+   "name_chinese": "宝钢大厦",
+   "name_english": "Baosteel Tower (Beijing)",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "No reliable storey count or height found."
+  },
+  {
+   "osm_id": "way/481646238",
+   "name_chinese": "米阳大厦",
+   "name_english": "Miyang Building",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "No reliable storey count or height found."
+  },
+  {
+   "osm_id": "way/371402228",
+   "name_chinese": "丽景苑（丽晶苑）",
+   "name_english": "Lijing Yuan apartments",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Map says 22 levels / 70.4 m; could not verify."
+  },
+  {
+   "osm_id": "way/299128293",
+   "name_chinese": "国际大厦（中信国际大厦，巧克力大厦）",
+   "name_english": "CITIC Building",
+   "height_meters": 101,
+   "storeys_above_ground": 29,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "http://chyzx.bjchy.gov.cn/UserFiles/File/2%E6%AD%A3%E6%96%87(4).pdf",
+    "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Beijing"
+   ],
+   "note": "Chaoyang district history document: opened July 1985, main building 101 m, 29 floors above ground, 2 below. Confirms 101 m."
+  },
+  {
+   "osm_id": null,
+   "name_chinese": "赛特大厦",
+   "name_english": "Scitech Tower",
+   "height_meters": null,
+   "storeys_above_ground": 23,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.saiteds.cn/"
+   ],
+   "note": "Leasing site: 23 floors, opened 1996, 22 Jianguomenwai Avenue. The map has three footprints named 赛特购物中心 (way/371402205, way/476128525, and way/476128523 with 20 levels / 64 m); I could not tell which is the office tower, the hotel or the shopping centre. Height not published."
+  },
+  {
+   "osm_id": "way/233523265",
+   "name_chinese": "北京京伦饭店",
+   "name_english": "Jinglun Hotel",
+   "height_meters": 32.5,
+   "storeys_above_ground": 12,
+   "height_kind": "unknown",
+   "status": "published",
+   "sources": [
+    "https://zh.wikipedia.org/zh/%E4%BA%AC%E4%BC%A6%E9%A5%AD%E5%BA%97"
+   ],
+   "note": "Chinese Wikipedia infobox: height 32.5 m, 12 floors above ground. 32.5 m for 12 hotel floors is low (2.7 m per floor) - treat with caution; the map says 38.4 m / 12 levels. Below 40 m either way."
+  },
+  {
+   "osm_id": "relation/3144288",
+   "name_chinese": "建国饭店",
+   "name_english": "Jianguo Hotel",
+   "height_meters": null,
+   "storeys_above_ground": 9,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://cj.sina.com.cn/articles/view/2328665481/8acc9d8900101c4z7"
+   ],
+   "note": "Front block 4.5 storeys, rear block 9 storeys. Height not published; low building."
+  },
+  {
+   "osm_id": null,
+   "name_chinese": "中环世贸中心",
+   "name_english": "Central World Trade Center",
+   "height_meters": null,
+   "storeys_above_ground": 33,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Next to SK Tower at 甲6号 Jianguomenwai Avenue; not a named footprint in the list. CBD directory: 33 floors. Height not published."
+  },
+  {
+   "osm_id": null,
+   "name_chinese": "CBD国际大厦",
+   "name_english": "CBD International Tower",
+   "height_meters": null,
+   "storeys_above_ground": 31,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "16 Yong'an Dongli. CBD directory: 31 floors. Height not published. Not a named footprint in the list."
+  },
+  {
+   "osm_id": "way/233513049",
+   "name_chinese": "光华路SOHO",
+   "name_english": "Guanghua SOHO",
+   "height_meters": 62.7,
+   "storeys_above_ground": 17,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://baike.baidu.com/item/%E5%85%89%E5%8D%8E%E8%B7%AFSOHO/8390052",
+    "https://www.sohochina.com/project.aspx?projectid=21",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Baike: building height 62.7 m; SOHO China: four towers about 60 m high. CBD directory and leasing sites: 17 floors (17 floors in 62.7 m is tight; the count may include basement or mezzanine levels)."
+  },
+  {
+   "osm_id": "way/233513051",
+   "name_chinese": "天阶大厦（世贸天阶）",
+   "name_english": "The Place Tower",
+   "height_meters": 99.19,
+   "storeys_above_ground": 21,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://baike.com/wikiid/3936984401445739077",
+    "http://www.bjxzlwyzszx.com/index.php?m=content&c=index&a=show&catid=2&id=818",
+    "http://www.ajh666.com/chaoyangqu/20200704189.html",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "The Place: building height 99.19 m (Baike.com, stated for the complex). Leasing sites: 21 floors above ground, 4 below. The CBD directory's '25 floors' equals 21 + 4 basements. Floor plate: Tianjie Tower 2100 m2, Trends Tower 1400 m2."
+  },
+  {
+   "osm_id": "way/233513052",
+   "name_chinese": "时尚大厦（世贸天阶）",
+   "name_english": "Trends Tower",
+   "height_meters": 99.19,
+   "storeys_above_ground": 21,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://baike.com/wikiid/3936984401445739077",
+    "http://www.bjxzlwyzszx.com/index.php?m=content&c=index&a=show&catid=2&id=818",
+    "http://www.ajh666.com/chaoyangqu/20200704189.html",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "The Place: building height 99.19 m (Baike.com, stated for the complex). Leasing sites: 21 floors above ground, 4 below. The CBD directory's '25 floors' equals 21 + 4 basements. Floor plate: Tianjie Tower 2100 m2, Trends Tower 1400 m2."
+  },
+  {
+   "osm_id": "way/116944484",
+   "name_chinese": "世贸国际公寓",
+   "name_english": "Shimao International Apartments",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://esf.fang.com/loupan/1010001869.htm",
+    "http://www.funxun.com/office/?119768.html"
+   ],
+   "note": "4 residential towers, 767 units, built 2002 (fang.com). Storey count and height not found."
+  },
+  {
+   "osm_id": "way/116944489",
+   "name_chinese": "汉威大厦",
+   "name_english": "Hanwei Plaza",
+   "height_meters": null,
+   "storeys_above_ground": 28,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://hanweidasha.cn",
+    "https://bjhwds.cn",
+    "https://www.hanweiwuye.cn/"
+   ],
+   "note": "28 floors, completed 1997 (most leasing sites; one says 26). Height not published."
+  },
+  {
+   "osm_id": "way/233513045",
+   "name_chinese": "世纪财富中心",
+   "name_english": "Prosper Center",
+   "height_meters": null,
+   "storeys_above_ground": 29,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "CBD directory: Prosper Center, 5 Guanghua Road: building 1 = 29 floors, building 2 = 23 floors. The map has three footprints here (世纪财富中心, Prosper Center, 东亚银行大厦); which footprint is the 29-floor and which the 23-floor tower is not confirmed. Heights not published."
+  },
+  {
+   "osm_id": "way/116944493",
+   "name_chinese": "世纪财富中心（Prosper Center）",
+   "name_english": "Prosper Center (second footprint)",
+   "height_meters": null,
+   "storeys_above_ground": 23,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "See way/233513045: towers of 29 and 23 floors; assignment to footprints not confirmed."
+  },
+  {
+   "osm_id": "way/233513044",
+   "name_chinese": "东亚银行大厦",
+   "name_english": "Bank of East Asia Tower",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Part of or next to Prosper Center (29- and 23-floor towers). No separate figures found under this name."
+  },
+  {
+   "osm_id": "way/156061543",
+   "name_chinese": "朝外SOHO",
+   "name_english": "Chaowai SOHO",
+   "height_meters": null,
+   "storeys_above_ground": 29,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "CBD directory: Block A 29 floors; Blocks B, C, D 12 floors each (retail on B1 to 6F). One footprint covers the whole complex. Heights not published."
+  },
+  {
+   "osm_id": "way/156061555",
+   "name_chinese": "万通中心（A、B、C、D座）",
+   "name_english": "Vantone Center",
+   "height_meters": 99.8,
+   "storeys_above_ground": 23,
+   "height_kind": "roof",
+   "status": "published",
+   "sources": [
+    "https://www.vantone.com/case/beijing-vantone-center",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://xzlsd.com/information/detail/44357.html"
+   ],
+   "note": "Developer site: building height 99.8 m, 136,034 m2, completed 2008. Four square towers A-D on a 3-floor podium, 23 floors above ground, 4 below (CBD directory). Leasing sites claiming 27, 28 or 32 floors / 148 m contradict the developer's figure."
+  },
+  {
+   "osm_id": "way/343683104",
+   "name_chinese": "SOHO尚都南塔",
+   "name_english": "SOHO Shangdu South Tower",
+   "height_meters": null,
+   "storeys_above_ground": 29,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "CBD directory: south tower 29 floors. Height not published."
+  },
+  {
+   "osm_id": "way/343683105",
+   "name_chinese": "SOHO尚都北塔",
+   "name_english": "SOHO Shangdu North Tower",
+   "height_meters": null,
+   "storeys_above_ground": 24,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "CBD directory: north tower 24 floors. Height not published."
+  },
+  {
+   "osm_id": "way/156061533",
+   "name_chinese": "SOHO尚都（地图名 North Tower，较大轮廓）",
+   "name_english": "SOHO Shangdu (larger footprint also named North Tower)",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Duplicate name; the larger footprint is probably the podium or west block. Use 24 floors (north) and 29 floors (south) for the two tower footprints."
+  },
+  {
+   "osm_id": "way/33459590",
+   "name_chinese": "尚都国际中心",
+   "name_english": "Shangdu International Center",
+   "height_meters": null,
+   "storeys_above_ground": 29,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%B0%9A%E9%83%BD%E5%9B%BD%E9%99%85%E4%B8%AD%E5%BF%83"
+   ],
+   "note": "CBD directory: 29 floors, 8 Dongdaqiao Road. Height not published."
+  },
+  {
+   "osm_id": "way/156297801",
+   "name_chinese": "侨福芳草地",
+   "name_english": "Parkview Green FangCaoDi",
+   "height_meters": 87,
+   "storeys_above_ground": 18,
+   "height_kind": "architectural top",
+   "status": "published",
+   "sources": [
+    "https://www.sohu.com/a/412119001_100246286",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E4%BE%A8%E7%A6%8F%E8%8A%B3%E8%8D%89%E5%9C%B0/60852067"
+   ],
+   "note": "Building height 87 m (Sohu); Baike: maximum height 85.9 m, up to 18 floors above ground, 5 below. Two 18-floor and two 9-floor blocks inside one sloped glass envelope - a sloped volume, not a box."
+  },
+  {
+   "osm_id": "way/233513063",
+   "name_chinese": "建外SOHO东区A座（写字楼）",
+   "name_english": "Jianwai SOHO office tower A",
+   "height_meters": null,
+   "storeys_above_ground": 28,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "MAP VALUE WRONG (31 levels / 100 m): the two office towers are 28 storeys each (SOHO China). Leasing sites list 32 total floors (28 plus basements). Height not published; it cannot exceed the 99.9 m limit."
+  },
+  {
+   "osm_id": "way/233513065",
+   "name_chinese": "建外SOHO东区B座（写字楼）",
+   "name_english": "Jianwai SOHO office tower B",
+   "height_meters": null,
+   "storeys_above_ground": 28,
+   "height_kind": "unknown",
+   "status": "storeys only",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "MAP VALUE WRONG (31 levels / 100 m): the two office towers are 28 storeys each (SOHO China). Leasing sites list 32 total floors (28 plus basements). Height not published; it cannot exceed the 99.9 m limit."
+  },
+  {
+   "osm_id": "relation/13612805",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "relation/13613470",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "relation/13613471",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "relation/13613475",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "relation/13613472",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "relation/13613473",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "relation/13613474",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513059",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513060",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/1016685335",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513064",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513055",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513056",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513057",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513058",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/233513061",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129539",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129540",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129534",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129535",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129536",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129537",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/337129538",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/481646129",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/481646128",
+   "name_chinese": "建外SOHO公寓楼或SOHO小楼",
+   "name_english": "Jianwai SOHO apartment tower or low block",
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Jianwai SOHO: tallest building 100 m / 31 floors (height limit 99.9 m). SOHO China: 18 apartment towers of 12 to 31 storeys, two 28-storey office towers (A and B), four 3-storey villas. CBD directory for the East zone: 11, 17, 28 and 31 floors. Per-tower storey counts are NOT published (only Tower 14 = 31 storeys), so a uniform 100 m / 31 levels is wrong for most towers. See the estate entry."
+  },
+  {
+   "osm_id": "way/371402249",
+   "name_chinese": "北京广播大厦",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/1226181180",
+   "name_chinese": "中认大厦",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/116944476",
+   "name_chinese": "润诚中心",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/476128562",
+   "name_chinese": "迪阳公寓",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/156297791",
+   "name_chinese": "蓝岛大厦",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/343683108",
+   "name_chinese": "北京富力广场",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/432728971",
+   "name_chinese": "富力城A5",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  },
+  {
+   "osm_id": "way/349213080",
+   "name_chinese": "日坛国际贸易中心",
+   "name_english": null,
+   "height_meters": null,
+   "storeys_above_ground": null,
+   "height_kind": "unknown",
+   "status": "not found",
+   "sources": [],
+   "note": "Not researched (lower priority; research time ran out). No value verified - keep the current estimate and flag it as unverified."
+  }
+ ],
+ "estates": [
+  {
+   "name_chinese": "新城国际",
+   "name_english": "Central Park (Hongkong Land / Vantone)",
+   "bounding_streets": "6 Chaoyangmenwai Street: Chaoyangmenwai Street (north), Jintong West Road (east), Jinghua South Street and Ocean Office Park (south), The Place / Dongdaqiao Road side (west)",
+   "tower_count": 26,
+   "towers": [
+    {
+     "label": "Phase I buildings 1 and 2 (2003)",
+     "storeys": 31,
+     "height_meters": null
+    },
+    {
+     "label": "Phase I buildings 3 and 4 (2003)",
+     "storeys": 33,
+     "height_meters": null
+    },
+    {
+     "label": "Phase II buildings 9 and 10 (2005)",
+     "storeys": 34,
+     "height_meters": null
+    },
+    {
+     "label": "Phase II buildings 11 and 12 (2005)",
+     "storeys": 25,
+     "height_meters": null
+    },
+    {
+     "label": "Phase III building 13 (2007)",
+     "storeys": 30,
+     "height_meters": null
+    },
+    {
+     "label": "Phase III buildings 14 and 15 (2007)",
+     "storeys": 32,
+     "height_meters": null
+    },
+    {
+     "label": "Phase III buildings 16 and 18 (low-rise)",
+     "storeys": 9,
+     "height_meters": null
+    },
+    {
+     "label": "Phase IV buildings 20, 21, 22, 23 (2007)",
+     "storeys": 32,
+     "height_meters": null
+    },
+    {
+     "label": "buildings 5-8, 17, 19 and the rest (no record found)",
+     "storeys": null,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://skyscraperpage.com/cities/?buildingID=156957",
+    "https://skyscraperpage.com/cities/?buildingID=156958",
+    "https://skyscraperpage.com/cities/?buildingID=156959",
+    "https://skyscraperpage.com/cities/?buildingID=156960",
+    "https://skyscraperpage.com/cities/?buildingID=156961",
+    "https://skyscraperpage.com/cities/?buildingID=156962",
+    "https://skyscraperpage.com/cities/?buildingID=156963",
+    "https://skyscraperpage.com/cities/?buildingID=156964",
+    "https://baike.baidu.com/item/%E6%96%B0%E5%9F%8E%E5%9B%BD%E9%99%85/3777033",
+    "https://bj.dushiquan.net/xiaoqu/21414/",
+    "https://hkland.com/en/properties/china/beijing/central-park.html"
+   ],
+   "note": "Storeys only; no heights in metres are published anywhere I looked. Storey counts come from SkyscraperPage building records (the only per-building source found; single source, so moderate confidence). Building count: 26 (fang.com, dushiquan) versus 18 (lizihang); 26 probably includes low blocks and the club house. Site 10.5 ha, 320,000 m2, about 1,800 to 1,900 apartments, delivered 2004-2008. Baike: storey height 3.0 m, lobby 5.4 to 6 m. Four ring-shaped groups whose upper floors step down, so top floors are smaller than the footprint. Individual flat listings show building totals of 32 and 38 floors (38 is not supported by any other source)."
+  },
+  {
+   "name_chinese": "北京财富中心（公寓部分）",
+   "name_english": "Fortune Plaza apartments",
+   "bounding_streets": "7 East 3rd Ring Middle Road: East 3rd Ring (east), Jintong East Road (west), Jinghua South Street / Kerry Centre (south), Jing Guang Centre block (north)",
+   "tower_count": 2,
+   "towers": [
+    {
+     "label": "Phase 1 apartment building 财富中心公寓 (two joined slabs; marketed as south tower 45F, north tower 42F)",
+     "storeys": 40,
+     "height_meters": 128.65
+    },
+    {
+     "label": "Phase 1 apartment wing 翼楼",
+     "storeys": 9,
+     "height_meters": null
+    },
+    {
+     "label": "Phase 2 Fortune Heights 御金台 (serviced apartments floors 3-31, residences above)",
+     "storeys": 60,
+     "height_meters": 199
+    },
+    {
+     "label": "CTBUH 'Fortune Plaza Apartments II' - unconfirmed, may not exist as a separate tower",
+     "storeys": null,
+     "height_meters": 180
+    }
+   ],
+   "sources": [
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83/1844571",
+    "https://www.skyscrapercenter.com/complex/881",
+    "https://baike.baidu.com/item/%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83%E5%85%AC%E5%AF%93/12793055",
+    "https://baike.baidu.com/item/%E5%8C%97%E4%BA%AC%E8%B4%A2%E5%AF%8C%E4%B8%AD%E5%BF%83%C2%B7%E5%BE%A1%E9%87%91%E5%8F%B0/5619684",
+    "https://skyscraperpage.com/cities/?buildingID=107728"
+   ],
+   "note": "Rest of the complex: office A 165.9 m / 40 floors (46 marketed), Grand Millennium hotel 27 floors, FFC 267 m. CTBUH gives the Phase 1 apartments as 123 m / 40 floors and Fortune Heights as 199 m / 55 floors."
+  },
+  {
+   "name_chinese": "国贸公寓",
+   "name_english": "China World Apartments",
+   "bounding_streets": "Inside China World Trade Center, 1 Jianguomenwai Avenue, western part of the complex",
+   "tower_count": 2,
+   "towers": [
+    {
+     "label": "South Lodge",
+     "storeys": 30,
+     "height_meters": null
+    },
+    {
+     "label": "North Lodge",
+     "storeys": 30,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=6133598&stockid=600007",
+    "https://finance.sina.com.cn/roll/2019-10-31/doc-iicezzrr6118196.shtml",
+    "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E8%B4%B8%E6%98%93%E4%B8%AD%E5%BF%83/3404442",
+    "http://cwtc.com/about.html"
+   ],
+   "note": "Two 30-storey towers, about 80,000 m2, opened 1990, refit April 2018 to September 2020, 412 units. The map's 20 storeys / 64 m is wrong. Height not published."
+  },
+  {
+   "name_chinese": "建外SOHO东区",
+   "name_english": "Jianwai SOHO East zone",
+   "bounding_streets": "39 East 3rd Ring Middle Road: Yintai Centre / Jianguomenwai Avenue (north), East 3rd Ring (east), Tonghui River North Road (south), west zone (west)",
+   "tower_count": 11,
+   "towers": [
+    {
+     "label": "office towers A and B (east edge)",
+     "storeys": 28,
+     "height_meters": null
+    },
+    {
+     "label": "tallest apartment towers",
+     "storeys": 31,
+     "height_meters": 100
+    },
+    {
+     "label": "apartment towers, second group",
+     "storeys": 28,
+     "height_meters": null
+    },
+    {
+     "label": "apartment towers, third group",
+     "storeys": 17,
+     "height_meters": null
+    },
+    {
+     "label": "apartment towers, lowest group",
+     "storeys": 11,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://jianwai-soho.cn",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO",
+    "https://baike.baidu.com/item/%E5%9B%BD%E8%B4%B8%E5%BB%BA%E5%A4%96SOHO/6918262"
+   ],
+   "note": "Whole project (east + west): 18 apartment towers of 12 to 31 storeys, 2 office towers of 28 storeys, 4 three-storey SOHO villas, about 700,000 m2, maximum 100 m. The tower count of 11 is my reading of the map (9 numbered towers plus A and B), not a published figure. Which numbered tower has which storey count is not published. Apartment tower plan 27 m x 27 m."
+  },
+  {
+   "name_chinese": "建外SOHO西区",
+   "name_english": "Jianwai SOHO West zone",
+   "bounding_streets": "Between the east zone and Reignwood Center, from Jianguomenwai Avenue south to Tonghui River North Road",
+   "tower_count": 9,
+   "towers": [
+    {
+     "label": "towers 10 to 18 (tower 14 = 31 storeys; others not published)",
+     "storeys": null,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://classic.sohochina.com/en/news-media/41539",
+    "https://zh.wikipedia.org/wiki/%E5%BB%BA%E5%A4%96SOHO"
+   ],
+   "note": "Only Tower 14 is published (31 storeys). The map's 10 levels / 32 m for towers 17 and 18 could not be verified. Tower count is my reading of the map. Overall range 12 to 31 storeys, maximum 100 m."
+  },
+  {
+   "name_chinese": "远洋·光华国际",
+   "name_english": "Ocean Office Park",
+   "bounding_streets": "10 Jintong West Road and 5 Jinghua South Street: Central Park (north), Hanwei Plaza (south), The Place (west), Jintong West Road (east)",
+   "tower_count": 3,
+   "towers": [
+    {
+     "label": "office AB (two joined blocks)",
+     "storeys": 24,
+     "height_meters": null
+    },
+    {
+     "label": "office C",
+     "storeys": 24,
+     "height_meters": null
+    },
+    {
+     "label": "serviced apartment tower",
+     "storeys": null,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://bjyyhggj.cn",
+    "https://www.jinglou8.com/xiezilou/yuanyangguanghua.html",
+    "https://baike.baidu.com/item/%E8%BF%9C%E6%B4%8B%E5%85%89%E5%8D%8E%E5%9B%BD%E9%99%85/9400992"
+   ],
+   "note": "CBD directory: 24 floors. Other leasing sites say 26 above / 4 below; one says 35 (not credible). 212,946 m2, built 2007. Heights not published."
+  },
+  {
+   "name_chinese": "世贸国际公寓",
+   "name_english": "Shimao International Apartments (at The Place)",
+   "bounding_streets": "甲9 Guanghua Road, south part of The Place block between Dongdaqiao Road and Jintong West Road",
+   "tower_count": 4,
+   "towers": [
+    {
+     "label": "4 residential towers",
+     "storeys": null,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://esf.fang.com/loupan/1010001869.htm",
+    "http://www.funxun.com/office/?119768.html"
+   ],
+   "note": "4 towers, 767 units, built 2002. Storeys not found. The Place office towers beside it are 99.19 m / 21 floors."
+  },
+  {
+   "name_chinese": "SOHO尚都、尚都国际中心",
+   "name_english": "SOHO Shangdu and Shangdu International Center",
+   "bounding_streets": "8 Dongdaqiao Road, east side of Dongdaqiao Road north of The Place",
+   "tower_count": 3,
+   "towers": [
+    {
+     "label": "SOHO Shangdu south tower",
+     "storeys": 29,
+     "height_meters": null
+    },
+    {
+     "label": "SOHO Shangdu north tower",
+     "storeys": 24,
+     "height_meters": null
+    },
+    {
+     "label": "Shangdu International Center",
+     "storeys": 29,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf",
+    "https://baike.baidu.com/item/%E5%B0%9A%E9%83%BD%E5%9B%BD%E9%99%85%E4%B8%AD%E5%BF%83"
+   ],
+   "note": "Heights not published. Storey heights 3.1 to 3.5 m."
+  },
+  {
+   "name_chinese": "京广中心（公寓、商务楼）",
+   "name_english": "Jing Guang Centre apartments and annex",
+   "bounding_streets": "North-west corner of the Hujialou crossing (East 3rd Ring and Chaoyang Road / Chaoyangmenwai Street)",
+   "tower_count": 2,
+   "towers": [
+    {
+     "label": "main tower (hotel 8-23F, offices 25-38F, 247 apartments 40-52F)",
+     "storeys": 52,
+     "height_meters": 208
+    },
+    {
+     "label": "Jing Guang Centre Office Building 商务楼 (annex)",
+     "storeys": 14,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://baike.com/wikiid/6168139367686543549",
+    "https://zh.wikipedia.org/zh-hans/%E4%BA%AC%E5%B9%BF%E4%B8%AD%E5%BF%83",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "The apartments are the top floors of the main tower, not a separate building."
+  },
+  {
+   "name_chinese": "北京嘉里中心",
+   "name_english": "Beijing Kerry Centre",
+   "bounding_streets": "1 Guanghua Road: Jinghua South Street (north), East 3rd Ring (east), Guanghua Road (south), Jintong East Road (west)",
+   "tower_count": 4,
+   "towers": [
+    {
+     "label": "north and south office towers",
+     "storeys": 31,
+     "height_meters": 123.5
+    },
+    {
+     "label": "Kerry Hotel",
+     "storeys": 22,
+     "height_meters": null
+    },
+    {
+     "label": "Kerry Residences (192 serviced apartments)",
+     "storeys": null,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://www.skyscrapercenter.com/beijing/beijing-kerry-centre-office-building/18980",
+    "https://www.skyscrapercenter.com/building/kerry-hotel/27220",
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "232,000 m2, completed 1998. Apartment block storeys not found."
+  },
+  {
+   "name_chinese": "世纪财富中心",
+   "name_english": "Prosper Center",
+   "bounding_streets": "5 Guanghua Road, north side of Guanghua Road between Hanwei Plaza and Jintong East Road",
+   "tower_count": 2,
+   "towers": [
+    {
+     "label": "building 1",
+     "storeys": 29,
+     "height_meters": null
+    },
+    {
+     "label": "building 2",
+     "storeys": 23,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "http://www.bjchy.gov.cn/resource/images/4019622-5ac62cc61a87a.pdf"
+   ],
+   "note": "Heights not published."
+  },
+  {
+   "name_chinese": "蓝堡国际公寓",
+   "name_english": "Lanbao (Blue Castle) International Apartments",
+   "bounding_streets": "3 Xidawang Road - EAST of the 3rd Ring, outside this half",
+   "tower_count": 11,
+   "towers": [
+    {
+     "label": "Blue Castle International Center office tower",
+     "storeys": 27,
+     "height_meters": 100
+    },
+    {
+     "label": "apartment slabs",
+     "storeys": null,
+     "height_meters": null
+    }
+   ],
+   "sources": [
+    "https://baike.baidu.com/item/%E8%93%9D%E5%A0%A1%E5%9B%BD%E9%99%85%E5%85%AC%E5%AF%93"
+   ],
+   "note": "Included because it was requested, but it belongs to the east half. 11 buildings, 983 units; office tower planned height limit 100 m, 27 floors; apartment storey height 3.15 m."
+  }
+ ]
+}
